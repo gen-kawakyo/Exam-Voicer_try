@@ -1,0 +1,82 @@
+[
+  {
+    "id": "2026-kyou-te-English-q1",
+    "title": "2026 共通テスト英語 第1問｜衣装チャット速読",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q1",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q1_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q1_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q2",
+    "title": "2026 共通テスト英語 第2問｜意見・数値・口コミ切り分け",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q2",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q2_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q2_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q3",
+    "title": "2026 共通テスト英語 第3問｜物語文の時系列＆ダミー看破",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q3",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q3_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q3_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q4",
+    "title": "2026 共通テスト英語 第4問｜コメント先読み添削法",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q4",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q4_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q4_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q5",
+    "title": "2026 共通テスト英語 第5問｜マーキング検索法",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q5",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q5_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q5_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q6",
+    "title": "2026 共通テスト英語 第6問｜Story Outline攻略",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q6",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q6_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q6_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q7",
+    "title": "2026 共通テスト英語 第7問｜スライド検索攻略",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q7",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q7_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q7_script.json"
+  },
+  {
+    "id": "2026-kyou-te-English-q8",
+    "title": "2026 共通テスト英語 第8問｜賛否仕分け＆データ攻略",
+    "year": 2026,
+    "exam": "共通テスト",
+    "subject": "英語",
+    "questionId": "q8",
+    "questPath": "/data/exams/kyou-te/2026/2026_English_q8_question.json",
+    "scriptPath": "/data/exams/kyou-te/2026/2026_English_q8_script.json"
+  }
+]
