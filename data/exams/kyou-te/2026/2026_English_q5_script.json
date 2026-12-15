@@ -1,0 +1,598 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第5問｜マーキング検索法",
+  "target": {
+    "examId": "2026-kyotsu-english-q5",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q5",
+    "questionNumber": 5
+  },
+  "strategyTags": ["スキャニング", "条件照合", "メール補足"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：設問マーク", "shortLabel": "1. 設問マーク" },
+    { "id": "step2", "label": "ステップ2：チラシ", "shortLabel": "2. チラシ" },
+    { "id": "step3", "label": "ステップ3：フォーム", "shortLabel": "3. フォーム" },
+    { "id": "step4", "label": "ステップ4：メール", "shortLabel": "4. メール" },
+    { "id": "step5", "label": "ステップ5：答え合わせ", "shortLabel": "5. 答え合わせ" }
+  ],
+  "introMeta": {
+    "kicker": "マーキング検索法 攻略ガイド",
+    "headline": "第5問：図書館のブックフェア（配点 16点・目標 8〜9分）",
+    "subBadge": "チラシ + 応募フォーム + メール",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 30秒",
+        "title": "設問に線・囲み",
+        "body": "選択肢は全部読まず、問1〜問5の質問軸と「not」だけをマーク。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · スキャン",
+        "title": "レーダー検索＆○×",
+        "body": "1文ずつ全訳せず、条件（£20以下・年齢・動物・絵）だけ○×判定。",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 確定",
+        "title": "言い換え照合",
+        "body": "本文の単語と選択肢の言い換え（例：coupon → gift）を一撃で結ぶ。",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "英語が苦手な人ほど満点を狙える「条件マッチングゲーム」",
+    "footerRight": "全5問（解答番号 18〜23）"
+  },
+  "tabs": [
+    {
+      "id": "questions",
+      "label": "設問 (問1〜5)",
+      "nodeIds": ["q5-1", "q5-2", "q5-3", "q5-4", "q5-5"]
+    },
+    {
+      "id": "leaflet",
+      "label": "チラシ (p.11)",
+      "nodeIds": ["q5-leaflet"]
+    },
+    {
+      "id": "form",
+      "label": "オンラインフォーム (p.12-13)",
+      "nodeIds": ["q5-form"]
+    },
+    {
+      "id": "email",
+      "label": "メール (p.13)",
+      "nodeIds": ["q5-email"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "📊 4冊スキャン状況（問3・問4用）",
+    "subtitle": "動画に合わせて自動判定（行クリックで該当書籍シーンへ移動）",
+    "columns": [
+      { "key": "title", "label": "書籍" },
+      { "key": "authorPic", "label": "A:絵", "tooltip": "著者＝画家" },
+      { "key": "budget", "label": "B:予算", "tooltip": "£20以下" },
+      { "key": "happy", "label": "C:結末", "tooltip": "ハッピーエンド" },
+      { "key": "animal", "label": "D:動物", "tooltip": "動物登場" },
+      { "key": "age", "label": "年齢", "tooltip": "未就学児" }
+    ],
+    "initialRows": [
+      { "id": "b1", "seekNodeId": "q5-book-1", "cells": { "title": "1. Green Demon (£16)" } },
+      { "id": "b2", "seekNodeId": "q5-book-2", "cells": { "title": "2. Paint! Paint! (£8)" } },
+      { "id": "b3", "seekNodeId": "q5-book-3", "cells": { "title": "3. Panda Adv. (£10)" } },
+      { "id": "b4", "seekNodeId": "q5-book-4", "cells": { "title": "4. Cloud Prince (£19)" } }
+    ]
+  },
+  "markDefs": {
+    "m-q1-purpose": { "targetNodeId": "q5-1", "matchText": "main purpose", "kind": "box", "memo": "目的" },
+    "m-q2-true": { "targetNodeId": "q5-2", "matchText": "true", "kind": "circle" },
+    "m-q3-a": { "targetNodeId": "q5-3", "matchText": "drawings by the writers", "kind": "circle", "memo": "著者=画家" },
+    "m-q3-b": { "targetNodeId": "q5-3", "matchText": "budget", "kind": "circle", "memo": "予算" },
+    "m-q3-c": { "targetNodeId": "q5-3", "matchText": "happy endings", "kind": "circle", "memo": "ハッピー" },
+    "m-q3-d": { "targetNodeId": "q5-3", "matchText": "animals", "kind": "circle", "memo": "動物" },
+    "m-q4-not": { "targetNodeId": "q5-4", "matchText": "not", "kind": "triangle", "memo": "否定注意!" },
+    "m-q5-email": { "targetNodeId": "q5-5", "matchText": "email", "kind": "box" },
+    "m-q5-two": { "targetNodeId": "q5-5", "matchText": "two things", "kind": "circle", "memo": "2つ" },
+
+    "m-leaf-date": { "targetNodeId": "q5-leaflet", "matchText": "from 1 to 8 February 2026", "kind": "circle", "memo": "1週間" },
+    "m-leaf-purpose": { "targetNodeId": "q5-leaflet", "matchText": "to introduce picture books from various countries to Readburgh children.", "kind": "underline", "memo": "問1 目的" },
+    "m-leaf-hall": { "targetNodeId": "q5-leaflet", "matchText": "in the entrance hall", "kind": "underline", "memo": "場所" },
+    "m-leaf-final": { "targetNodeId": "q5-leaflet", "matchText": "on the final day", "kind": "underline", "memo": "最終日のみ" },
+    "m-leaf-preschool": { "targetNodeId": "q5-leaflet", "matchText": "for preschool children", "kind": "underline", "memo": "未就学児!" },
+    "m-leaf-coupon": { "targetNodeId": "q5-leaflet", "matchText": "receive a book coupon", "kind": "underline", "memo": "問2 謝礼" },
+    "m-leaf-budget": { "targetNodeId": "q5-leaflet", "matchText": "more than £20", "kind": "box", "memo": "問3-B £20以下" },
+
+    "m-form-no": { "targetNodeId": "q5-form-reader", "matchText": "● No", "kind": "circle", "memo": "問5で効く!" },
+
+    "m-b1-price": { "targetNodeId": "q5-book-1", "matchText": "£16", "kind": "underline", "memo": "B○" },
+    "m-b1-pic": { "targetNodeId": "q5-book-1", "matchText": "Author", "kind": "circle", "memo": "A○" },
+    "m-b1-animal": { "targetNodeId": "q5-book-1", "matchText": "pet dog", "kind": "underline", "memo": "D○" },
+    "m-b1-age": { "targetNodeId": "q5-book-1", "matchText": "children between three and five years old", "kind": "underline", "memo": "未就学○" },
+
+    "m-b2-price": { "targetNodeId": "q5-book-2", "matchText": "£8", "kind": "underline", "memo": "B○" },
+    "m-b2-pic": { "targetNodeId": "q5-book-2", "matchText": "Author", "kind": "circle", "memo": "A○" },
+    "m-b2-age": { "targetNodeId": "q5-book-2", "matchText": "before they enter primary school", "kind": "underline", "memo": "未就学○" },
+    "m-b2-animal": { "targetNodeId": "q5-book-2", "matchText": "her cat", "kind": "underline", "memo": "D○" },
+
+    "m-b3-writer": { "targetNodeId": "q5-book-3", "matchText": "Maruo Maru", "kind": "alert" },
+    "m-b3-pic": { "targetNodeId": "q5-book-3", "matchText": "Kanako Maru", "kind": "alert", "memo": "別人! A×" },
+    "m-b3-animal": { "targetNodeId": "q5-book-3", "matchText": "young male panda", "kind": "underline", "memo": "D○" },
+    "m-b3-tears": { "targetNodeId": "q5-book-3", "matchText": "had me in tears.", "kind": "alert", "memo": "泣いた! C×" },
+    "m-b3-age": { "targetNodeId": "q5-book-3", "matchText": "suitable for kids aged over ten.", "kind": "triangle", "memo": "年齢外! 問4候補" },
+
+    "m-b4-price": { "targetNodeId": "q5-book-4", "matchText": "£19", "kind": "underline", "memo": "B○" },
+    "m-b4-pic": { "targetNodeId": "q5-book-4", "matchText": "Author", "kind": "circle", "memo": "A○" },
+    "m-b4-animal": { "targetNodeId": "q5-book-4", "matchText": "injured goat", "kind": "underline", "memo": "D○" },
+    "m-b4-age": { "targetNodeId": "q5-book-4", "matchText": "preschool children", "kind": "underline", "memo": "未就学○" },
+
+    "m-email-age": { "targetNodeId": "q5-email", "matchText": "did not fit the target age range", "kind": "alert", "memo": "問4確定!" },
+    "m-email-req1": { "targetNodeId": "q5-email", "matchText": "additional book recommendation, please email it to us.", "kind": "underline", "memo": "問5 依頼①" },
+    "m-email-req2": { "targetNodeId": "q5-email", "matchText": "short of volunteers for the last day, would you kindly reconsider?", "kind": "underline", "memo": "問5 依頼②" }
+  },
+  "answerSummary": [
+    {
+      "id": "q5-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "18",
+      "paraphraseSummary": "introduce picture books from various countries → familiarise children with stories from around the world",
+      "correctAnswers": ["③"]
+    },
+    {
+      "id": "q5-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "19",
+      "paraphraseSummary": "receive a book coupon → given a thank-you gift（場所・頻度・期間を消去）",
+      "correctAnswers": ["④"]
+    },
+    {
+      "id": "q5-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "20",
+      "paraphraseSummary": "3冊目で A と C が脱落 → 全冊クリアの B（£20以下）と D（動物）＝ ⑤",
+      "correctAnswers": ["⑤"]
+    },
+    {
+      "id": "q5-4",
+      "numberLabel": "問 4",
+      "answerBoxLabel": "21",
+      "paraphraseSummary": "did not fit the target age range（未就学児対象）← aged over ten の Panda Adventures",
+      "correctAnswers": ["③"]
+    },
+    {
+      "id": "q5-5",
+      "numberLabel": "問 5",
+      "answerBoxLabel": "22・23",
+      "paraphraseSummary": "short of volunteers ... reconsider → ③ / additional book recommendation → ⑤",
+      "correctAnswers": ["③", "⑤"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "questions",
+      "durationSec": 8,
+      "badge": "第5問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第5問（目標8〜9分・配点16点）は「訳す」のではなく「印をつけて照合する」ボーナス問題！",
+      "penNote": "目標タイム 8〜9分",
+      "radarPoint": "全訳は禁止。「設問の印 → 本文スキャン → 条件○×」の3手順で満点を狙う。",
+      "narration": "第5問「図書館のブックフェア」。この大問は文章に見えますが、実は「条件マッチングゲーム」です。全文を訳さず、印をつけて照合しましょう！",
+      "speechText": "だい5もん、としょかんのブックフェア。このだいもんはぶんしょうにみえますが、じつは、じょうけんマッチングゲームです。ぜんぶんをやくさず、しるしをつけてしょうごうしましょう。",
+      "subNote": "目標タイム：8〜9分 / 設問のマークから開始します。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q5-1", "q5-2"],
+      "targetQuestion": "q5-1",
+      "durationSec": 7,
+      "badge": "ステップ1：問1・問2をマーク",
+      "badgeType": "step",
+      "telop": "ステップ1（30秒）：選択肢は読まず、問1の [main purpose] と問2の (true) にだけ印！",
+      "penNote": "[main purpose] / (true)",
+      "radarPoint": "問1は「目的＝to不定詞」を探す合図として [main purpose] を四角囲み。",
+      "narration": "まずは問1と問2。問1の「main purpose（目的）」を四角で囲み、問2の「true」を丸囲み。設問の狙いだけを先に頭にセットします。",
+      "speechText": "まずは、とい1ととい2。とい1の、メインパーパスをしかくでかこみ、とい2の、トゥルーをまるかこみ。せつもんのねらいだけをさきにあたまにセットします。",
+      "subNote": "選択肢はまだ全部読まなくてOK！",
+      "activeMarkIds": ["m-q1-purpose", "m-q2-true"],
+      "currentMarkId": "m-q1-purpose"
+    },
+    {
+      "id": "s3",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q5-3"],
+      "targetQuestion": "q5-3",
+      "durationSec": 7,
+      "badge": "ステップ1：問3のA〜Dをマーク",
+      "badgeType": "step",
+      "telop": "問3はA〜Dの軸だけ丸囲み：(drawings by writers)・(budget)・(happy endings)・(animals)",
+      "penNote": "A〜D 4条件を先行セット",
+      "radarPoint": "A(著者=画家)・B(予算)・C(ハッピーエンド)・D(動物)の4語を頭にセット。",
+      "narration": "問3はA〜Dのキーワード「drawings by the writers」「budget」「happy endings」「animals」を1語ずつ丸囲みして、チェック表の基準として持ちます。",
+      "speechText": "とい3は、エーからディーのキーワード、ドローイングスバイザライターズ、バジェット、ハッピーエンディングス、アニマルズを1ごずつまるかこみします。",
+      "activeMarkIds": ["m-q3-a", "m-q3-b", "m-q3-c", "m-q3-d"],
+      "currentMarkId": "m-q3-d"
+    },
+    {
+      "id": "s4",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q5-4", "q5-5"],
+      "targetQuestion": "q5-4",
+      "durationSec": 7,
+      "badge": "ステップ1：問4のnotと問5",
+      "badgeType": "step",
+      "telop": "問4は ▲not▲ を三角強調で見落とし防止！問5は [email] と (two things) をマーク。",
+      "penNote": "▲not▲ 見落とし防止",
+      "radarPoint": "否定語 not は見落とし事故の元。三角強調で「含まれない1冊」を意識します。",
+      "narration": "問4の「not」は三角で強調して見落とし防止！問5は「email」と「two things」を囲み、メール内の2つの依頼だけを見ればいいと確定させます。",
+      "speechText": "とい4の、ノットはさんかくできょうちょうしてみおとしぼうし。とい5は、イーメールと、トゥーシングスをかこみ、メールないの2つのいらいだけをみればいいとかくていさせます。",
+      "subNote": "問5は「メール内の2つの依頼」だけを見ればいいと確定させます。",
+      "activeMarkIds": ["m-q4-not", "m-q5-email", "m-q5-two"],
+      "currentMarkId": "m-q4-not"
+    },
+    {
+      "id": "s5",
+      "stepId": "step2",
+      "chapter": "② チラシ",
+      "stageType": "paper",
+      "tabId": "leaflet",
+      "stageNodeIds": ["q5-leaflet"],
+      "durationSec": 7,
+      "badge": "レーダー反応！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】to introduce picture books from various countries → 赤線＋余白に「問1」メモ！",
+      "penNote": "問1 根拠発見 / 期間1週間",
+      "radarPoint": "目的を表す to不定詞（to introduce 〜）に即反応！日付 1〜8日＝1週間も丸囲み。",
+      "narration": "チラシの1文目！「to introduce picture books from various countries...」に反応！問1の目的そのものです。日付「1 to 8 February（1週間）」も丸囲みします。",
+      "speechText": "チラシの1ぶんめ。トゥーイントロデュース・ピクチャーブックス・フロム・ヴェアリアスカントリーズにはんのう。とい1のもくてきそのものです。ひづけの2がつ1にちから8にちも、1しゅうかんとしてまるかこみします。",
+      "subNote": "日付「1 to 8 February（1週間）」も丸囲みして問2に備えます。",
+      "activeMarkIds": ["m-leaf-date", "m-leaf-purpose"],
+      "currentMarkId": "m-leaf-purpose"
+    },
+    {
+      "id": "s6",
+      "stepId": "step2",
+      "chapter": "② チラシ",
+      "stageType": "paper",
+      "tabId": "leaflet",
+      "stageNodeIds": ["q5-leaflet"],
+      "durationSec": 7,
+      "badge": "条件チェック",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "in the entrance hall / on the final day に印！展示場所と読み聞かせ頻度を確定。",
+      "penNote": "玄関ホール & 最終日のみ",
+      "radarPoint": "場所（玄関ホール）と日時（最終日のみ）を押さえ、問2のひっかけ選択肢を消す準備。",
+      "narration": "場所と日時もチェック。展示は「entrance hall（玄関ホール）」で1週間。読み聞かせは「final day（最終日）」だけ。問2のひっかけ対策になります。",
+      "speechText": "ばしょとにちじもチェック。てんじは、エントランスホールで1しゅうかん。よみきかせは、ファイナルデイ、さいしゅうびだけ。とい2のひっかけたいさくになります。",
+      "activeMarkIds": ["m-leaf-date", "m-leaf-purpose", "m-leaf-hall", "m-leaf-final"],
+      "currentMarkId": "m-leaf-hall"
+    },
+    {
+      "id": "s7",
+      "stepId": "step2",
+      "chapter": "② チラシ",
+      "stageType": "paper",
+      "tabId": "leaflet",
+      "stageNodeIds": ["q5-leaflet"],
+      "durationSec": 8,
+      "badge": "重要ルール反応！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】preschool children / book coupon / No book should cost more than £20（B基準）",
+      "penNote": "未就学児 & £20以下(B)",
+      "radarPoint": "対象は未就学児、特典はbook coupon、そして箇条書きの「£20以下」がBの絶対基準。",
+      "narration": "対象は「preschool children（未就学児）」。ボランティア報酬は「book coupon」。そして箇条書きの絶対ルール「£20以下」！これが問3のB（予算）の基準です。",
+      "speechText": "たいしょうは、プリスクールチルドレン、みしゅうがくじ。ボランティアほうしゅうはブッククーポン。そしてかじょうがきのぜったいルール、20ポンドいか。これがとい3のビー、よさんのきじゅんです。",
+      "subNote": "未就学児＝小学校入学前（おおむね5〜6歳以下）が基準！",
+      "activeMarkIds": [
+        "m-leaf-date", "m-leaf-purpose", "m-leaf-hall", "m-leaf-final",
+        "m-leaf-preschool", "m-leaf-coupon", "m-leaf-budget"
+      ],
+      "currentMarkId": "m-leaf-budget"
+    },
+    {
+      "id": "s8",
+      "stepId": "step3",
+      "chapter": "③ フォーム",
+      "stageType": "paper",
+      "tabId": "form",
+      "stageNodeIds": ["q5-form-reader"],
+      "stageNavNodeIds": ["q5-book-1", "q5-book-2", "q5-book-3", "q5-book-4"],
+      "durationSec": 7,
+      "badge": "ステップ2：フォームをスキャン",
+      "badgeType": "step",
+      "telop": "1文もまともに訳さない！まず上部の Story Time reader? → ● No を丸囲み（後で効く！）",
+      "penNote": "読み手ボランティア ＝ No",
+      "radarPoint": "フォーム上部の「Yes / No チェック」を見落とさない。この No が問5の伏線になります。",
+      "narration": "ここからは1文もまともに訳しません！まず上部の「Story Time reader?」が「No」になっているのを丸囲み。あとで問5に効いてきます。",
+      "speechText": "ここからは1ぶんもまともにやくしません。まずじょうぶの、ストーリータイムリーダーが、ノーになっているのをまるかこみ。あとでとい5にきいてきます。",
+      "activeMarkIds": ["m-form-no"],
+      "currentMarkId": "m-form-no"
+    },
+    {
+      "id": "s9",
+      "stepId": "step3",
+      "chapter": "③ フォーム",
+      "stageType": "paper",
+      "tabId": "form",
+      "stageNodeIds": ["q5-book-1"],
+      "stageNavNodeIds": ["q5-book-1", "q5-book-2", "q5-book-3", "q5-book-4"],
+      "durationSec": 8,
+      "badge": "1冊目スキャン",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "1冊目：£16 (B:○) / Author (A:○) / pet dog (D:○) / 3〜5歳 (未就学児:○)",
+      "penNote": "1冊目：A○ B○ D○ 年齢○",
+      "radarPoint": "between three and five years old ＝ 未就学児クリア。pet dog で動物Dも○。",
+      "narration": "1冊目：£16で予算○、Pictures by AuthorでA○。本文には「pet dog（動物○）」と「3〜5歳（未就学児○）」。ハッピーエンドかは一部暗い話もあるので保留しつつ、順調です。",
+      "speechText": "1さつめ。16ポンドでよさんまる、オーサーでエーまる。ほんぶんには、ペットドッグでどうぶつまる、3さいから5さいでみしゅうがくじまる。ぜんこうもくじゅんちょうです。",
+      "focusNodeId": "q5-book-1",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-b1-price", "m-b1-pic", "m-b1-animal", "m-b1-age"],
+      "currentMarkId": "m-b1-age",
+      "boardHighlightRowId": "b1",
+      "boardRows": {
+        "b1": {
+          "authorPic": { "value": "○", "evidence": "Pictures by: Author" },
+          "budget": { "value": "○", "evidence": "£16 ≤ £20" },
+          "happy": { "value": "○", "evidence": "短編集（保留）" },
+          "animal": { "value": "○", "evidence": "pet dog" },
+          "age": { "value": "○", "evidence": "3〜5歳" }
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "stepId": "step3",
+      "chapter": "③ フォーム",
+      "stageType": "paper",
+      "tabId": "form",
+      "stageNodeIds": ["q5-book-2"],
+      "stageNavNodeIds": ["q5-book-1", "q5-book-2", "q5-book-3", "q5-book-4"],
+      "durationSec": 7,
+      "badge": "2冊目スキャン",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "2冊目：£8 (B:○) / Author (A:○) / before primary school (年齢:○) / her cat (D:○)",
+      "penNote": "2冊目：A○ B○ C○ D○ 年齢○",
+      "radarPoint": "before they enter primary school ＝ 小学校入学前（未就学児）の言い換え！",
+      "narration": "2冊目：£8で予算○、AuthorでA○。「before primary school（未就学児○）」と「her cat（動物○）」をピックアップして次へ進みます！",
+      "speechText": "2さつめ。8ポンドでよさんまる、オーサーでエーまる。ビフォアプライマリースクールでみしゅうがくじまる、と、ハーキャットでどうぶつまるをピックアップしてつぎへすすみます。",
+      "focusNodeId": "q5-book-2",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-b2-price", "m-b2-pic", "m-b2-age", "m-b2-animal"],
+      "currentMarkId": "m-b2-animal",
+      "boardHighlightRowId": "b2",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": {
+          "authorPic": { "value": "○", "evidence": "Pictures by: Author" },
+          "budget": { "value": "○", "evidence": "£8 ≤ £20" },
+          "happy": { "value": "○", "evidence": "colourful / 明るい結末" },
+          "animal": { "value": "○", "evidence": "her cat" },
+          "age": { "value": "○", "evidence": "before primary school" }
+        }
+      }
+    },
+    {
+      "id": "s11",
+      "stepId": "step3",
+      "chapter": "③ フォーム",
+      "stageType": "paper",
+      "tabId": "form",
+      "stageNodeIds": ["q5-book-3"],
+      "stageNavNodeIds": ["q5-book-1", "q5-book-2", "q5-book-3", "q5-book-4"],
+      "durationSec": 10,
+      "badge": "レーダー異常反応！！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "【異常反応！】別人(Kanako Maru)→A:×！ had me in tears→C:×！ aged over ten→年齢:×！",
+      "penNote": "A× C× ＆ 10歳以上(問4候補)",
+      "radarPoint": "ここでA・Cが一気に脱落！さらに aged over ten（10歳以上）で問4の除外候補確定。",
+      "narration": "3冊目で異常反応！著者はMaruo Maruなのに、絵は「Kanako Maru」で別人！Aは×確定！さらに「had me in tears（泣いた）」でCも×！極めつけは「aged over ten（10歳以上）」！未就学児じゃないので問4の除外候補です！",
+      "speechText": "3さつめでいじょうはんのう。ちょしゃはマルオマルなのに、えはカナコマルでべつじん。エーはばつかくてい。さらに、ハッドミーインティアーズでCもばつ。きわめつけはエイジドオーバーテンで、10さいいじょう。みしゅうがくじじゃないのでとい4のじょがいこうほです。",
+      "subNote": "動物は panda がいるので D は○。一気に3つの答えが見えました！",
+      "focusNodeId": "q5-book-3",
+      "focusStyle": "alert",
+      "activeMarkIds": ["m-b3-writer", "m-b3-pic", "m-b3-animal", "m-b3-tears", "m-b3-age"],
+      "currentMarkId": "m-b3-age",
+      "boardHighlightRowId": "b3",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": {
+          "authorPic": { "value": "×", "evidence": "Maruo ≠ Kanako", "tone": "fail" },
+          "budget": { "value": "○", "evidence": "£10 ≤ £20" },
+          "happy": { "value": "×", "evidence": "had me in tears", "tone": "fail" },
+          "animal": { "value": "○", "evidence": "young male panda" },
+          "age": { "value": "×", "evidence": "aged over ten (10歳以上)", "tone": "fail" },
+          "_alert": true
+        }
+      }
+    },
+    {
+      "id": "s12",
+      "stepId": "step3",
+      "chapter": "③ フォーム",
+      "stageType": "paper",
+      "tabId": "form",
+      "stageNodeIds": ["q5-book-4"],
+      "stageNavNodeIds": ["q5-book-1", "q5-book-2", "q5-book-3", "q5-book-4"],
+      "durationSec": 7,
+      "badge": "4冊目スキャン完了",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "4冊目：£19 (B:○) / Author (A:○) / injured goat (D:○) / preschool children (年齢:○)",
+      "penNote": "4冊目：A○ B○ C○ D○ 年齢○",
+      "radarPoint": "£19 は £20 以下でセーフ。goat（ヤギ）で4冊すべてに動物が登場（D確定）。",
+      "narration": "4冊目：£19でギリギリ予算○！AuthorでA○、本文に「injured goat（動物○）」「preschool children（年齢○）」。これでチェック表がすべて埋まりました！",
+      "speechText": "4さつめ。19ポンドでぎりぎりよさんまる。オーサーでエーまる、ほんぶんに、インジャードゴートでどうぶつまる、プリスクールチルドレンでねんれいまる。これでチェックひょうがすべてうまりました。",
+      "focusNodeId": "q5-book-4",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-b4-price", "m-b4-pic", "m-b4-animal", "m-b4-age"],
+      "currentMarkId": "m-b4-age",
+      "boardHighlightRowId": "b4",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": { "authorPic": "×", "budget": "○", "happy": "×", "animal": "○", "age": "×", "_alert": true },
+        "b4": {
+          "authorPic": { "value": "○", "evidence": "Pictures by: Author" },
+          "budget": { "value": "○", "evidence": "£19 ≤ £20" },
+          "happy": { "value": "○", "evidence": "become friends" },
+          "animal": { "value": "○", "evidence": "injured goat" },
+          "age": { "value": "○", "evidence": "preschool children" }
+        }
+      }
+    },
+    {
+      "id": "s13",
+      "stepId": "step4",
+      "chapter": "④ メール",
+      "stageType": "paper",
+      "tabId": "email",
+      "stageNodeIds": ["q5-email"],
+      "durationSec": 9,
+      "badge": "メールで問4確定＆問5の依頼！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "did not fit the target age range → 問4は③確定！ 最後の2文で「追加推薦」と「読み手再考」の依頼！",
+      "penNote": "年齢外＝③確定 / 2つの依頼",
+      "radarPoint": "age range で問4確定。reconsider ＝ フォームで「No」にした読み手の再考依頼！",
+      "narration": "メールを確認！1段落目に「did not fit the target age range（対象年齢に合わなかった）」とあるので3冊目 Panda Adventures が問4で確定！最後の2文で「追加推薦をメール」「最終日ボランティアの再考」の2依頼を仕留めます。",
+      "speechText": "メールをかくにん。1だんらくめに、ターゲットエイジレンジにあわなかったとあるので、3さつめパンダアドベンチャーズがとい4でかくてい。さいごの2ぶんで、ついかすいせんをメール、さいしゅうびボランティアのさいこう、の2いらいをしとめます。",
+      "activeMarkIds": ["m-email-age", "m-email-req1", "m-email-req2"],
+      "currentMarkId": "m-email-req1",
+      "boardHighlightRowId": "b3",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": { "authorPic": "×", "budget": "○", "happy": "×", "animal": "○", "age": "×", "_alert": true },
+        "b4": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" }
+      }
+    },
+    {
+      "id": "s14",
+      "stepId": "step5",
+      "chapter": "⑤ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "durationSec": 7,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "telop": "問1 [18]＝③（various countries → around the world）／ 問2 [19]＝④（book coupon → thank-you gift）",
+      "penNote": "18: ③ / 19: ④",
+      "radarPoint": "introduce → familiarise / book coupon → thank-you gift の言い換えが決め手。",
+      "narration": "設問に戻って答え合わせ！問1は「various countries → around the world」の言い換えで③！問2は場所・頻度・期間を消去し、「book coupon＝thank-you gift」の④が決め手！",
+      "speechText": "せつもんにもどってこたえあわせ。とい1は、ヴェアリアスカントリーズからアラウンドザワールドのいいかえで3ばん。とい2はばしょ・ひんど・きかんをしょうきょし、ブッククーポンがサンキューギフトの4ばんがきめてです。",
+      "activeMarkIds": [
+        "m-q1-purpose", "m-q2-true",
+        "m-q3-a", "m-q3-b", "m-q3-c", "m-q3-d",
+        "m-q4-not", "m-q5-email", "m-q5-two"
+      ],
+      "currentMarkId": "m-q2-true",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": { "authorPic": "×", "budget": "○", "happy": "×", "animal": "○", "age": "×", "_alert": true },
+        "b4": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" }
+      },
+      "choiceEffects": {
+        "q5-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q5-2": { "eliminated": [1, 2, 3], "correct": [4] }
+      },
+      "revealedSummaryIds": ["q5-1", "q5-2"]
+    },
+    {
+      "id": "s15",
+      "stepId": "step5",
+      "chapter": "⑤ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "durationSec": 7,
+      "badge": "答え合わせ：問3・問4",
+      "badgeType": "answer",
+      "telop": "問3 [20]＝⑤ B and D（3冊目でAとCが×）／ 問4 [21]＝③ Panda Adventures（10歳以上）",
+      "penNote": "20: ⑤ / 21: ③",
+      "radarPoint": "チェック表で即決：A・Cは3冊目で×、BとDだけ全冊○。問4は10歳以上の③。",
+      "narration": "問3は表のとおり3冊目でAとCがバツになったため、全冊クリアのB（20ポンド以下）とD（動物）で⑤！問4は対象年齢外の③ Panda Adventures で確定です。",
+      "speechText": "とい3はひょうのとおり、3さつめでエーとシーがばつになったため、ぜんさつクリアのビー、20ポンドいかとディー、どうぶつで5ばん。とい4はたいしょうねんれいがいの3ばん、パンダアドベンチャーズでかくていです。",
+      "activeMarkIds": [
+        "m-q1-purpose", "m-q2-true",
+        "m-q3-a", "m-q3-b", "m-q3-c", "m-q3-d",
+        "m-q4-not", "m-q5-email", "m-q5-two"
+      ],
+      "currentMarkId": "m-q4-not",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": { "authorPic": "×", "budget": "○", "happy": "×", "animal": "○", "age": "×", "_alert": true },
+        "b4": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" }
+      },
+      "choiceEffects": {
+        "q5-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q5-2": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q5-3": { "eliminated": [1, 2, 3, 4, 6], "correct": [5] },
+        "q5-4": { "eliminated": [1, 2, 4], "correct": [3] }
+      },
+      "revealedSummaryIds": ["q5-1", "q5-2", "q5-3", "q5-4"]
+    },
+    {
+      "id": "s16",
+      "stepId": "step5",
+      "chapter": "⑤ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "durationSec": 8,
+      "badge": "答え合わせ：問5 完走！",
+      "badgeType": "answer",
+      "telop": "問5 [22・23]＝③（Story Time参加）と ⑤（別の本を推薦）！ 第5問 16点満点攻略完了！",
+      "penNote": "22・23: ③・⑤ 完答！",
+      "radarPoint": "メールの最後の2文だけで2つとも確定！全文を訳さず第5問16点満点クリア。",
+      "narration": "最後の問5は、メールの依頼「ボランティア再考」＝③「Story Timeに参加」と、「追加の推薦」＝⑤「別の本を提案」！全文を訳さずに16点満点突破できました！",
+      "speechText": "さいごのとい5は、メールのいらい、ボランティアさいこうが3ばんストーリータイムにさんか、と、ついかのすいせんが5ばんべつのほんをていあん。ぜんぶんをやくさずに16てんまんてんとっぱできました。",
+      "subNote": "お疲れさまでした！気になるステップは下のバーから見直せます。",
+      "activeMarkIds": [
+        "m-q1-purpose", "m-q2-true",
+        "m-q3-a", "m-q3-b", "m-q3-c", "m-q3-d",
+        "m-q4-not", "m-q5-email", "m-q5-two"
+      ],
+      "currentMarkId": "m-q5-two",
+      "boardRows": {
+        "b1": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b2": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" },
+        "b3": { "authorPic": "×", "budget": "○", "happy": "×", "animal": "○", "age": "×", "_alert": true },
+        "b4": { "authorPic": "○", "budget": "○", "happy": "○", "animal": "○", "age": "○" }
+      },
+      "choiceEffects": {
+        "q5-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q5-2": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q5-3": { "eliminated": [1, 2, 3, 4, 6], "correct": [5] },
+        "q5-4": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q5-5": { "eliminated": [1, 2, 4, 6], "correct": [3, 5] }
+      },
+      "revealedSummaryIds": ["q5-1", "q5-2", "q5-3", "q5-4", "q5-5"]
+    }
+  ]
+}

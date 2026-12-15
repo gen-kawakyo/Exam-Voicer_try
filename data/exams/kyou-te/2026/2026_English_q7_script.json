@@ -1,0 +1,324 @@
+{
+  "contentType": "video-script",
+  "version": "1.0",
+  "title": "2026 共通テスト英語 第7問｜スライド検索攻略",
+  "target": {
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q7"
+  },
+  "tabs": [
+    {
+      "id": "slides",
+      "label": "スライド & 問1〜4",
+      "nodeIds": ["q7-slides", "q7-1", "q7-2", "q7-3", "q7-4"]
+    },
+    {
+      "id": "part1",
+      "label": "本文① (第1〜4段落)",
+      "nodeIds": ["q7-passage-1"]
+    },
+    {
+      "id": "part2",
+      "label": "本文② (第5〜7段落)",
+      "nodeIds": ["q7-passage-2"]
+    },
+    {
+      "id": "q5view",
+      "label": "問5 (4人の学生)",
+      "nodeIds": ["q7-5"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "🔬 プレゼン検索＆照合ボード",
+    "columns": [
+      { "key": "item", "label": "設問 / 人物" },
+      { "key": "status", "label": "判定" },
+      { "key": "summary", "label": "キーワード・根拠" }
+    ],
+    "initialRows": [
+      { "id": "q32", "cells": { "item": "問1 [32] 発生", "status": "", "summary": "要するに(In short)を探す" } },
+      { "id": "q33", "cells": { "item": "問2 [33] マイナス", "status": "", "summary": "過去の研究の効果" } },
+      { "id": "q34", "cells": { "item": "問2 [34] プラス", "status": "", "summary": "新しい研究の効果" } },
+      { "id": "q35", "cells": { "item": "問3 [35] 孵化", "status": "", "summary": "Incubation Period" } },
+      { "id": "q36", "cells": { "item": "問4 [36] 脳画像", "status": "", "summary": "Neuroimaging Research" } },
+      { "id": "ami", "cells": { "item": "問5 Ami", "status": "", "summary": "生活習慣チェック" } },
+      { "id": "barry", "cells": { "item": "問5 Barry", "status": "", "summary": "生活習慣チェック" } },
+      { "id": "chihiro", "cells": { "item": "問5 Chihiro", "status": "", "summary": "生活習慣チェック" } },
+      { "id": "dean", "cells": { "item": "問5 Dean", "status": "", "summary": "生活習慣チェック" } }
+    ]
+  },
+  "markDefs": {
+    "m-sl-occ": { "targetNodeId": "q7-slide-2", "matchText": "The Occurrence", "kind": "circle", "memo": "問1" },
+    "m-sl-eff": { "targetNodeId": "q7-slide-3", "matchText": "Possible Effects", "kind": "circle", "memo": "問2" },
+    "m-sl-inc": { "targetNodeId": "q7-slide-4", "matchText": "Incubation Period", "kind": "box", "memo": "問3検索語!" },
+    "m-sl-neu": { "targetNodeId": "q7-slide-5", "matchText": "Neuroimaging Research", "kind": "box", "memo": "問4検索語!" },
+    "m-q5-two": { "targetNodeId": "q7-5", "matchText": "two students", "kind": "underline" },
+    "m-q5-tips": { "targetNodeId": "q7-5", "matchText": "tips", "kind": "circle", "memo": "4つの助言" },
+
+    "m-p1-50": { "targetNodeId": "q7-passage-1", "matchText": "approximately 50% of the time we are awake", "kind": "alert", "memo": "ワナ! 起きてる時間" },
+    "m-p1-inshort": { "targetNodeId": "q7-passage-1", "matchText": "In short", "kind": "circle", "memo": "要するに" },
+    "m-p1-shift": { "targetNodeId": "q7-passage-1", "matchText": "a shift away from thoughts on the current task", "kind": "underline", "memo": "問1 [32]" },
+    "m-p1-neg": { "targetNodeId": "q7-passage-1", "matchText": "mental conditions such as depression", "kind": "underline", "memo": "問2-①" },
+    "m-p1-however": { "targetNodeId": "q7-passage-1", "matchText": "New research, however,", "kind": "triangle", "memo": "逆接!" },
+    "m-p1-creative": { "targetNodeId": "q7-passage-1", "matchText": "generate creative ideas", "kind": "underline", "memo": "問2-④" },
+    "m-p1-incub": { "targetNodeId": "q7-passage-1", "matchText": "incubation period", "kind": "box", "memo": "★発見!" },
+    "m-p1-sort": { "targetNodeId": "q7-passage-1", "matchText": "our brains are unconsciously sorting through pieces of information and associating them with the problem", "kind": "underline", "memo": "問3 [35]" },
+
+    "m-p2-passive": { "targetNodeId": "q7-passage-2", "matchText": "Previously, the brain was thought to be in a passive state", "kind": "alert", "memo": "昔の誤解×" },
+    "m-p2-neuro": { "targetNodeId": "q7-passage-2", "matchText": "neuroimaging research", "kind": "box", "memo": "★発見!" },
+    "m-p2-active": { "targetNodeId": "q7-passage-2", "matchText": "more than a dozen regions of the brain were found to be active", "kind": "underline", "memo": "問4 [36]" },
+    "m-p2-low": { "targetNodeId": "q7-passage-2", "matchText": "more active when participants were performing a low-effort task", "kind": "underline", "memo": "低負荷で活発" },
+
+    "m-p2-tips": { "targetNodeId": "q7-passage-2", "matchText": "four tips", "kind": "circle", "memo": "問5" },
+    "m-p2-tip1": { "targetNodeId": "q7-passage-2", "matchText": "taking a warm bath", "kind": "underline", "memo": "Tip① お風呂" },
+    "m-p2-tip2": { "targetNodeId": "q7-passage-2", "matchText": "relax in nature", "kind": "underline", "memo": "Tip② 自然" },
+    "m-p2-tip3": { "targetNodeId": "q7-passage-2", "matchText": "get enough quality sleep", "kind": "underline", "memo": "Tip③ 睡眠" },
+    "m-p2-tip4": { "targetNodeId": "q7-passage-2", "matchText": "notice any thoughts that occur before we get out of bed", "kind": "underline", "memo": "Tip④ 朝の思考" },
+
+    "m-st-ami1": { "targetNodeId": "q7-student-ami", "matchText": "stay up late", "kind": "alert", "memo": "Tip③違反 ×" },
+    "m-st-ami2": { "targetNodeId": "q7-student-ami", "matchText": "stay awake", "kind": "alert" },
+    "m-st-barry1": { "targetNodeId": "q7-student-barry", "matchText": "cycling along the riverbank", "kind": "underline", "memo": "Tip②一致 ○" },
+    "m-st-barry2": { "targetNodeId": "q7-student-barry", "matchText": "hiking around the countryside", "kind": "underline" },
+    "m-st-chihiro": { "targetNodeId": "q7-student-chihiro", "matchText": "visit my local hot springs", "kind": "underline", "memo": "Tip①一致 ○" },
+    "m-st-dean": { "targetNodeId": "q7-student-dean", "matchText": "check my phone to respond to my followers right after waking up", "kind": "alert", "memo": "Tip④違反 ×" }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": "導入",
+      "tabId": "slides",
+      "targetQuestion": "q7",
+      "durationSec": 6,
+      "badge": "第7問 攻略スタート",
+      "badgeType": "step",
+      "narration": "第7問「マインドワンダリング（心がさまようこと）」。論説文は長く見えますが、本文を読む前にスライドの下書きを見るだけで、探すべき場所がはっきり決まります！",
+      "subNote": "目標タイム：12〜14分 / まずはスライドの検索ワードを確定させます。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "chapter": "① スライド確認",
+      "tabId": "slides",
+      "targetQuestion": "q7-3",
+      "durationSec": 8,
+      "badge": "ステップ1：検索ワードを囲む",
+      "badgeType": "step",
+      "narration": "スライド2は発生、スライド3は2つの効果。そしてスライド4の「Incubation Period」とスライド5の「Neuroimaging Research」を大きく四角で囲み、本文で見つけたらブレーキをかけます！",
+      "focusNodeId": "q7-slides",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-sl-occ", "m-sl-eff", "m-sl-inc", "m-sl-neu"],
+      "currentMarkId": "m-sl-inc"
+    },
+    {
+      "id": "s3",
+      "chapter": "② 本文① 第2段落",
+      "tabId": "part1",
+      "targetQuestion": "q7-1",
+      "durationSec": 9,
+      "badge": "ワナ警報 ＆ まとめサイン！",
+      "badgeType": "alert",
+      "narration": "第1段落はロダンの導入なので読み飛ばし！第2段落の「起きている時間の約50パーセント」は、選択肢のワナに注意。直後の「In short（要するに）」に丸をつけ、「今の作業から思考が離れること」に線を引きます！",
+      "subNote": "選択肢①の「白昼夢を見ている時間の半分」というすり替えワナを回避！",
+      "activeMarkIds": ["m-p1-50", "m-p1-inshort", "m-p1-shift"],
+      "currentMarkId": "m-p1-shift",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" }
+      }
+    },
+    {
+      "id": "s4",
+      "chapter": "② 本文① 第3段落",
+      "tabId": "part1",
+      "targetQuestion": "q7-2",
+      "durationSec": 8,
+      "badge": "対比レーダー反応！",
+      "badgeType": "radar",
+      "narration": "第3段落は昔の研究と新しい研究の対比！まずマイナスの影響として「うつ病などのメンタルの状態」に線。次に「however」で逆転し、プラスの効果へと話が切り替わります！",
+      "activeMarkIds": ["m-p1-50", "m-p1-inshort", "m-p1-shift", "m-p1-neg", "m-p1-however"],
+      "currentMarkId": "m-p1-however",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" }
+      }
+    },
+    {
+      "id": "s5",
+      "chapter": "② 本文① 第4段落",
+      "tabId": "part1",
+      "targetQuestion": "q7-3",
+      "durationSec": 9,
+      "badge": "検索ワード発見！！",
+      "badgeType": "radar",
+      "narration": "第4段落の冒頭で「創造的なアイデアを生む（問2の2つ目）」を確保！さらに進むと、検索ワード「incubation period（孵化期間）」を発見！直後の「無意識に情報を整理し、問題と結びつけている」に二重線を引きます！",
+      "activeMarkIds": [
+        "m-p1-50", "m-p1-inshort", "m-p1-shift", "m-p1-neg", "m-p1-however",
+        "m-p1-creative", "m-p1-incub", "m-p1-sort"
+      ],
+      "currentMarkId": "m-p1-sort",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" }
+      }
+    },
+    {
+      "id": "s6",
+      "chapter": "③ 本文② 第5段落",
+      "tabId": "part2",
+      "targetQuestion": "q7-4",
+      "durationSec": 9,
+      "badge": "検索ワード2つ目発見！",
+      "badgeType": "radar",
+      "narration": "第5段落で「neuroimaging research」を発見！「以前は受動的（passive）と思われていた」という昔の誤解を消して、その後ろ「脳の12以上の領域が活動していた」に下線！さらに低負荷の作業ほど活発になります。",
+      "subNote": "ディーエムエヌ（DMN）は low-effort（低負荷）で活発になる点もチェック！",
+      "activeMarkIds": ["m-p2-passive", "m-p2-neuro", "m-p2-active", "m-p2-low"],
+      "currentMarkId": "m-p2-active",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" }
+      }
+    },
+    {
+      "id": "s7",
+      "chapter": "③ 本文② 第6段落",
+      "tabId": "part2",
+      "targetQuestion": "q7-5",
+      "durationSec": 9,
+      "badge": "問5：4つのTipsを回収！",
+      "badgeType": "radar",
+      "narration": "第6段落に「four tips（4つのヒント）」が登場！1つ目「温かいお風呂」。2つ目「外に出て自然でリラックス」。3つ目「十分な質の高い睡眠」。4つ目「朝ベッドを出る前に、浮かんだ思考に気づく」。この4つを持って問5へ！",
+      "activeMarkIds": [
+        "m-p2-passive", "m-p2-neuro", "m-p2-active", "m-p2-low",
+        "m-p2-tips", "m-p2-tip1", "m-p2-tip2", "m-p2-tip3", "m-p2-tip4"
+      ],
+      "currentMarkId": "m-p2-tip1",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" }
+      }
+    },
+    {
+      "id": "s8",
+      "chapter": "④ 問5 学生照合",
+      "tabId": "q5view",
+      "targetQuestion": "q7-5",
+      "durationSec": 8,
+      "badge": "Ami・Deanはルール違反！",
+      "badgeType": "alert",
+      "narration": "4人の学生を照合します。アミは「夜更かし＋緑茶で眠気覚まし」なので睡眠のヒント3に反してバツ！ディーンは「起きてすぐスマホ」で朝の思考タイムを潰しているのでヒント4に反してバツ！",
+      "focusNodeId": "q7-5-students",
+      "focusStyle": "alert",
+      "activeMarkIds": ["m-q5-two", "m-q5-tips", "m-st-ami1", "m-st-ami2", "m-st-dean"],
+      "currentMarkId": "m-st-dean",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" },
+        "ami": { "status": "×", "summary": "夜更かし・覚醒（Tip③違反）", "_alert": true },
+        "dean": { "status": "×", "summary": "起床直後スマホ（Tip④違反）", "_alert": true }
+      }
+    },
+    {
+      "id": "s9",
+      "chapter": "④ 問5 学生照合",
+      "tabId": "q5view",
+      "targetQuestion": "q7-5",
+      "durationSec": 8,
+      "badge": "Barry・Chihiroがドンピシャ！",
+      "badgeType": "answer",
+      "narration": "一方、バリーは「川岸サイクリングと田舎ハイキング」でヒント2の自然に一致！チヒロは「週末の温泉」でヒント1の温かいお風呂に完全一致！よって問5は「Barry and Chihiro」の④で確定です！",
+      "focusNodeId": "q7-5-students",
+      "focusStyle": "normal",
+      "activeMarkIds": [
+        "m-q5-two", "m-q5-tips",
+        "m-st-ami1", "m-st-ami2", "m-st-dean",
+        "m-st-barry1", "m-st-barry2", "m-st-chihiro"
+      ],
+      "currentMarkId": "m-st-chihiro",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" },
+        "ami": { "status": "×", "summary": "夜更かし・覚醒（Tip③違反）", "_alert": true },
+        "barry": { "status": "○", "summary": "川岸・田舎ハイク（Tip②一致）" },
+        "chihiro": { "status": "○", "summary": "温泉でリラックス（Tip①一致）" },
+        "dean": { "status": "×", "summary": "起床直後スマホ（Tip④違反）", "_alert": true }
+      },
+      "choiceEffects": {
+        "q7-5": { "eliminated": [1, 2, 3, 5, 6], "correct": [4] }
+      }
+    },
+    {
+      "id": "s10",
+      "chapter": "⑤ 答え合わせ",
+      "tabId": "slides",
+      "targetQuestion": "q7-1",
+      "durationSec": 8,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "narration": "スライドの設問をまとめて確認！問1は50パーセントのワナを切って「進行中の活動から意識が離れる時」の③！問2はマイナス効果の①とプラス効果の④！ミスや運転は逆なので切れます！",
+      "activeMarkIds": ["m-sl-occ", "m-sl-eff", "m-sl-inc", "m-sl-neu"],
+      "currentMarkId": "m-sl-eff",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" },
+        "ami": { "status": "×", "summary": "夜更かし・覚醒（Tip③違反）", "_alert": true },
+        "barry": { "status": "○", "summary": "川岸・田舎ハイク（Tip②一致）" },
+        "chihiro": { "status": "○", "summary": "温泉でリラックス（Tip①一致）" },
+        "dean": { "status": "×", "summary": "起床直後スマホ（Tip④違反）", "_alert": true }
+      },
+      "choiceEffects": {
+        "q7-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q7-2": { "eliminated": [2, 3, 5], "correct": [1, 4] }
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": "⑤ 答え合わせ",
+      "tabId": "slides",
+      "targetQuestion": "q7-3",
+      "durationSec": 8,
+      "badge": "答え合わせ：問3・問4 完走！",
+      "badgeType": "answer",
+      "narration": "問3は「脳が情報を新しい形で整理する」の②！問4は「複数の脳領域が働いている」の①！見出し語を検索して、その周囲だけ精密に読む戦略で、長い論説文も完璧に攻略できました！",
+      "subNote": "お疲れさまでした！第8問もこの調子で突破しましょう。",
+      "activeMarkIds": ["m-sl-occ", "m-sl-eff", "m-sl-inc", "m-sl-neu"],
+      "currentMarkId": "m-sl-neu",
+      "boardRows": {
+        "q32": { "status": "○", "summary": "進行中の作業から意識が離れる時" },
+        "q33": { "status": "○", "summary": "① メンタルヘルスに影響" },
+        "q34": { "status": "○", "summary": "④ 新しいアイデアを与える" },
+        "q35": { "status": "○", "summary": "② 脳が情報を新しい形で整理" },
+        "q36": { "status": "○", "summary": "① 複数の脳領域が働いている" },
+        "ami": { "status": "×", "summary": "夜更かし・覚醒（Tip③違反）", "_alert": true },
+        "barry": { "status": "○", "summary": "川岸・田舎ハイク（Tip②一致）" },
+        "chihiro": { "status": "○", "summary": "温泉でリラックス（Tip①一致）" },
+        "dean": { "status": "×", "summary": "起床直後スマホ（Tip④違反）", "_alert": true }
+      },
+      "choiceEffects": {
+        "q7-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q7-2": { "eliminated": [2, 3, 5], "correct": [1, 4] },
+        "q7-3": { "eliminated": [1, 3, 4], "correct": [2] },
+        "q7-4": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q7-5": { "eliminated": [1, 2, 3, 5, 6], "correct": [4] }
+      }
+    }
+  ]
+}

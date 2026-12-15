@@ -1,0 +1,897 @@
+{
+  "contentType": "exam",
+  "year": 2026,
+  "prefecture": "Kyotsu",
+  "subject": "English",
+  "source": "question",
+  "writingMode": "horizontal-tb",
+  "isVertical": false,
+  "isVerticalAllowed": true,
+  "children": [
+    {
+      "type": "container",
+      "id": "q8",
+      "children": [
+        {
+          "type": "title",
+          "content": "第８問　<span style=\"font-size:0.9rem; font-weight:normal;\">（配点 17）</span>",
+          "style": {
+            "fontWeight": "bold",
+            "marginBottom": "0"
+          }
+        },
+        {
+          "type": "text-block",
+          "id": "q8-intro",
+          "content": "You are working on an essay about <strong>sports and technology</strong>, following the steps below:<br><br><strong>Step 1:</strong> Read a range of opinions gathered from the Internet about sports and technology.<br><strong>Step 2:</strong> Take a position on sports and technology.<br><strong>Step 3:</strong> Create an outline for your essay using additional sources.",
+          "style": {
+            "marginTop": "0.5rem",
+            "marginBottom": "1rem",
+            "lineHeight": "1.65"
+          }
+        },
+        {
+          "type": "container",
+          "id": "q8-step1-block",
+          "children": [
+            {
+              "type": "title",
+              "content": "▶ [Step 1] Read a range of opinions",
+              "style": {
+                "fontSize": "1rem",
+                "fontWeight": "bold",
+                "marginBottom": "0.6rem"
+              }
+            },
+            {
+              "type": "container",
+              "id": "q8-opinions",
+              "meta": {
+                "hierarchyRole": "passage",
+                "hierarchyLevel": 5
+              },
+              "style": {
+                "border": "1px solid #1e293b",
+                "backgroundColor": "#ffffff",
+                "marginBottom": "1rem"
+              },
+              "children": [
+                {
+                  "type": "container",
+                  "id": "q8-op-akane",
+                  "style": {
+                    "padding": "0.75rem 1rem",
+                    "borderBottom": "1px solid #1e293b"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "<strong>Akane (social worker)</strong>",
+                      "style": {
+                        "marginBottom": "0.3rem"
+                      }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "There is a strong relationship between the number of Olympic medals a country has and its wealth. If the cost of doing a sport is high, then only those with money can participate in it. Sports should be for all of us, as it benefits our physical and mental health. I am concerned that the continuing development of high-tech, expensive equipment may discourage ordinary people from taking up certain sports.",
+                      "style": {
+                        "lineHeight": "1.65"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "container",
+                  "id": "q8-op-fiona",
+                  "style": {
+                    "padding": "0.75rem 1rem",
+                    "borderBottom": "1px solid #1e293b"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "<strong>Fiona (physical trainer)</strong>",
+                      "style": {
+                        "marginBottom": "0.3rem"
+                      }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "“Performance” should be seen as the sum of the athlete’s own abilities plus the equipment available to them. All athletes want to use equipment that will maximize their performance. I understand this, but I can also think of some problematic cases. Suppose that two teams with the same ability are in a rowing race. The team with a newer boat model completes the race a fraction of a second faster. This might not be considered fair.",
+                      "style": {
+                        "lineHeight": "1.65"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "container",
+                  "id": "q8-op-jack",
+                  "style": {
+                    "padding": "0.75rem 1rem",
+                    "borderBottom": "1px solid #1e293b"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "<strong>Jack (journalist)</strong>",
+                      "style": {
+                        "marginBottom": "0.3rem"
+                      }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "Technology makes sports more thrilling for fans. We are fascinated by new achievements, so sports receive a high level of attention when records are broken. Sports fans, say of the Olympics, want to see their favorite skiers and skaters race faster. Our world is rapidly changing, and society expects to see those changes in sports as well. If records are never broken, then sports become dull for fans.",
+                      "style": {
+                        "lineHeight": "1.65"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "container",
+                  "id": "q8-op-michael",
+                  "style": {
+                    "padding": "0.75rem 1rem",
+                    "borderBottom": "1px solid #1e293b"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "<strong>Michael (retired swimmer)</strong>",
+                      "style": {
+                        "marginBottom": "0.3rem"
+                      }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "From elementary school, I practiced swimming seven days a week all year round. Swimming did not require expensive equipment and I used our community pool, which cost little. Through intense training over a period of years, I was able to win my state championship. To me, the spirit of sport is putting in the work to maximize your physical ability. New equipment giving advantages to one athlete over a harder-working one is an injustice.",
+                      "style": {
+                        "lineHeight": "1.65"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "container",
+                  "id": "q8-op-tamara",
+                  "style": {
+                    "padding": "0.75rem 1rem"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "<strong>Tamara (tennis coach)</strong>",
+                      "style": {
+                        "marginBottom": "0.3rem"
+                      }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "I am old enough to remember the transition from wooden tennis rackets to so-called “oversized” graphite ones. Players now hit the ball harder; the new rackets also enable us to control the ball better. Is this a problem? No one complains about the new rackets anymore. Sports equipment is continually changing. Innovation in sports technology has improved the quality of games.",
+                      "style": {
+                        "lineHeight": "1.65"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-1",
+              "style": {
+                "marginTop": "1rem"
+              },
+              "children": [
+                {
+                  "type": "row",
+                  "style": {
+                    "display": "grid",
+                    "gridTemplateColumns": "3rem 1fr",
+                    "alignItems": "start"
+                  },
+                  "children": [
+                    {
+                      "type": "label",
+                      "content": "問 １"
+                    },
+                    {
+                      "type": "container",
+                      "style": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "0.5rem"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Which of the following best summarizes Akane’s opinion?　<span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">38</span>"
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.3rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　Athletic ability cannot be developed using advanced technology."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　Olympic games will be less exciting with the latest equipment."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　Technology can benefit the physical health of elite athletes."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　The cost of sports might be a barrier for people’s participation."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-2",
+              "style": {
+                "marginTop": "1rem"
+              },
+              "children": [
+                {
+                  "type": "row",
+                  "style": {
+                    "display": "grid",
+                    "gridTemplateColumns": "3rem 1fr",
+                    "alignItems": "start"
+                  },
+                  "children": [
+                    {
+                      "type": "label",
+                      "content": "問 ２"
+                    },
+                    {
+                      "type": "container",
+                      "style": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "0.5rem"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Both Fiona and Michael mention that <span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">39</span> ."
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.3rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　advanced technology can give unfair advantages to some athletes"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　equipment should be considered a part of an athlete’s performance"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　the spirit of sport is based on hard work and physical ability"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　water sports should require training without technology"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "id": "q8-3",
+          "style": {
+            "marginTop": "1.25rem"
+          },
+          "children": [
+            {
+              "type": "title",
+              "content": "▶ [Step 2] Take a position",
+              "style": {
+                "fontSize": "1rem",
+                "fontWeight": "bold",
+                "marginBottom": "0.6rem"
+              }
+            },
+            {
+              "type": "row",
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "3rem 1fr",
+                "alignItems": "start"
+              },
+              "children": [
+                {
+                  "type": "label",
+                  "content": "問 ３"
+                },
+                {
+                  "type": "container",
+                  "style": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "0.75rem"
+                  },
+                  "children": [
+                    {
+                      "type": "text-block",
+                      "content": "With the above opinions in mind, you have taken a position on sports and technology and written some notes below. Choose the best options to complete <span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">40</span> ― <span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">42</span> .　(You must have <u>all</u> of <span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">40</span> ― <span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">42</span> correct to get points.)",
+                      "style": {
+                        "lineHeight": "1.7"
+                      }
+                    },
+                    {
+                      "type": "container",
+                      "id": "q8-step2-box",
+                      "style": {
+                        "border": "1px solid #1e293b",
+                        "padding": "0.75rem 1rem",
+                        "backgroundColor": "#ffffff"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "POSITION: We should accept advancements in sports equipment technology.",
+                          "style": {
+                            "fontWeight": "600",
+                            "marginBottom": "0.4rem"
+                          }
+                        },
+                        {
+                          "type": "text-block",
+                          "content": "・<span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">40</span> and <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">41</span> support this position the most.<br>・An idea shared by these two people is that <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">42</span> .",
+                          "style": {
+                            "lineHeight": "1.8"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "container",
+                      "id": "q8-3-who",
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Options for <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">40</span> and <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">41</span>　(the order does not matter):",
+                          "style": {
+                            "marginBottom": "0.35rem"
+                          }
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.25rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　Akane"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　Fiona"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　Jack"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　Michael"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "⑤　Tamara"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "container",
+                      "id": "q8-3-idea",
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Options for <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">42</span> :",
+                          "style": {
+                            "marginBottom": "0.35rem"
+                          }
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.25rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　advancements in technology promote the evolution of sports"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　athletes play a role in the enhancement of sports equipment"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　technology contributes to the breaking of sporting records"
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　technology helps improve the experience of playing sports"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "id": "q8-step3-block",
+          "style": {
+            "marginTop": "1.25rem"
+          },
+          "children": [
+            {
+              "type": "title",
+              "content": "▶ [Step 3] Create an outline for your essay",
+              "style": {
+                "fontSize": "1rem",
+                "fontWeight": "bold",
+                "marginBottom": "0.6rem"
+              }
+            },
+            {
+              "type": "container",
+              "id": "q8-essay-outline",
+              "style": {
+                "border": "1px solid #1e293b",
+                "padding": "0.9rem 1.2rem",
+                "backgroundColor": "#ffffff",
+                "marginBottom": "1rem"
+              },
+              "children": [
+                {
+                  "type": "title",
+                  "content": "Technology in Sports",
+                  "style": {
+                    "fontSize": "1.05rem",
+                    "fontWeight": "bold",
+                    "textAlign": "center",
+                    "marginBottom": "0.65rem"
+                  }
+                },
+                {
+                  "type": "text-block",
+                  "content": "<strong>Introduction</strong><br>There are some issues with sports technology, but because of its current and potential contributions, we should accept it.",
+                  "style": {
+                    "lineHeight": "1.65",
+                    "marginBottom": "0.6rem"
+                  }
+                },
+                {
+                  "type": "text-block",
+                  "content": "<strong>Body</strong><br>● REASON 1: [the common idea in Step 2]<br>● REASON 2: <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">43</span> [based on Source A]<br>● REASON 3: Advanced technology in sports equipment can contribute to injury prevention. [based on support from Source B: <span style=\"display:inline-block; border:1px solid #333; border-radius:2px; padding:0 8px; min-width:32px; text-align:center; font-weight:bold;\">44</span> ]",
+                  "style": {
+                    "lineHeight": "1.8",
+                    "marginBottom": "0.6rem"
+                  }
+                },
+                {
+                  "type": "text-block",
+                  "content": "<strong>Conclusion</strong><br>Upon considering the aspects above, advancements in sports technology should be accepted.",
+                  "style": {
+                    "lineHeight": "1.65"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-source-a",
+              "style": {
+                "border": "1px solid #1e293b",
+                "padding": "0.9rem 1.2rem",
+                "backgroundColor": "#ffffff",
+                "marginBottom": "1rem"
+              },
+              "children": [
+                {
+                  "type": "text-block",
+                  "content": "<strong>Source A</strong>",
+                  "style": {
+                    "marginBottom": "0.35rem"
+                  }
+                },
+                {
+                  "type": "text-block",
+                  "content": "Sports technology makes sports better for everyone. On the other hand, it is sometimes argued that technology can threaten the integrity or value of a sport. This threat comes when new technology enables athletes to do their sport too easily or is only accessible to certain athletes, giving them an advantage. Wise regulation can ensure that this does not happen. For example, in 2016, a new running shoe was developed that improved runners’ times by up to 4%. People in the running world became concerned that it could damage the sport’s integrity. In 2020, World Athletics set concrete specifications for running shoes and regulations on their materials. It also created a rule that any shoe used in a race had to be available on the market for at least four months beforehand. As a result of these measures, no running shoe could be constructed in a way that made running too easy and every runner could benefit from new technology.",
+                  "style": {
+                    "lineHeight": "1.7"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-4",
+              "style": {
+                "marginBottom": "1.25rem"
+              },
+              "children": [
+                {
+                  "type": "row",
+                  "style": {
+                    "display": "grid",
+                    "gridTemplateColumns": "3rem 1fr",
+                    "alignItems": "start"
+                  },
+                  "children": [
+                    {
+                      "type": "label",
+                      "content": "問 ４"
+                    },
+                    {
+                      "type": "container",
+                      "style": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "0.5rem"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Based on Source A, which of the following is the most appropriate for REASON 2 in the essay outline?　<span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">43</span>"
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.3rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　New technology will make a sport more accessible and thus motivate more people to start it."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　New technology with regulation improves the sporting experience while maintaining a sport’s value."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　The introduction of new technology can enhance the integrity of a sport by making it easier."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　The regulation of new technology may lower the integrity of a sport by discouraging innovation."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-source-b",
+              "style": {
+                "border": "1px solid #1e293b",
+                "padding": "0.9rem 1.2rem",
+                "backgroundColor": "#ffffff",
+                "marginBottom": "1rem"
+              },
+              "children": [
+                {
+                  "type": "text-block",
+                  "content": "<strong>Source B</strong>",
+                  "style": {
+                    "marginBottom": "0.35rem"
+                  }
+                },
+                {
+                  "type": "text-block",
+                  "content": "A sporting company released a new type of running shoe that uses advanced technology. To investigate user experience, they conducted surveys on three groups of runners each consisting of 100 people: recreational runners, student-athletes, and professional athletes. Some of the data from this survey is given below. The graph shows the number of people who responded positively to some of the shoe features.",
+                  "style": {
+                    "lineHeight": "1.7",
+                    "marginBottom": "0.75rem"
+                  }
+                },
+                {
+                  "type": "image-block",
+                  "content": "images/26ky_ei_q8_source_b.png",
+                  "style": {
+                    "width": "100%",
+                    "marginBottom": "0.75rem"
+                  }
+                },
+                {
+                  "type": "table",
+                  "id": "q8-source-b-table",
+                  "style": {
+                    "width": "100%",
+                    "borderCollapse": "collapse",
+                    "fontSize": "0.88rem"
+                  },
+                  "children": [
+                    {
+                      "type": "tr",
+                      "children": [
+                        {
+                          "type": "th",
+                          "content": "Shoe feature (各100名中)",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "backgroundColor": "#f1f5f9",
+                            "textAlign": "left"
+                          }
+                        },
+                        {
+                          "type": "th",
+                          "content": "recreational runners",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "backgroundColor": "#f1f5f9",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "th",
+                          "content": "student-athletes",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "backgroundColor": "#f1f5f9",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "th",
+                          "content": "professional athletes",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "backgroundColor": "#f1f5f9",
+                            "textAlign": "center"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "tr",
+                      "id": "q8-sb-row-comfort",
+                      "children": [
+                        {
+                          "type": "td",
+                          "content": "shoe comfort",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "fontWeight": "600"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "72",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "74",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "82",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "tr",
+                      "id": "q8-sb-row-design",
+                      "children": [
+                        {
+                          "type": "td",
+                          "content": "design of the shoes",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "fontWeight": "600"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "42",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "57",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "55",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "tr",
+                      "id": "q8-sb-row-burden",
+                      "children": [
+                        {
+                          "type": "td",
+                          "content": "reduced burden on legs",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "fontWeight": "600"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "51",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "57",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        },
+                        {
+                          "type": "td",
+                          "content": "69",
+                          "style": {
+                            "border": "1px solid #1e293b",
+                            "padding": "6px 8px",
+                            "textAlign": "center"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "id": "q8-5",
+              "children": [
+                {
+                  "type": "row",
+                  "style": {
+                    "display": "grid",
+                    "gridTemplateColumns": "3rem 1fr",
+                    "alignItems": "start"
+                  },
+                  "children": [
+                    {
+                      "type": "label",
+                      "content": "問 ５"
+                    },
+                    {
+                      "type": "container",
+                      "style": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "gap": "0.5rem"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Based on Source B, which of the following best supports REASON 3 in the essay outline?　<span style=\"display:inline-block; border:1px solid #333; border-radius:3px; padding:0 8px; min-width:32px; text-align:center; margin:0 2px; font-weight:bold;\">44</span>"
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "1fr",
+                            "gap": "0.4rem"
+                          },
+                          "children": [
+                            {
+                              "type": "text-block",
+                              "content": "①　Advanced technology in shoes may encourage more students to run regularly. This is supported by the data; student-athletes rated the running shoes higher than the other groups in two of three features."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "②　In addition to preventing injury, the running shoes are pleasant to wear. This can be concluded by the fact that more than three quarters of the respondents in each group felt the shoes were comfortable."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "③　More than half of the runners in each group felt the burden on their legs was reduced. This implies that people may maintain better physical condition thanks to the technology."
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "④　The effectiveness of the new shoe was most evident for recreational runners with more than half feeling less burden on their legs. Advanced equipment can contribute to enjoying running for a longer period of time."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
