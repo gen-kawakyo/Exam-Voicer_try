@@ -1,0 +1,444 @@
+{
+  "contentType": "exam",
+  "schemaVersion": "2.0",
+  "examId": "2026-kanagawa-english-q7",
+  "year": 2026,
+  "prefecture": "Kanagawa",
+  "examType": "神奈川県公立",
+  "session": "本試験",
+  "subject": "English",
+  "questionNumber": 7,
+  "title": "問7：修学旅行プラン＆電子書籍アンケート",
+  "points": 10,
+  "targetTimeMin": 4,
+  "genre": ["対話", "活動一覧表", "アンケート"],
+  "writingMode": "horizontal-tb",
+  "isVertical": false,
+  "isVerticalAllowed": true,
+  "children": [
+    {
+      "type": "container",
+      "id": "q7",
+      "children": [
+        {
+          "type": "title",
+          "content": "問 ７　<span style=\"font-size:0.9rem; font-weight:normal;\">（配点 10）</span>",
+          "style": {
+            "fontWeight": "bold",
+            "marginBottom": "0"
+          }
+        },
+        {
+          "type": "text-block",
+          "id": "q7-intro",
+          "meta": {
+            "hierarchyRole": "intro",
+            "speechLang": "ja-JP"
+          },
+          "content": "次の(ア)の英文と活動一覧（Activity List）、(イ)の英文とメモ（Memo）やコメント（Comments）について、それぞれあとの Question の答えとして最も適するものを、1～5の中からそれぞれ一つずつ選び、その番号を答えなさい。",
+          "style": {
+            "marginTop": "0.3rem",
+            "marginBottom": "1.2rem",
+            "lineHeight": "1.6"
+          }
+        },
+        {
+          "type": "container",
+          "id": "q7-a",
+          "style": {
+            "marginBottom": "1.5rem"
+          },
+          "children": [
+            {
+              "type": "row",
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "2rem 1fr",
+                "alignItems": "start"
+              },
+              "children": [
+                {
+                  "type": "label",
+                  "content": "(ア)",
+                  "style": { "fontWeight": "bold" }
+                },
+                {
+                  "type": "container",
+                  "style": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "0.8rem"
+                  },
+                  "children": [
+                    {
+                      "type": "container",
+                      "id": "q7-a-passage",
+                      "meta": { "hierarchyRole": "passage" },
+                      "style": {
+                        "border": "1px solid #1e293b",
+                        "backgroundColor": "#ffffff"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "id": "q7-a-intro",
+                          "content": "Maki and Beth are classmates at Kaede High School. Beth is from the U.S. They are talking about Activity List on the third day of their school trip. They need to choose one of the three plans.",
+                          "style": {
+                            "fontStyle": "italic",
+                            "lineHeight": "1.6",
+                            "padding": "0.5rem 0.8rem",
+                            "borderBottom": "1px solid #1e293b"
+                          }
+                        },
+                        {
+                          "type": "grid-box",
+                          "id": "q7-a-dialogue",
+                          "style": {
+                            "display": "grid",
+                            "gridTemplateColumns": "70px 1fr",
+                            "gap": "0.25rem 0.5rem",
+                            "lineHeight": "1.6",
+                            "padding": "0.6rem 0.8rem",
+                            "borderBottom": "1px solid #1e293b"
+                          },
+                          "children": [
+                            { "type": "text-block", "content": "Maki :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Beth, which activity would you like to try?" },
+                            { "type": "text-block", "content": "Beth :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "I’ve never touched dolphins, so how about the plan with Kamome *Aquarium?" },
+                            { "type": "text-block", "content": "Maki :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "That activity sounds good, but I’m afraid of looking at the view from the tall tower." },
+                            { "type": "text-block", "content": "Beth :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "I see. Let’s check the other plans." },
+                            { "type": "text-block", "content": "Maki :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Thanks. Would you like to try sports on the beach?" },
+                            { "type": "text-block", "content": "Beth :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Yes, but I always went fishing with my family in the U.S., so how about the last one?" },
+                            { "type": "text-block", "content": "Maki :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "In this plan, we can learn the local dances and make a gift for our families. Are you interested in learning about traditional culture?" },
+                            { "type": "text-block", "content": "Beth :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Yes. How about you?" },
+                            { "type": "text-block", "content": "Maki :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Me, too. Let’s join this plan." },
+                            { "type": "text-block", "content": "Beth :", "style": { "fontWeight": "bold" } },
+                            { "type": "text-block", "content": "Sounds great!" }
+                          ]
+                        },
+                        {
+                          "type": "container",
+                          "id": "q7-a-table",
+                          "meta": { "hierarchyRole": "table", "sectionLabel": "Activity List" },
+                          "style": { "padding": "0.6rem 0.8rem" },
+                          "children": [
+                            {
+                              "type": "title",
+                              "content": "Activity List",
+                              "style": { "fontWeight": "bold", "marginBottom": "0.3rem" }
+                            },
+                            {
+                              "type": "table",
+                              "style": { "width": "100%", "borderCollapse": "collapse" },
+                              "children": [
+                                {
+                                  "type": "tr",
+                                  "children": [
+                                    {
+                                      "type": "th",
+                                      "content": "Plan",
+                                      "rowSpan": 2,
+                                      "style": { "fontWeight": "bold", "backgroundColor": "#f1f5f9", "textAlign": "center", "border": "1px solid #1e293b", "width": "12%", "padding": "0.3rem" }
+                                    },
+                                    {
+                                      "type": "th",
+                                      "content": "Place",
+                                      "rowSpan": 2,
+                                      "style": { "fontWeight": "bold", "backgroundColor": "#f1f5f9", "textAlign": "center", "border": "1px solid #1e293b", "width": "20%", "padding": "0.3rem" }
+                                    },
+                                    {
+                                      "type": "th",
+                                      "content": "9 a.m. – 11:30 a.m.",
+                                      "style": { "fontWeight": "bold", "backgroundColor": "#f1f5f9", "textAlign": "center", "border": "1px solid #1e293b", "width": "34%", "padding": "0.3rem" }
+                                    },
+                                    {
+                                      "type": "th",
+                                      "content": "1 p.m. – 3:30 p.m.",
+                                      "style": { "fontWeight": "bold", "backgroundColor": "#f1f5f9", "textAlign": "center", "border": "1px solid #1e293b", "width": "34%", "padding": "0.3rem" }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "tr",
+                                  "children": [
+                                    {
+                                      "type": "th",
+                                      "content": "You can",
+                                      "colSpan": 2,
+                                      "style": { "fontWeight": "bold", "backgroundColor": "#f8fafc", "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.25rem" }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "tr",
+                                  "id": "q7-a-plan-a",
+                                  "children": [
+                                    { "type": "td", "content": "Plan A", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "Nagisa Beach", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Enjoy some sports on the beach", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Take a boat and go fishing in the sea", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } }
+                                  ]
+                                },
+                                {
+                                  "type": "tr",
+                                  "id": "q7-a-plan-b",
+                                  "children": [
+                                    { "type": "td", "content": "Plan B", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "Kamome City", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Walk around the city and see the good view from Kamome High Tower", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Watch and touch dolphins at Kamome Aquarium", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } }
+                                  ]
+                                },
+                                {
+                                  "type": "tr",
+                                  "id": "q7-a-plan-c",
+                                  "children": [
+                                    { "type": "td", "content": "Plan C", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "Momiji *Village", "style": { "textAlign": "center", "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Learn traditional local dances at the tourist center", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } },
+                                    { "type": "td", "content": "･ Make an original Japanese cup at a local house in the village", "style": { "border": "1px solid #1e293b", "padding": "0.3rem" } }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "container",
+                      "id": "q7-a-q",
+                      "meta": { "hierarchyRole": "question" },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Question : Where will Maki and Beth go in the afternoon on the third day of their school trip?",
+                          "style": { "fontWeight": "bold", "marginBottom": "0.5rem" }
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": { "display": "grid", "gridTemplateColumns": "1fr", "gap": "0.3rem" },
+                          "children": [
+                            { "type": "text-block", "content": "①　Nagisa Beach." },
+                            { "type": "text-block", "content": "②　Kamome Aquarium." },
+                            { "type": "text-block", "content": "③　Kamome High Tower." },
+                            { "type": "text-block", "content": "④　The tourist center in Momiji Village." },
+                            { "type": "text-block", "content": "⑤　A local house in Momiji Village." }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "hr",
+                      "style": { "margin": "0.2rem 0" }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "* Aquarium：水族館　　Village：村",
+                      "meta": { "speechLang": "ja-JP" },
+                      "style": { "fontSize": "0.85rem", "color": "#475569" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "id": "q7-b",
+          "children": [
+            {
+              "type": "row",
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "2rem 1fr",
+                "alignItems": "start"
+              },
+              "children": [
+                {
+                  "type": "label",
+                  "content": "(イ)",
+                  "style": { "fontWeight": "bold" }
+                },
+                {
+                  "type": "container",
+                  "style": {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "0.8rem"
+                  },
+                  "children": [
+                    {
+                      "type": "container",
+                      "id": "q7-b-passage",
+                      "meta": { "hierarchyRole": "passage" },
+                      "style": {
+                        "border": "1px solid #1e293b",
+                        "backgroundColor": "#ffffff"
+                      },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "id": "q7-b-intro",
+                          "content": "Mika is a member of the library *committee in Kamome High School. Last year, her school started the *e-book borrowing system in the school library. Last month, she *conducted a survey about this system. She got six comments from the survey and took a memo.",
+                          "style": {
+                            "fontStyle": "italic",
+                            "lineHeight": "1.6",
+                            "padding": "0.5rem 0.8rem",
+                            "borderBottom": "1px solid #1e293b"
+                          }
+                        },
+                        {
+                          "type": "container",
+                          "id": "q7-b-memo",
+                          "meta": { "sectionLabel": "Memo" },
+                          "style": {
+                            "backgroundColor": "#ffffff",
+                            "padding": "0.6rem 0.8rem",
+                            "borderBottom": "1px solid #1e293b"
+                          },
+                          "children": [
+                            {
+                              "type": "title",
+                              "content": "Memo",
+                              "style": { "fontWeight": "bold", "marginBottom": "0.25rem" }
+                            },
+                            {
+                              "type": "text-block",
+                              "content": "According to the comments, <span style=\"display:inline-block; border:1px solid #1e293b; padding:0 8px; min-width:72px; text-align:center; margin:0 2px;\">　　</span> don’t use this system now, though they tried it before. So, next week, I’ll talk with them to understand more about their problems.",
+                              "style": { "lineHeight": "1.8" }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "container",
+                          "id": "q7-b-comments",
+                          "style": { "padding": "0.6rem 0.8rem" },
+                          "children": [
+                            {
+                              "type": "title",
+                              "content": "Comments",
+                              "style": { "fontWeight": "bold", "marginBottom": "0.5rem" }
+                            },
+                            {
+                              "type": "grid-box",
+                              "style": { "display": "grid", "gridTemplateColumns": "1fr", "gap": "0.8rem" },
+                              "children": [
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c1",
+                                  "meta": { "sectionLabel": "1. Ms. Honda" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Ms. Honda（Teacher）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "My eyes are not good, so it’s difficult for me to read small words. With paper books, I need special glasses, and I get tired easily. With this system, I can make the words bigger and change the colors, so reading has become easier.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                },
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c2",
+                                  "meta": { "sectionLabel": "2. Olivia" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Olivia（Student）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "I like reading very much, so I used this system before. But it was not easy. When I tried it at home, I didn’t know how to use it well or who could help me. I’ve stopped using it.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                },
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c3",
+                                  "meta": { "sectionLabel": "3. Takuya" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Takuya（Student）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "My club activities keep me busy. I don’t have time to use the school library while it is open. With this system, I can read books on my *tablet anywhere, so I read more books.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                },
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c4",
+                                  "meta": { "sectionLabel": "4. Hana" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Hana（Student）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "I always look for new stories. A few years ago, I often bought more than ten books in a month. However, I couldn’t do that after my *bookshelf at home became full. With this system, I can find new stories easily and read them without worrying about space at home.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                },
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c5",
+                                  "meta": { "sectionLabel": "5. Mr. Green" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Mr. Green（Teacher）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "This system can recommend e-books to us. At first, I liked this idea because I wanted to try something new. However, when I tried this system, the recommended book was not interesting. Since then, I haven’t touched this system.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                },
+                                {
+                                  "type": "container",
+                                  "id": "q7-b-c6",
+                                  "meta": { "sectionLabel": "6. Ken" },
+                                  "style": { "border": "1px solid #cbd5e1", "borderRadius": "6px", "padding": "0.5rem 0.7rem" },
+                                  "children": [
+                                    { "type": "text-block", "content": "From Ken（Student）", "style": { "fontWeight": "bold", "marginBottom": "0.2rem" } },
+                                    { "type": "text-block", "content": "I have never tried this system because it’s not necessary for me. I like reading my favorite books many times. My bookshelf in my room is full of them. When I go out, I always take one with me. When I read it again and again, I can really feel that the book is mine.", "style": { "lineHeight": "1.65" } }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "container",
+                      "id": "q7-b-q",
+                      "meta": { "hierarchyRole": "question" },
+                      "children": [
+                        {
+                          "type": "text-block",
+                          "content": "Question : What will be in <span style=\"display:inline-block; border:1px solid #1e293b; padding:0 8px; min-width:56px; text-align:center; margin:0 2px;\">　　</span> ?",
+                          "style": { "fontWeight": "bold", "marginBottom": "0.5rem" }
+                        },
+                        {
+                          "type": "grid-box",
+                          "style": { "display": "grid", "gridTemplateColumns": "repeat(2, 1fr)", "gap": "0.3rem 0.6rem" },
+                          "children": [
+                            { "type": "text-block", "content": "①　two students" },
+                            { "type": "text-block", "content": "②　one student and two teachers" },
+                            { "type": "text-block", "content": "③　three students" },
+                            { "type": "text-block", "content": "④　one student and one teacher" },
+                            { "type": "text-block", "content": "⑤　two students and one teacher" }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "hr",
+                      "style": { "margin": "0.2rem 0" }
+                    },
+                    {
+                      "type": "text-block",
+                      "content": "* committee：委員会　　e-book borrowing system：電子書籍の貸し出しシステム\nconducted a survey：アンケート調査を実施した　　tablet：タブレット端末　　bookshelf：本棚",
+                      "meta": { "speechLang": "ja-JP" },
+                      "style": { "whiteSpace": "pre-line", "lineHeight": "1.6", "fontSize": "0.85rem", "color": "#475569" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

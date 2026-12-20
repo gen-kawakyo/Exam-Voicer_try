@@ -1,0 +1,512 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第6問｜Story Outline攻略",
+  "target": {
+    "examId": "2026-kyotsu-english-q6",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q6",
+    "questionNumber": 6
+  },
+  "strategyTags": ["アウトライン先読み", "時系列並び替え", "伏線回収"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：地図と問2", "shortLabel": "1. 地図" },
+    { "id": "step2", "label": "ステップ2：本文前半", "shortLabel": "2. 店・竹刀" },
+    { "id": "step3", "label": "ステップ3：本文中盤", "shortLabel": "3. 大会・メモ" },
+    { "id": "step4", "label": "ステップ4：結末と現在", "shortLabel": "4. 結末" },
+    { "id": "step5", "label": "ステップ5：答え合わせ", "shortLabel": "5. まとめ" }
+  ],
+  "introMeta": {
+    "kicker": "マーキング検索法 攻略ガイド",
+    "headline": "第6問：物語文『The Onigiri Shop』（配点 12点・目標 10〜12分）",
+    "subBadge": "長編物語 + Story Outline",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 40秒",
+        "title": "Story Outline が最強の地図",
+        "body": "本文を読む前に後ろの Outline と問2の5択を見て、探すべき「特徴2つ・出来事4つ・結論」を把握する。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · スキャン",
+        "title": "区切り(◆◆)と感情サイン",
+        "body": "「驚き（to her surprise）」「気づき（hit her）」に反応し、宛先や具材のすり替えウソを見抜く。",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 確定",
+        "title": "人生の時系列を完成",
+        "body": "冒頭の現在パートが「人生の時系列の最後」になるトリックを見抜き、全4問を一気に仕留める。",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "細かい描写は読み飛ばし、場面区切りと会話・驚きサインだけ精読",
+    "footerRight": "全4問（解答番号 24〜31）"
+  },
+  "tabs": [
+    {
+      "id": "questions",
+      "label": "Outline & 設問",
+      "nodeIds": ["q6-outline", "q6-1", "q6-2", "q6-3", "q6-4"]
+    },
+    {
+      "id": "part1",
+      "label": "本文① (店・竹刀事件)",
+      "nodeIds": ["q6-passage-1"]
+    },
+    {
+      "id": "part2",
+      "label": "本文② (大会・メモ)",
+      "nodeIds": ["q6-passage-2"]
+    },
+    {
+      "id": "part3",
+      "label": "本文③ (中学〜現在)",
+      "nodeIds": ["q6-passage-3"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "🗺 Story Outline 攻略ボード",
+    "subtitle": "アウトラインの空欄24〜31をリアルタイム確定（行クリックで該当場面へ移動）",
+    "columns": [
+      { "key": "slot", "label": "枠" },
+      { "key": "status", "label": "状態" },
+      { "key": "detail", "label": "確定メモ・時系列" }
+    ],
+    "initialRows": [
+      { "id": "r24", "seekNodeId": "q6-passage-1", "cells": { "slot": "おじいさん [24]", "status": "", "detail": "（特徴1）" } },
+      { "id": "r25", "seekNodeId": "q6-passage-2", "cells": { "slot": "おじいさん [25]", "status": "", "detail": "（特徴2）" } },
+      { "id": "r26", "seekNodeId": "q6-passage-1", "cells": { "slot": "出来事① [26]", "status": "", "detail": "時系列1番目" } },
+      { "id": "r27", "seekNodeId": "q6-passage-2", "cells": { "slot": "出来事② [27]", "status": "", "detail": "時系列2番目" } },
+      { "id": "r28", "seekNodeId": "q6-passage-2", "cells": { "slot": "出来事③ [28]", "status": "", "detail": "時系列3番目" } },
+      { "id": "r29", "seekNodeId": "q6-passage-1", "cells": { "slot": "出来事④ [29]", "status": "", "detail": "時系列4番目(最後)" } },
+      { "id": "r30", "seekNodeId": "q6-passage-3", "cells": { "slot": "まとめ [30]", "status": "", "detail": "おじいさん" } },
+      { "id": "r31", "seekNodeId": "q6-passage-3", "cells": { "slot": "まとめ [31]", "status": "", "detail": "みつき" } }
+    ]
+  },
+  "markDefs": {
+    "m-out-set": { "targetNodeId": "q6-outline", "matchText": "Setting and characters", "kind": "box", "memo": "特徴2つ" },
+    "m-out-inc": { "targetNodeId": "q6-outline", "matchText": "Important incidents", "kind": "box", "memo": "時系列4つ" },
+    "m-out-tell": { "targetNodeId": "q6-outline", "matchText": "What does the story tell us?", "kind": "box", "memo": "結論" },
+
+    "m-q2-o1": { "targetNodeId": "q6-2", "matchText": "did well at her match", "kind": "circle", "memo": "活躍" },
+    "m-q2-o2": { "targetNodeId": "q6-2", "matchText": "to the son", "kind": "alert", "memo": "宛先注意!" },
+    "m-q2-o3": { "targetNodeId": "q6-2", "matchText": "outside of his shop", "kind": "circle", "memo": "竹刀発見" },
+    "m-q2-o4": { "targetNodeId": "q6-2", "matchText": "secretly gave Mitsuki an extra", "kind": "circle", "memo": "追加" },
+    "m-q2-o5": { "targetNodeId": "q6-2", "matchText": "reminded Mitsuki of her youth", "kind": "circle", "memo": "青春" },
+
+    "m-p1-salmon": { "targetNodeId": "q6-passage-1", "matchText": "salmon filling", "kind": "underline", "memo": "鮭!" },
+    "m-p1-back": { "targetNodeId": "q6-passage-1", "matchText": "immediately taken back to a comforting time in her life so many years ago", "kind": "underline", "memo": "問2-⑤ [29]" },
+    "m-p1-quiet": { "targetNodeId": "q6-passage-1", "matchText": "never said much", "kind": "underline", "memo": "無口" },
+    "m-p1-photo": { "targetNodeId": "q6-passage-1", "matchText": "old black-and-white photo of a young man in kendo gear", "kind": "underline", "memo": "誰の写真?" },
+    "m-p1-found": { "targetNodeId": "q6-passage-1", "matchText": "I found it outside the shop", "kind": "underline", "memo": "問2-③ [26]" },
+    "m-p1-mine": { "targetNodeId": "q6-passage-1", "matchText": "I never lost sight of mine.", "kind": "circle", "memo": "意味深" },
+    "m-p1-shut": { "targetNodeId": "q6-passage-1", "matchText": "He shut the door before Mitsuki could utter another word.", "kind": "underline", "memo": "無愛想 [24]?" },
+
+    "m-p2-nod1": { "targetNodeId": "q6-passage-2", "matchText": "The old man just nodded.", "kind": "underline", "memo": "無言" },
+    "m-p2-surprise": { "targetNodeId": "q6-passage-2", "matchText": "to her surprise", "kind": "box", "memo": "驚きサイン!" },
+    "m-p2-two": { "targetNodeId": "q6-passage-2", "matchText": "discovered two", "kind": "circle", "memo": "問2-④ [27]" },
+    "m-p2-tuna": { "targetNodeId": "q6-passage-2", "matchText": "regular tuna-filled", "kind": "underline", "memo": "ツナ1個" },
+    "m-p2-salmon": { "targetNodeId": "q6-passage-2", "matchText": "other was salmon-filled", "kind": "underline", "memo": "鮭1個" },
+    "m-p2-won": { "targetNodeId": "q6-passage-2", "matchText": "she won her match", "kind": "underline", "memo": "問2-① [28]" },
+    "m-p2-team": { "targetNodeId": "q6-passage-2", "matchText": "her team did not win", "kind": "alert", "memo": "チーム敗北×" },
+    "m-p2-best": { "targetNodeId": "q6-passage-2", "matchText": "the best she had ever done", "kind": "underline" },
+    "m-p2-hit": { "targetNodeId": "q6-passage-2", "matchText": "Then it hit her.", "kind": "box", "memo": "気づきサイン!" },
+    "m-p2-heis": { "targetNodeId": "q6-passage-2", "matchText": "He’s the man in the photo!", "kind": "circle", "memo": "★本人確定[25]" },
+    "m-p2-father": { "targetNodeId": "q6-passage-2", "matchText": "give this to your father", "kind": "alert", "memo": "父宛て! ②×" },
+
+    "m-p3-nod2": { "targetNodeId": "q6-passage-3", "matchText": "the old man just nodded", "kind": "underline", "memo": "行動で優しさ" },
+    "m-p3-energy": { "targetNodeId": "q6-passage-3", "matchText": "always gave Mitsuki renewed energy", "kind": "underline", "memo": "問4 [31]" },
+    "m-p3-smash": { "targetNodeId": "q6-passage-3", "matchText": "ready to smash her presentation", "kind": "circle", "memo": "これから本番!" }
+  },
+  "answerSummary": [
+    {
+      "id": "q6-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "24・25",
+      "paraphraseSummary": "無言でドアを閉めた態度(① unfriendly/rude) ＋ 写真の青年＝本人(④ practiced kendo in youth)",
+      "correctAnswers": ["①", "④"]
+    },
+    {
+      "id": "q6-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "26→29",
+      "paraphraseSummary": "② to the son は父宛てなのでウソ除外！ 人生の時系列＝ ③ → ④ → ① → ⑤",
+      "correctAnswers": ["③", "④", "①", "⑤"]
+    },
+    {
+      "id": "q6-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "30",
+      "paraphraseSummary": "just nodded ＋ おにぎり追加 → ④ showed kindness not with words but with his actions",
+      "correctAnswers": ["④"]
+    },
+    {
+      "id": "q6-4",
+      "numberLabel": "問 4",
+      "answerBoxLabel": "31",
+      "paraphraseSummary": "Salmon onigiri gave renewed energy → ② memories about onigiri influenced her later in life",
+      "correctAnswers": ["②"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "questions",
+      "targetQuestion": "q6",
+      "durationSec": 6,
+      "badge": "第6問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第6問（目標10〜12分・配点12点）は本文の後ろにある「Story Outline」を地図にして読む！",
+      "penNote": "目標タイム 10〜12分",
+      "radarPoint": "長い物語文も「アウトライン先読み → 区切り(◆◆)と驚き・気づきサイン精読」で攻略できます。",
+      "narration": "第6問は物語文『ザ・おにぎりショップ』です。目標タイムは10〜12分。長い物語文に圧倒されそうになりますが、まずは本文の後ろにある「ストーリーアウトライン」を最強の地図として見ましょう。",
+      "speechText": "だい6もんは、ものがたりぶん、ザ・おにぎりショップです。もくひょうタイムは10ぷんから12ふん。まずはほんぶんのうしろにある、ストーリーアウトラインをさいきょうのちずとしてみましょう。",
+      "subNote": "本文を読む前にOutlineと問2から見ます。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① 地図を見る",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q6-outline"],
+      "stageNavNodeIds": ["q6-outline", "q6-1", "q6-2", "q6-3", "q6-4"],
+      "targetQuestion": "q6-1",
+      "durationSec": 7,
+      "badge": "ステップ1：Outlineを確認",
+      "badgeType": "step",
+      "telop": "24・25＝おじいさんの特徴2つ ／ 26→29＝出来事4つの時系列 ／ 30・31＝物語のまとめ！",
+      "penNote": "特徴2 / 時系列4 / 結論2",
+      "radarPoint": "探すべきミッション（おじいさん2つ・順番4つ・テーマ2つ）を最初に頭へセットします。",
+      "narration": "まずストーリーアウトラインを確認！24と25でおじいさんの特徴を2つ、26から29で4つの出来事の順番、そして最後に2人についてのまとめを埋めれば完了だと把握します。",
+      "speechText": "まず、ストーリーアウトラインをかくにん。24と25でおじいさんのとくちょうを2つ、26から29で4つのできごとのじゅんばん、さいごに2にんのまとめをうめればかんりょうだとはあくします。",
+      "focusNodeId": "q6-outline",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-out-set", "m-out-inc", "m-out-tell"],
+      "currentMarkId": "m-out-inc"
+    },
+    {
+      "id": "s3",
+      "stepId": "step1",
+      "chapter": "① 地図を見る",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q6-2"],
+      "stageNavNodeIds": ["q6-outline", "q6-1", "q6-2", "q6-3", "q6-4"],
+      "targetQuestion": "q6-2",
+      "durationSec": 8,
+      "badge": "問2のキーワードを丸囲み",
+      "badgeType": "step",
+      "telop": "5択キーワードに丸！特に②「to the son（息子に）」のような「宛先」はウソの温床に要警戒！",
+      "penNote": "② to the son 要警戒!",
+      "radarPoint": "「試合活躍・息子へメモ・店外で竹刀・追加おにぎり・鮭で青春想起」を覚えて本文へ！",
+      "narration": "問2の5つの文をサッと見てキーワードを丸囲みします。特に2番の「to the son（息子にメッセージ）」のような宛先は、ウソの選択肢が作られやすいので要注意マークです！",
+      "speechText": "とい2の5つのぶんをサッとみてキーワードをまるかこみします。とくに2ばんの、トゥーザソン、むすこにメッセージ、のようなあてさきは、ウソのせんたくしがつくられやすいのでようちゅういマークです。",
+      "focusNodeId": "q6-2",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-q2-o1", "m-q2-o2", "m-q2-o3", "m-q2-o4", "m-q2-o5"],
+      "currentMarkId": "m-q2-o2"
+    },
+    {
+      "id": "s4",
+      "stepId": "step2",
+      "chapter": "② 本文前半(現在)",
+      "stageType": "paper",
+      "tabId": "part1",
+      "stageNodeIds": ["q6-passage-1"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-2",
+      "durationSec": 8,
+      "badge": "レーダー反応！（現在パート）",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "salmon filling ＋ taken back so many years ago → 問2-⑤発見！人生の時系列の最後 [29]！",
+      "penNote": "具は鮭(salmon) / [29]＝⑤",
+      "radarPoint": "冒頭は大人になった現在の回想。「みつきの人生の時系列」なので現在＝一番最後 [29] に配置！",
+      "narration": "本文冒頭！大人になったみつきが「salmon filling（鮭）」のおにぎりを食べて「何年も前の心地よい時へ連れ戻された」と回想！問2の5番ですが、現在パートなので人生の時系列の一番最後、29番に入ります！",
+      "speechText": "ほんぶんぼうとう。おとなになったみつきが、サーモンのおにぎりをたべて、なんねんもまえをおもいだした、とかいそう。とい2の5ばんですが、げんざいパートなので、じけいれつのいちばんさいご、29ばんにはいります。",
+      "subNote": "おにぎりの具は「鮭（salmon）」！ツナとの違いに注意。",
+      "activeMarkIds": ["m-p1-salmon", "m-p1-back"],
+      "currentMarkId": "m-p1-back",
+      "boardHighlightRowId": "r29",
+      "boardRows": {
+        "r29": { "status": { "value": "○", "evidence": "現在パート(salmon)" }, "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s5",
+      "stepId": "step2",
+      "chapter": "② 本文前半(過去)",
+      "stageType": "paper",
+      "tabId": "part1",
+      "stageNodeIds": ["q6-passage-1"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-1",
+      "durationSec": 7,
+      "badge": "伏線レーダー！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "◆◆◆◆◆で過去へ！ never said much（無口）＆ 剣道着の若い男性のモノクロ写真（伏線★）",
+      "penNote": "無口 ＆ 剣道青年写真の謎",
+      "radarPoint": "壁の「剣道着を着た若い男の写真」は誰なのか？後半の「気づきサイン」で回収されます。",
+      "narration": "黒ダイヤの区切りで中学時代の思い出へ。おじいさんは「never said much（無口）」で人気店の店主。壁には「剣道着の若い男性のモノクロ写真」が飾ってあります。この後の大きな伏線です！",
+      "speechText": "くろダイヤのくぎりで、ちゅうがくじだいのおもいでへ。おじいさんは、むくちで、にんきてんのてんしゅ。かべには、けんどうぎのわかいだんせいのモノクロしゃしんがかざってあります。このあとのおおきなふくせんです。",
+      "activeMarkIds": ["m-p1-salmon", "m-p1-back", "m-p1-quiet", "m-p1-photo"],
+      "currentMarkId": "m-p1-photo",
+      "boardRows": {
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s6",
+      "stepId": "step2",
+      "chapter": "② 本文前半(竹刀)",
+      "stageType": "paper",
+      "tabId": "part1",
+      "stageNodeIds": ["q6-passage-1"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-2",
+      "durationSec": 9,
+      "badge": "竹刀発見＆態度チェック",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "I found it outside the shop → [26]＝③！ 一言も言わせずドアをピシャリ → 無愛想 [24]候補！",
+      "penNote": "[26]＝③ / ドアピシャリ(①)",
+      "radarPoint": "「mine（私の竹刀）」という呟きと、無言でドアを閉める態度が問1の伏線！",
+      "narration": "竹刀を忘れて閉店後の店へ。「I found it outside the shop」で問2の3番（26番目）を発見！さらに「私の竹刀は見失わなかった」と呟き、一言も言わせずドアを閉めます。無愛想で失礼に見える態度ですね！",
+      "speechText": "しないをわすれてへいてんごのみせへ。店のそとでみつけた、でとい2の3ばん、26ばんめをはっけん。さらに、わたしのしないはみうしなわない、とつぶやき、ひとこともいわせずドアをしめます。ぶあいそうにみえるたいどですね。",
+      "subNote": "「mine（私の竹刀）」と言ったのも大きなヒント！",
+      "activeMarkIds": [
+        "m-p1-salmon", "m-p1-back", "m-p1-quiet", "m-p1-photo",
+        "m-p1-found", "m-p1-mine", "m-p1-shut"
+      ],
+      "currentMarkId": "m-p1-shut",
+      "boardHighlightRowId": "r26",
+      "boardRows": {
+        "r24": { "status": { "value": "○", "evidence": "shut the door before..." }, "detail": "① 無愛想・失礼に見えた" },
+        "r26": { "status": { "value": "○", "evidence": "found it outside the shop" }, "detail": "③ 店の外で竹刀を発見" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s7",
+      "stepId": "step3",
+      "chapter": "③ 本文中盤(大会)",
+      "stageType": "paper",
+      "tabId": "part2",
+      "stageNodeIds": ["q6-passage-2"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-2",
+      "durationSec": 9,
+      "badge": "驚きサイン＆試合結果！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "[to her surprise] ツナ1＋鮭1 (2個) → [27]＝④！ 個人戦勝利 [28]＝① だが team did not win (×)！",
+      "penNote": "ツナ+鮭 (2個) / チーム敗北×",
+      "radarPoint": "「ツナ2個」のウソと「チーム優勝」のウソを、鮭と did not win でダブル撃破！",
+      "narration": "大会の休憩中、「to her surprise（驚き）」で袋の中におにぎりが2つ！いつものツナと、なんと鮭おにぎり！これで問2の4番（27番目）が確定！午後には個人戦に勝利（問2の1番＝28番目）しますが、チームは負けた点もバツ印で抑えます。",
+      "speechText": "たいかいのきゅうけいちゅう、おどろきサインでおにぎりが2つ。いつものツナと、なんとさけおにぎり。これで27ばんめがかくてい。ごごにはこじんせんにしょうり、28ばんめですが、チームはまけたてんもばつじるしでおさえます。",
+      "subNote": "「ツナを2個くれた」というウソ選択肢をこれで切れます！",
+      "activeMarkIds": [
+        "m-p2-nod1", "m-p2-surprise", "m-p2-two", "m-p2-tuna", "m-p2-salmon",
+        "m-p2-won", "m-p2-team", "m-p2-best"
+      ],
+      "currentMarkId": "m-p2-team",
+      "boardHighlightRowId": "r27",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": { "value": "○", "evidence": "tuna + salmon (2個)" }, "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": { "value": "○", "evidence": "won her match / best" }, "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s8",
+      "stepId": "step3",
+      "chapter": "③ 本文中盤(閃き)",
+      "stageType": "paper",
+      "tabId": "part2",
+      "stageNodeIds": ["q6-passage-2"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-1",
+      "durationSec": 8,
+      "badge": "★気づきサイン反応！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "[Then it hit her.] He's the man in the photo! → 若い頃剣道をしていた [25]＝④ 確定！",
+      "penNote": "写真の青年＝おじいさん本人★",
+      "radarPoint": "入院中の代わりに店番をした息子がヒント。「写真の青年＝若い頃のおじいさん」を回収！",
+      "narration": "店に行くとおじいさんは入院中で、息子の若い男性が店番。そこで「Then it hit her.（閃いた！）」！壁の写真の剣道青年は、おじいさん本人の若い頃だったのです！これで問1の2つ目が確定です。",
+      "speechText": "みせにいくとおじいさんはにゅういんちゅうで、むすこのわかいだんせいがみせばん。そこで、ひらめいたサイン。かべのしゃしんのけんどうせいねんは、おじいさんほんにんのわかいころだったのです。これでとい1の2つめがかくていです。",
+      "subNote": "これで問1のおじいさんの特徴2つ目（若い頃剣道をしていた）が確定！",
+      "activeMarkIds": [
+        "m-p2-nod1", "m-p2-surprise", "m-p2-two", "m-p2-tuna", "m-p2-salmon",
+        "m-p2-won", "m-p2-team", "m-p2-best",
+        "m-p2-hit", "m-p2-heis"
+      ],
+      "currentMarkId": "m-p2-heis",
+      "boardHighlightRowId": "r25",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r25": { "status": { "value": "○", "evidence": "He's the man in the photo!" }, "detail": "④ 若い頃に剣道をしていた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": "○", "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": "○", "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s9",
+      "stepId": "step3",
+      "chapter": "③ 本文中盤(メモ)",
+      "stageType": "paper",
+      "tabId": "part2",
+      "stageNodeIds": ["q6-passage-2"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-2",
+      "durationSec": 8,
+      "badge": "レーダー異常反応！！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "【異常反応！】give this to your father → 宛先は「父（おじいさん）」！ 問2-②（息子宛て）はウソ×！",
+      "penNote": "宛先＝父！ ②を除外確定",
+      "radarPoint": "事前マークした「to the son」がここで爆破！父に渡してほしいと頼んだだけなので②は除外！",
+      "narration": "メモの後のセリフに注目！「give this to your father（お父さんに渡して）」！つまりメッセージは「おじいさん宛て」であって「息子宛て」ではありません！問2の2番はウソ選択肢として除外確定です！",
+      "speechText": "メモのあとのセリフにちゅうもく。ギヴディストゥーユアファーザー、おとうさんにわたして。つまりメッセージはおじいさんあてであって、むすこあてではありません。とい2の2ばんは、ウソせんたくしとしてじょがいかくていです。",
+      "focusNodeId": "q6-note",
+      "focusStyle": "alert",
+      "activeMarkIds": [
+        "m-p2-hit", "m-p2-heis", "m-p2-father"
+      ],
+      "currentMarkId": "m-p2-father",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r25": { "status": "○", "detail": "④ 若い頃に剣道をしていた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": "○", "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": "○", "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" }
+      }
+    },
+    {
+      "id": "s10",
+      "stepId": "step4",
+      "chapter": "④ 結末と現在",
+      "stageType": "paper",
+      "tabId": "part3",
+      "stageNodeIds": ["q6-passage-3"],
+      "stageNavNodeIds": ["q6-passage-1", "q6-passage-2", "q6-passage-3", "q6-outline"],
+      "targetQuestion": "q6-3",
+      "durationSec": 8,
+      "badge": "物語の結論確定！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "just nodded（言葉でなく行動の優しさ＝[30]）／ Salmon gave renewed energy（後の人生に影響＝[31]）",
+      "penNote": "行動で優しさ / 鮭で元気!",
+      "radarPoint": "「食べたのは鮭(≠ツナ)」＆「プレゼンはこれから(ready to smash)」で問4のひっかけも消去！",
+      "narration": "最後まで「just nodded（頷くだけ）」で、言葉ではなくおにぎりという行動で優しさを示したおじいさん。そして大人になった今、鮭おにぎりから元気をもらい、プレゼンに挑むところで終わります！",
+      "speechText": "さいごまで、ただうなずくだけで、ことばではなくおにぎりというこうどうでやさしさをしめしたおじいさん。そしておとなになったいま、さけおにぎりからげんきをもらい、プレゼンにいどむところでおわります。",
+      "subNote": "プレゼンは「これから（ready to smash）」なので、「うまくいった」という過去形ひっかけに注意！",
+      "activeMarkIds": ["m-p3-nod2", "m-p3-energy", "m-p3-smash"],
+      "currentMarkId": "m-p3-energy",
+      "boardHighlightRowId": "r31",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r25": { "status": "○", "detail": "④ 若い頃に剣道をしていた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": "○", "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": "○", "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" },
+        "r30": { "status": { "value": "○", "evidence": "just nodded / salmon" }, "detail": "④ 言葉でなく行動で優しさ" },
+        "r31": { "status": { "value": "○", "evidence": "renewed energy → smash" }, "detail": "② 思い出が後の人生に影響" }
+      }
+    },
+    {
+      "id": "s11",
+      "stepId": "step5",
+      "chapter": "⑤ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q6-1",
+      "durationSec": 8,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "telop": "問1 [24・25]＝①・④ ／ 問2 [26〜29]＝③ → ④ → ① → ⑤（②息子宛ては除外）",
+      "penNote": "24・25: ①④ / 26〜29: ③④①⑤",
+      "radarPoint": "ツナ2個(②)・客少ない(③)・息子宛て(②)のすり替えトラップをすべて回避！",
+      "narration": "設問で答え合わせ！問1はツナ2個などのウソを消去し、①（無愛想に見えた）と④（若い頃剣道）が正解！問2は「息子宛て」の②を外して、時系列順に「③ → ④ → ① → ⑤」です！",
+      "speechText": "せつもんでこたえあわせ。とい1は、ツナ2こなどのウソをしょうきょし、1ばんと4ばんがせいかい。とい2は、むすこあての2ばんをはずして、じけいれつじゅんに、3、4、1、5、です。",
+      "activeMarkIds": [
+        "m-out-set", "m-out-inc", "m-out-tell",
+        "m-q2-o1", "m-q2-o2", "m-q2-o3", "m-q2-o4", "m-q2-o5"
+      ],
+      "currentMarkId": "m-q2-o2",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r25": { "status": "○", "detail": "④ 若い頃に剣道をしていた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": "○", "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": "○", "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" },
+        "r30": { "status": "○", "detail": "④ 言葉でなく行動で優しさ" },
+        "r31": { "status": "○", "detail": "② 思い出が後の人生に影響" }
+      },
+      "choiceEffects": {
+        "q6-1": { "eliminated": [2, 3, 5], "correct": [1, 4] },
+        "q6-2": { "eliminated": [2], "correct": [3, 4, 1, 5] }
+      },
+      "revealedSummaryIds": ["q6-1", "q6-2"]
+    },
+    {
+      "id": "s12",
+      "stepId": "step5",
+      "chapter": "⑤ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q6-3",
+      "durationSec": 8,
+      "badge": "答え合わせ：問3・問4 完走！",
+      "badgeType": "answer",
+      "telop": "問3 [30]＝④（言葉でなく行動で優しさ）／ 問4 [31]＝②（おにぎりの思い出が後の人生に影響）！",
+      "penNote": "30: ④ / 31: ② 完答！",
+      "radarPoint": "固有名詞・具材（鮭vsツナ）・宛先（父vs息子）・否定語（did not win）のマーキングが決め手！",
+      "narration": "問3は「言葉でなく行動で優しさを示した」の④！問4は「ツナ」や「チーム優勝」のひっかけを切って、「おにぎりの思い出が後の人生に影響を与えた」の②で完璧です！",
+      "speechText": "とい3は、ことばでなくこうどうでやさしさをしめした、の4ばん。とい4は、ツナやチームゆうしょうのひっかけをきって、おにぎりのおもいでがごのじんせいにえいきょうをあたえた、の2ばんでかんぺきです。",
+      "subNote": "固有名詞・具材・宛先・否定語（did not win）のマーキングが決め手でした！",
+      "activeMarkIds": [
+        "m-out-set", "m-out-inc", "m-out-tell",
+        "m-q2-o1", "m-q2-o2", "m-q2-o3", "m-q2-o4", "m-q2-o5"
+      ],
+      "currentMarkId": "m-out-tell",
+      "boardRows": {
+        "r24": { "status": "○", "detail": "① 無愛想・失礼に見えた" },
+        "r25": { "status": "○", "detail": "④ 若い頃に剣道をしていた" },
+        "r26": { "status": "○", "detail": "③ 店の外で竹刀を発見" },
+        "r27": { "status": "○", "detail": "④ こっそり追加おにぎり" },
+        "r28": { "status": "○", "detail": "① 大会の試合で活躍" },
+        "r29": { "status": "○", "detail": "⑤ 鮭おにぎりで青春を想起" },
+        "r30": { "status": "○", "detail": "④ 言葉でなく行動で優しさ" },
+        "r31": { "status": "○", "detail": "② 思い出が後の人生に影響" }
+      },
+      "choiceEffects": {
+        "q6-1": { "eliminated": [2, 3, 5], "correct": [1, 4] },
+        "q6-2": { "eliminated": [2], "correct": [3, 4, 1, 5] },
+        "q6-3": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q6-4": { "eliminated": [1, 3, 4], "correct": [2] }
+      },
+      "revealedSummaryIds": ["q6-1", "q6-2", "q6-3", "q6-4"]
+    }
+  ]
+}

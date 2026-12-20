@@ -1,0 +1,532 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第8問｜賛否仕分け＆データ攻略",
+  "target": {
+    "examId": "2026-kyotsu-english-q8",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q8",
+    "questionNumber": 8
+  },
+  "strategyTags": ["賛否仕分け", "共通主張", "グラフ数値消去"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：5人の意見仕分け", "shortLabel": "1. 意見" },
+    { "id": "step2", "label": "ステップ2：立場と問3", "shortLabel": "2. 立場" },
+    { "id": "step3", "label": "ステップ3：Source A・B", "shortLabel": "3. 資料A・B" },
+    { "id": "step4", "label": "ステップ4：答え合わせ", "shortLabel": "4. まとめ" }
+  ],
+  "introMeta": {
+    "kicker": "最終関門・攻略実況",
+    "headline": "第8問：スポーツとテクノロジー（配点 17点・目標 15〜17分）",
+    "subBadge": "5人の意見 + エッセイ作成 + 資料A・B",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 20秒",
+        "title": "Step 2の立場をチラ見する",
+        "body": "「進歩を受け入れるべき（賛成派）」を2人探すと把握し、5人の横に「＋(賛成)／−(懸念)」を書く。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · 精読",
+        "title": "共通点と「賢明な規制」を拾う",
+        "body": "FionaとMichaelの不公平批判、JackとTamaraの進化論、Source Aの Wise regulation に反応！",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 数値",
+        "title": "グラフは「数字のウソ」で殴る",
+        "body": "Source Bの「reduced burden on legs (51, 57, 69)」を囲み、three quarters 等の数値嘘を即消去。",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "1つ1つの文が短く、Step 1→2→3と順に解ける親切設計",
+    "footerRight": "全5問（解答番号 38〜44）"
+  },
+  "tabs": [
+    {
+      "id": "step1",
+      "label": "Step 1: 5人の意見と問1・2",
+      "nodeIds": ["q8-opinions", "q8-1", "q8-2"]
+    },
+    {
+      "id": "step2",
+      "label": "Step 2: 立場と問3",
+      "nodeIds": ["q8-3"]
+    },
+    {
+      "id": "step3a",
+      "label": "Step 3: Source Aと問4",
+      "nodeIds": ["q8-essay-outline", "q8-source-a", "q8-4"]
+    },
+    {
+      "id": "step3b",
+      "label": "Step 3: Source Bと問5",
+      "nodeIds": ["q8-source-b", "q8-5"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "⚖️ 意見仕分け＆エッセイボード",
+    "subtitle": "5人の賛否(○/×)とエッセイ理由2・3（行クリックで該当場面へ移動）",
+    "columns": [
+      { "key": "target", "label": "人物 / 項目" },
+      { "key": "stance", "label": "立場" },
+      { "key": "point", "label": "ポイント・根拠" }
+    ],
+    "initialRows": [
+      { "id": "akane", "seekNodeId": "q8-op-akane", "cells": { "target": "1. Akane", "stance": "", "point": "問1ターゲット" } },
+      { "id": "fiona", "seekNodeId": "q8-op-fiona", "cells": { "target": "2. Fiona", "stance": "", "point": "問2ターゲット" } },
+      { "id": "jack", "seekNodeId": "q8-op-jack", "cells": { "target": "3. Jack", "stance": "", "point": "立場チェック" } },
+      { "id": "michael", "seekNodeId": "q8-op-michael", "cells": { "target": "4. Michael", "stance": "", "point": "問2ターゲット" } },
+      { "id": "tamara", "seekNodeId": "q8-op-tamara", "cells": { "target": "5. Tamara", "stance": "", "point": "立場チェック" } },
+      { "id": "r42", "seekNodeId": "q8-3-idea", "cells": { "target": "問3 [42] 共通点", "stance": "", "point": "Step 2 理由1" } },
+      { "id": "r43", "seekNodeId": "q8-source-a", "cells": { "target": "問4 [43] 理由2", "stance": "", "point": "Source A" } },
+      { "id": "r44", "seekNodeId": "q8-sb-row-burden", "cells": { "target": "問5 [44] 理由3", "stance": "", "point": "Source B" } }
+    ]
+  },
+  "markDefs": {
+    "m-ak-name": { "targetNodeId": "q8-op-akane", "matchText": "Akane (social worker)", "kind": "alert", "memo": "[ − ] 懸念" },
+    "m-ak-cost": { "targetNodeId": "q8-op-akane", "matchText": "cost of doing a sport is high", "kind": "underline" },
+    "m-ak-disc": { "targetNodeId": "q8-op-akane", "matchText": "discourage ordinary people from taking up certain sports", "kind": "underline", "memo": "問1 [38] 障壁" },
+
+    "m-fi-name": { "targetNodeId": "q8-op-fiona", "matchText": "Fiona (physical trainer)", "kind": "alert", "memo": "[ − ] 懸念" },
+    "m-fi-fair": { "targetNodeId": "q8-op-fiona", "matchText": "This might not be considered fair.", "kind": "underline", "memo": "問2 [39] 不公平" },
+
+    "m-ja-name": { "targetNodeId": "q8-op-jack", "matchText": "Jack (journalist)", "kind": "circle", "memo": "[ ＋ ] 賛成!" },
+    "m-ja-rec": { "targetNodeId": "q8-op-jack", "matchText": "records are broken", "kind": "underline" },
+    "m-ja-chg": { "targetNodeId": "q8-op-jack", "matchText": "expects to see those changes in sports", "kind": "underline", "memo": "変化=進化" },
+
+    "m-mi-name": { "targetNodeId": "q8-op-michael", "matchText": "Michael (retired swimmer)", "kind": "alert", "memo": "[ − ] 懸念" },
+    "m-mi-inj": { "targetNodeId": "q8-op-michael", "matchText": "New equipment giving advantages to one athlete over a harder-working one is an injustice.", "kind": "underline", "memo": "問2 [39] 不正" },
+
+    "m-ta-name": { "targetNodeId": "q8-op-tamara", "matchText": "Tamara (tennis coach)", "kind": "circle", "memo": "[ ＋ ] 賛成!" },
+    "m-ta-inn": { "targetNodeId": "q8-op-tamara", "matchText": "Innovation in sports technology has improved the quality of games.", "kind": "underline", "memo": "革新=進化" },
+
+    "m-s2-pos": { "targetNodeId": "q8-step2-box", "matchText": "accept advancements in sports equipment technology", "kind": "box", "memo": "賛成派を探す!" },
+
+    "m-out-r2": { "targetNodeId": "q8-essay-outline", "matchText": "based on Source A", "kind": "circle", "memo": "問4" },
+    "m-out-r3": { "targetNodeId": "q8-essay-outline", "matchText": "injury prevention", "kind": "box", "memo": "ケガ予防! 問5" },
+
+    "m-sa-thr": { "targetNodeId": "q8-source-a", "matchText": "threaten the integrity or value of a sport", "kind": "alert", "memo": "批判への譲歩" },
+    "m-sa-reg": { "targetNodeId": "q8-source-a", "matchText": "Wise regulation", "kind": "box", "memo": "★逆転の決め手!" },
+    "m-sa-ben": { "targetNodeId": "q8-source-a", "matchText": "every runner could benefit from new technology", "kind": "underline", "memo": "問4 [43]" },
+
+    "m-sb-bur": { "targetNodeId": "q8-sb-row-burden", "matchText": "reduced burden on legs", "kind": "box", "memo": "負担軽減=ケガ予防" },
+    "m-sb-51": { "targetNodeId": "q8-sb-row-burden", "matchText": "51", "kind": "circle", "memo": "50超" },
+    "m-sb-57": { "targetNodeId": "q8-sb-row-burden", "matchText": "57", "kind": "circle", "memo": "50超" },
+    "m-sb-69": { "targetNodeId": "q8-sb-row-burden", "matchText": "69", "kind": "circle", "memo": "プロが最多!" },
+    "m-sb-72": { "targetNodeId": "q8-sb-row-comfort", "matchText": "72", "kind": "alert", "memo": "75未満×" },
+    "m-sb-74": { "targetNodeId": "q8-sb-row-comfort", "matchText": "74", "kind": "alert", "memo": "75未満×" },
+
+    "m-q5-trap1": { "targetNodeId": "q8-5", "matchText": "two of three", "kind": "alert", "memo": "× 1項目だけ" },
+    "m-q5-trap2": { "targetNodeId": "q8-5", "matchText": "three quarters", "kind": "alert", "memo": "× 75以上はウソ" },
+    "m-q5-trap4": { "targetNodeId": "q8-5", "matchText": "recreational runners", "kind": "alert", "memo": "× プロが最多" }
+  },
+  "answerSummary": [
+    {
+      "id": "q8-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "38",
+      "paraphraseSummary": "cost is high / discourage ordinary people → ④ The cost of sports might be a barrier",
+      "correctAnswers": ["④"]
+    },
+    {
+      "id": "q8-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "39",
+      "paraphraseSummary": "Fiona(not fair) ＋ Michael(injustice) → ① can give unfair advantages to some athletes",
+      "correctAnswers": ["①"]
+    },
+    {
+      "id": "q8-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "40〜42",
+      "paraphraseSummary": "賛成派＝Jack(③)とTamara(⑤) ／ 共通点＝① promote the evolution of sports（変化と革新）",
+      "correctAnswers": ["③", "⑤", "①"]
+    },
+    {
+      "id": "q8-4",
+      "numberLabel": "問 4",
+      "answerBoxLabel": "43",
+      "paraphraseSummary": "Wise regulation ＋ value ＋ benefit → ② with regulation improves ... while maintaining value",
+      "correctAnswers": ["②"]
+    },
+    {
+      "id": "q8-5",
+      "numberLabel": "問 5",
+      "answerBoxLabel": "44",
+      "paraphraseSummary": "51, 57, 69 (すべて半数超) → ③ More than half ... burden on legs was reduced",
+      "correctAnswers": ["③"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "step2",
+      "targetQuestion": "q8",
+      "durationSec": 6,
+      "badge": "第8問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第8問（目標15〜17分・配点17点）は Step 1 → Step 2 → Step 3 と順に解ける親切設計！",
+      "penNote": "目標タイム 15〜17分",
+      "radarPoint": "最初に Step 2 の囲み枠をチラ見して、5人の意見を読む時に「＋(賛成) / −(懸念)」を付けるのがコツ。",
+      "narration": "いよいよ最終関門、第8問『スポーツとテクノロジー』です。目標タイムは15〜17分。1つ1つの文章は短いので、Step 1から順番にテンポよく仕分けていきましょう！",
+      "speechText": "いよいよさいしゅうかんもん、だい8もん、スポーツとテクノロジーです。もくひょうタイムは15ふんから17ふん。1つ1つのぶんしょうはみじかいので、ステップ1からじゅんばんにテンポよくしわけていきましょう。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① Step 2チラ見",
+      "stageType": "paper",
+      "tabId": "step2",
+      "stageNodeIds": ["q8-step2-box"],
+      "targetQuestion": "q8-3",
+      "durationSec": 6,
+      "badge": "作戦：賛成派を2人探す！",
+      "badgeType": "step",
+      "telop": "Step 2 を先読み！[accept advancements in sports equipment technology] ＝ 賛成派(＋)を2人見つける！",
+      "penNote": "＋(賛成) / −(懸念)で仕分け",
+      "radarPoint": "これを見ておけば、Step 1 の5人を読む1回だけで問1・問2・問3が一気に片付きます。",
+      "narration": "まずStep 2の囲み枠をチラ見！「技術の進歩を受け入れるべき」という賛成派を2人探せばいいと分かります。5人の横にプラス・マイナスを付けながら読みましょう。",
+      "speechText": "まず、ステップ2のかこみわくをチラみ。ぎじゅつのしんぽをうけいれるべき、というさんせいはを2にんさがせばいいとわかります。5にんのよこに、プラス・マイナスをつけながらよみましょう。",
+      "focusNodeId": "q8-step2-box",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-s2-pos"],
+      "currentMarkId": "m-s2-pos"
+    },
+    {
+      "id": "s3",
+      "stepId": "step1",
+      "chapter": "① 5人の意見(1-2)",
+      "stageType": "paper",
+      "tabId": "step1",
+      "stageNodeIds": ["q8-op-akane", "q8-op-fiona"],
+      "stageNavNodeIds": ["q8-op-akane", "q8-op-fiona", "q8-op-jack", "q8-op-michael", "q8-op-tamara"],
+      "targetQuestion": "q8-1",
+      "durationSec": 8,
+      "badge": "Akane・Fionaは懸念派[−]！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "Akane[−]：cost high → discourage participation (問1＝④) ／ Fiona[−]：not be considered fair！",
+      "penNote": "Akane[−] 問1④ / Fiona[−]",
+      "radarPoint": "discourage ordinary people from taking up ＝ barrier for participation（参加への障壁）！",
+      "narration": "1人目のアカネは「費用が高いと普通の人々が始めにくくなる」というマイナス懸念派！問1は④「費用が参加の障壁」で即決。2人目のフィオナも「新しいボートは不公平かも」と懸念派です。",
+      "speechText": "1にんめのアカネは、ひようがたかいとふつうのひとがはじめにくくなる、というマイナスけねんは。とい1は4ばん、ひようがさんかのしょうへき、でそっけつ。2にんめのフィオナも、あたらしいボートはふこうへいかも、とけねんはです。",
+      "focusNodeId": "q8-op-akane",
+      "focusStyle": "alert",
+      "activeMarkIds": ["m-ak-name", "m-ak-cost", "m-ak-disc", "m-fi-name", "m-fi-fair"],
+      "currentMarkId": "m-ak-disc",
+      "boardHighlightRowId": "akane",
+      "boardRows": {
+        "akane": { "stance": { "value": "×", "evidence": "cost high / discourage", "tone": "fail" }, "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": { "value": "×", "evidence": "not be considered fair", "tone": "fail" }, "point": "新道具は不公平かも", "_alert": true }
+      },
+      "choiceEffects": {
+        "q8-1": { "eliminated": [1, 2, 3], "correct": [4] }
+      }
+    },
+    {
+      "id": "s4",
+      "stepId": "step1",
+      "chapter": "① 5人の意見(3-4)",
+      "stageType": "paper",
+      "tabId": "step1",
+      "stageNodeIds": ["q8-op-jack", "q8-op-michael"],
+      "stageNavNodeIds": ["q8-op-akane", "q8-op-fiona", "q8-op-jack", "q8-op-michael", "q8-op-tamara"],
+      "targetQuestion": "q8-2",
+      "durationSec": 9,
+      "badge": "Jack[＋] ＆ Michael[−] で問2確定！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "Jack[＋]：記録更新・変化に期待 ／ Michael[−]：道具の有利は injustice → 問2＝①！",
+      "penNote": "Jack[＋] / Michael[−] 問2①",
+      "radarPoint": "Fionaの「not fair」＋ Michaelの「injustice（不正）」が一致！問2の②はFionaだけの意見なので×。",
+      "narration": "3人目のジャックは「記録更新でファンが熱狂、社会の変化がスポーツにも」とプラス賛成派！4人目のマイケルは「努力より道具で有利になるのは不正（injustice）」と懸念派！フィオナとの共通点で問2は①に確定です！",
+      "speechText": "3にんめのジャックは、きろくこうしんでファンがねっきょう、しゃかいのへんかがスポーツにも、とプラスさんせいは。4にんめのマイケルは、どうぐのゆういはふせい、とけねんは。フィオナとのきょうつうてんで、とい2は1ばんにかくていです。",
+      "focusNodeId": "q8-op-michael",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-ja-name", "m-ja-rec", "m-ja-chg", "m-mi-name", "m-mi-inj"],
+      "currentMarkId": "m-mi-inj",
+      "boardHighlightRowId": "michael",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": { "value": "○", "evidence": "records / changes in sports" }, "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": { "value": "×", "evidence": "advantages is an injustice", "tone": "fail" }, "point": "道具の優位は不正（問2:①）", "_alert": true }
+      },
+      "choiceEffects": {
+        "q8-1": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q8-2": { "eliminated": [2, 3, 4], "correct": [1] }
+      }
+    },
+    {
+      "id": "s5",
+      "stepId": "step1",
+      "chapter": "① 5人の意見(5)",
+      "stageType": "paper",
+      "tabId": "step1",
+      "stageNodeIds": ["q8-op-tamara"],
+      "stageNavNodeIds": ["q8-op-akane", "q8-op-fiona", "q8-op-jack", "q8-op-michael", "q8-op-tamara"],
+      "targetQuestion": "q8-3",
+      "durationSec": 7,
+      "badge": "5人目 Tamaraも賛成派[＋]！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "Tamara[＋]：continually changing ＋ Innovation improved quality → 賛成派は Jack と Tamara！",
+      "penNote": "Tamara[＋] → Jack & Tamara",
+      "radarPoint": "木製からグラファイトへの変化・革新を肯定！これで賛成派の2人が確定しました。",
+      "narration": "5人目のタマラは「木製からグラファイトへの革新でゲームの質が向上」と完全なプラス賛成派！これで賛成派の2人がジャックとタマラに決まりました！",
+      "speechText": "5にんめのタマラは、もくせいからグラファイトへのかくしんで、ゲームのしつがこうじょう、とかんぜんなプラスさんせいは。これでさんせいはの2にんが、ジャックとタマラにきまりました。",
+      "focusNodeId": "q8-op-tamara",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-ta-name", "m-ta-inn"],
+      "currentMarkId": "m-ta-inn",
+      "boardHighlightRowId": "tamara",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": { "value": "○", "evidence": "Innovation improved quality" }, "point": "革新がゲームの質を向上" }
+      }
+    },
+    {
+      "id": "s6",
+      "stepId": "step2",
+      "chapter": "② Step 2 問3",
+      "stageType": "paper",
+      "tabId": "step2",
+      "stageNodeIds": ["q8-step2-box", "q8-3-idea"],
+      "stageNavNodeIds": ["q8-step2-box", "q8-3-who", "q8-3-idea"],
+      "targetQuestion": "q8-3",
+      "durationSec": 9,
+      "badge": "問3：共通主張のワナ注意！",
+      "badgeType": "answer",
+      "telop": "40・41＝Jack(③) & Tamara(⑤) ／ 42＝①「evolution（進化）」！（④プレー体験はJack対象外×）",
+      "penNote": "40・41: ③⑤ / 42: ①",
+      "radarPoint": "Jackは「見るファン」の話なので④(playing)は×！変化(changes)と革新(Innovation)＝進化(evolution)！",
+      "narration": "Step 2の問3です。40と41はジャック③とタマラ⑤。42の共通主張は、4番の「プレーする体験」はタマラだけでジャックは見るファンの話なのでバツ！2人に共通するのは1番「技術の進歩がスポーツの進化を促す」です！",
+      "speechText": "ステップ2のとい3です。40と41は、ジャック3ばんとタマラ5ばん。42のきょうつうしゅちょうは、4ばんのプレーするたいけんはタマラだけなのでばつ。2にんにきょうつうするのは、1ばん、ぎじゅつのしんぽがスポーツのしんかをうながす、です。",
+      "focusNodeId": "q8-3-idea",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-s2-pos"],
+      "currentMarkId": "m-s2-pos",
+      "boardHighlightRowId": "r42",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "status": "○", "stance": { "value": "○", "evidence": "changes + innovation = evolution" }, "point": "① 技術の進歩が進化を促す" }
+      },
+      "choiceEffects": {
+        "q8-3-who": { "eliminated": [1, 2, 4], "correct": [3, 5] },
+        "q8-3-idea": { "eliminated": [2, 3, 4], "correct": [1] }
+      }
+    },
+    {
+      "id": "s7",
+      "stepId": "step3",
+      "chapter": "③ Step 3 Outline",
+      "stageType": "paper",
+      "tabId": "step3a",
+      "stageNodeIds": ["q8-essay-outline"],
+      "stageNavNodeIds": ["q8-essay-outline", "q8-source-a", "q8-source-b-table"],
+      "targetQuestion": "q8-4",
+      "durationSec": 6,
+      "badge": "エッセイのミッション確認",
+      "badgeType": "step",
+      "telop": "REASON 2 [43]＝Source A（賛成の理由2） ／ REASON 3 [44]＝injury prevention（ケガ予防）× Source B！",
+      "penNote": "理由2(Source A) / 理由3(ケガ予防)",
+      "radarPoint": "まずアウトラインで「何の根拠を探すか（REASON 3＝ケガの予防）」を確定させて資料へ進みます。",
+      "narration": "Step 3のエッセイアウトラインを確認します。REASON 2は資料Aに基づく賛成理由、REASON 3は「ケガの予防（injury prevention）」を資料Bのデータで裏付けるミッションです。",
+      "speechText": "ステップ3のエッセイアウトラインをかくにんします。リーズン2はしりょうAにもとづくさんせいりゆう、リーズン3は、けがのよぼうを、しりょうBのデータでうらづけるミッションです。",
+      "activeMarkIds": ["m-out-r2", "m-out-r3"],
+      "currentMarkId": "m-out-r3"
+    },
+    {
+      "id": "s8",
+      "stepId": "step3",
+      "chapter": "③ Step 3 Source A",
+      "stageType": "paper",
+      "tabId": "step3a",
+      "stageNodeIds": ["q8-source-a"],
+      "stageNavNodeIds": ["q8-essay-outline", "q8-source-a", "q8-source-b-table"],
+      "targetQuestion": "q8-4",
+      "durationSec": 8,
+      "badge": "逆転キーワード「賢明な規制」！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "スポーツの価値を脅かす（譲歩）→ [Wise regulation] 規制があれば誰もが恩恵！ 問4 [43]＝②！",
+      "penNote": "Wise regulation ＝ 問4②",
+      "radarPoint": "「regulation（規制）」と「value（価値）」の2語を掴めば、問4の②がドンピシャで選べます。",
+      "narration": "Source Aを読みます。「スポーツの価値を脅かす」という批判に譲歩した直後、「Wise regulation（賢明な規制）」という逆転の決め手が登場！規制と両立すれば誰もが恩恵を受けられる、つまり問4は②が正解です！",
+      "speechText": "ソースAをよみます。スポーツのかちをおびやかす、というひはんにじょうほしたちょくご、ワイズレギュレーション、けんめいなきせい、というきめてがとうじょう。きせいとValueのかちで、とい4は2ばんがせいかいです。",
+      "focusNodeId": "q8-source-a",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-sa-thr", "m-sa-reg", "m-sa-ben"],
+      "currentMarkId": "m-sa-reg",
+      "boardHighlightRowId": "r43",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "stance": "○", "point": "① 技術の進歩が進化を促す" },
+        "r43": { "status": "○", "stance": { "value": "○", "evidence": "Wise regulation & benefit" }, "point": "② 規制により価値を守り向上" }
+      },
+      "choiceEffects": {
+        "q8-4": { "eliminated": [1, 3, 4], "correct": [2] }
+      }
+    },
+    {
+      "id": "s9",
+      "stepId": "step3",
+      "chapter": "③ Step 3 Source B(表)",
+      "stageType": "paper",
+      "tabId": "step3b",
+      "stageNodeIds": ["q8-source-b-table"],
+      "stageNavNodeIds": ["q8-essay-outline", "q8-source-a", "q8-source-b-table"],
+      "targetQuestion": "q8-5",
+      "durationSec": 8,
+      "badge": "グラフの数値に注目！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "ケガ予防 → [reduced burden on legs] の数字 (51, 57, 69) に丸！ 快適さの 72, 74 もチェック！",
+      "penNote": "負担軽減: 51 / 57 / 69",
+      "radarPoint": "51, 57, 69 はすべて半数(50)超え＆プロ(69)が最多！また快適さは72と74が75未満なのも見抜く。",
+      "narration": "Source Bの調査データ表！REASON 3のテーマは「ケガの予防」なので、一番下の「脚への負担軽減」の数値、51、57、69に注目！すべて50人超えで、プロが69人で最多です。快適さの72と74も押さえて問5へ！",
+      "speechText": "ソースBのちょうさデータひょう。けがのよぼうがテーマなので、あしへのふたんけいげんのすうち、51、57、69にちゅうもく。すべて50にんごえで、プロが69にんでさいたです。かいてきさの72と74もおさえてとい5へいきます。",
+      "activeMarkIds": ["m-sb-bur", "m-sb-51", "m-sb-57", "m-sb-69", "m-sb-72", "m-sb-74"],
+      "currentMarkId": "m-sb-69",
+      "boardHighlightRowId": "r44",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "stance": "○", "point": "① 技術の進歩が進化を促す" },
+        "r43": { "stance": "○", "point": "② 規制により価値を守り向上" },
+        "r44": { "status": "○", "stance": { "value": "○", "evidence": "51, 57, 69 (>50)" }, "point": "③ 半数超が負担軽減（51,57,69）" }
+      }
+    },
+    {
+      "id": "s10",
+      "stepId": "step3",
+      "chapter": "③ 問5 数値で消去",
+      "stageType": "paper",
+      "tabId": "step3b",
+      "stageNodeIds": ["q8-5"],
+      "targetQuestion": "q8-5",
+      "durationSec": 9,
+      "badge": "数値のウソで3択を撃破！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "① two of three(×1項目のみ) ／ ② three quarters(×75未満あり) ／ ④ recreational最多(×プロ69) → ③！",
+      "penNote": "①②④ 数値のウソで全滅!",
+      "radarPoint": "グラフ問題は「割合（half / three quarters）」「順位（two of three / most evident）」の指差し確認で勝てる！",
+      "narration": "問5を数値で消去します！1番の「3項目中2つで1位」は実際1つだけなのでウソ。2番の「4分の3＝75以上」も72と74がありウソ。4番も最多はプロなのでウソ！残る3番「全群で半数超が負担軽減→良い体調維持」が完全正解です！",
+      "speechText": "とい5をすうちでしょうきょします。1ばんの3こうもくちゅう2つで1いはじっさい1つだけでウソ。2ばんの75いじょうも72と74がありウソ。4ばんもさいたはプロなのでウソ。のこる3ばんがかんぜんせいかいです。",
+      "subNote": "割合表現（three quarters = 75%）と順位の数値チェックで消去法！",
+      "activeMarkIds": ["m-q5-trap1", "m-q5-trap2", "m-q5-trap4"],
+      "currentMarkId": "m-q5-trap4",
+      "boardHighlightRowId": "r44",
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "stance": "○", "point": "① 技術の進歩が進化を促す" },
+        "r43": { "stance": "○", "point": "② 規制により価値を守り向上" },
+        "r44": { "stance": "○", "point": "③ 半数超が負担軽減（51,57,69）" }
+      },
+      "choiceEffects": {
+        "q8-5": { "eliminated": [1, 2, 4], "correct": [3] }
+      }
+    },
+    {
+      "id": "s11",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "step1",
+      "targetQuestion": "q8-1",
+      "durationSec": 7,
+      "badge": "答え合わせ：問1〜問3",
+      "badgeType": "answer",
+      "telop": "問1 [38]＝④ ／ 問2 [39]＝① ／ 問3 [40〜42]＝③・⑤・①！",
+      "penNote": "38: ④ / 39: ① / 40〜42: ③⑤①",
+      "radarPoint": "「賛否の記号付け」と「ファン目線 vs プレー目線」の切り分けが勝負を分けました。",
+      "narration": "第8問前半の答え合わせ！問1は費用障壁の④、問2は不公平な優位の①、問3は賛成派ジャック③とタマラ⑤、そして共通主張「スポーツの進化を促す」の①です！",
+      "speechText": "だい8もんぜんはんのこたえあわせ。とい1はひようしょうへきの4ばん、とい2はふこうへいなゆういの1ばん、とい3はさんせいはジャック3ばんとタマラ5ばん、そしてきょうつうしゅちょうの1ばんです。",
+      "activeMarkIds": [],
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "stance": "○", "point": "① 技術の進歩が進化を促す" },
+        "r43": { "stance": "○", "point": "② 規制により価値を守り向上" },
+        "r44": { "stance": "○", "point": "③ 半数超が負担軽減（51,57,69）" }
+      },
+      "choiceEffects": {
+        "q8-1": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q8-2": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q8-3-who": { "eliminated": [1, 2, 4], "correct": [3, 5] },
+        "q8-3-idea": { "eliminated": [2, 3, 4], "correct": [1] }
+      },
+      "revealedSummaryIds": ["q8-1", "q8-2", "q8-3"]
+    },
+    {
+      "id": "s12",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "step3b",
+      "targetQuestion": "q8-4",
+      "durationSec": 8,
+      "badge": "第8問 ＆ 全8問 完走！",
+      "badgeType": "answer",
+      "telop": "問4 [43]＝② ／ 問5 [44]＝③！ 2026年 共通テスト英語 全8問 攻略完了！",
+      "penNote": "43: ② / 44: ③ 完答！",
+      "radarPoint": "「知らない単語は＋/−で流す」「数字と割合は必ず指差し確認」が80分完走の秘訣です！",
+      "narration": "第8問後半の答え合わせ！問4は賢明な規制で価値を守り向上させる②、問5は全グループで半数以上が負担軽減を実感した③！これで2026年共通テスト英語、第1問から第8問まですべて完走です！お疲れさまでした！",
+      "speechText": "だい8もんこうはんのこたえあわせ。とい4はけんめいなきせいでかちをまもりこうじょうさせる2ばん、とい5はぜんグループではんすういじょうがふたんけいげんをじっかんした3ばん。これで2026ねんきょうつうテストえいご、ぜん8もんかんそうです。おつかれさまでした。",
+      "subNote": "「賛否の記号付け」と「数字の指差し確認」が後半攻略の最強の武器です。",
+      "activeMarkIds": [],
+      "boardRows": {
+        "akane": { "stance": "×", "point": "費用高で参加障壁（問1:④）", "_alert": true },
+        "fiona": { "stance": "×", "point": "新道具は不公平（問2:①）", "_alert": true },
+        "jack": { "stance": "○", "point": "記録更新・変化に期待(ファン)" },
+        "michael": { "stance": "×", "point": "道具の優位は不正（問2:①）", "_alert": true },
+        "tamara": { "stance": "○", "point": "革新がゲームの質を向上" },
+        "r42": { "stance": "○", "point": "① 技術の進歩が進化を促す" },
+        "r43": { "stance": "○", "point": "② 規制により価値を守り向上" },
+        "r44": { "stance": "○", "point": "③ 半数超が負担軽減（51,57,69）" }
+      },
+      "choiceEffects": {
+        "q8-1": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q8-2": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q8-3-who": { "eliminated": [1, 2, 4], "correct": [3, 5] },
+        "q8-3-idea": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q8-4": { "eliminated": [1, 3, 4], "correct": [2] },
+        "q8-5": { "eliminated": [1, 2, 4], "correct": [3] }
+      },
+      "revealedSummaryIds": ["q8-1", "q8-2", "q8-3", "q8-4", "q8-5"]
+    }
+  ]
+}

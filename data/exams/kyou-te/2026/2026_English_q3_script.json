@@ -1,0 +1,366 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第3問｜物語文の時系列＆ダミー看破",
+  "target": {
+    "examId": "2026-kyotsu-english-q3",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q3",
+    "questionNumber": 3
+  },
+  "strategyTags": ["時系列並び替え", "ダミー看破", "教訓把握"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：設問マーク", "shortLabel": "1. 設問" },
+    { "id": "step2", "label": "ステップ2：第1〜2段落", "shortLabel": "2. 導入・羽音" },
+    { "id": "step3", "label": "ステップ3：第3〜4段落", "shortLabel": "3. 捕獲・教訓" },
+    { "id": "step4", "label": "ステップ4：答え合わせ", "shortLabel": "4. まとめ" }
+  ],
+  "introMeta": {
+    "kicker": "速読読解レーダー 攻略ガイド",
+    "headline": "第3問：短編小説『The Bug Cup』（配点 9点・目標 5〜6分）",
+    "subBadge": "短編小説 + 4択並べ替え(1ダミー)",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 30秒",
+        "title": "5択から「ダミー候補」をマーク",
+        "body": "問2は5択から4つ選ぶ形式＝1つは必ずウソ！特に「in her hand（手で）」などの具体手段に要注意。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · スキャン",
+        "title": "主語と出来事の順を追う",
+        "body": "「誰が申し込んだか」「何が起きたか」を本文の登場順にメモし、ダミーが判明した瞬間に消す。",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 確定",
+        "title": "先生のセリフで教訓を掴む",
+        "body": "セッション後の先生の言葉（warm heart）から、問3の形容詞を一撃で言い換える。",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "5択のうち「1つのウソ」を見抜けば並べ替えは秒殺できる",
+    "footerRight": "全3問（解答番号 8〜13）"
+  },
+  "tabs": [
+    {
+      "id": "questions",
+      "label": "設問 (問1〜3)",
+      "nodeIds": ["q3-1", "q3-2", "q3-3"]
+    },
+    {
+      "id": "story",
+      "label": "物語本文 (The Bug Cup)",
+      "nodeIds": ["q3-passage"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "🐞 出来事の時系列＆ダミー判定ボード",
+    "subtitle": "本文の登場順に時系列とダミーを確定（行クリックで該当場面へ移動）",
+    "columns": [
+      { "key": "slot", "label": "項目" },
+      { "key": "status", "label": "判定" },
+      { "key": "detail", "label": "確定内容" }
+    ],
+    "initialRows": [
+      { "id": "q8", "seekNodeId": "q3-p1", "cells": { "slot": "問1 [8] 理由", "status": "", "detail": "誰が勧め、誰が申込？" } },
+      { "id": "q9", "seekNodeId": "q3-p2", "cells": { "slot": "問2 [9] 1番目", "status": "", "detail": "最初の出来事" } },
+      { "id": "q10", "seekNodeId": "q3-p3", "cells": { "slot": "問2 [10] 2番目", "status": "", "detail": "次の出来事" } },
+      { "id": "q11", "seekNodeId": "q3-p3", "cells": { "slot": "問2 [11] 3番目", "status": "", "detail": "先生の行動" } },
+      { "id": "q12", "seekNodeId": "q3-p4", "cells": { "slot": "問2 [12] 4番目", "status": "", "detail": "最後の学び" } },
+      { "id": "dummy", "seekNodeId": "q3-p3", "cells": { "slot": "問2 ダミー", "status": "", "detail": "5択のうち1つウソ!" } },
+      { "id": "q13", "seekNodeId": "q3-p3", "cells": { "slot": "問3 [13] 教訓", "status": "", "detail": "生き物への態度" } }
+    ]
+  },
+  "markDefs": {
+    "m-q1-join": { "targetNodeId": "q3-1", "matchText": "joined", "kind": "box" },
+    "m-q1-bec": { "targetNodeId": "q3-1", "matchText": "because", "kind": "box", "memo": "参加理由" },
+    "m-q2-four": { "targetNodeId": "q3-2", "matchText": "four", "kind": "circle" },
+    "m-q2-o1": { "targetNodeId": "q3-2", "matchText": "learned a valuable lesson", "kind": "circle" },
+    "m-q2-o2": { "targetNodeId": "q3-2", "matchText": "aware of an annoying noise", "kind": "circle" },
+    "m-q2-o3": { "targetNodeId": "q3-2", "matchText": "insect flew away", "kind": "circle" },
+    "m-q2-o4": { "targetNodeId": "q3-2", "matchText": "in her hand", "kind": "alert", "memo": "手で!?" },
+    "m-q2-o5": { "targetNodeId": "q3-2", "matchText": "released the insect", "kind": "circle" },
+    "m-q3-all": { "targetNodeId": "q3-3", "matchText": "all living things", "kind": "box", "memo": "生き物への態度" },
+
+    "m-p1-sign": { "targetNodeId": "q3-p1", "matchText": "I had signed up", "kind": "underline", "memo": "申込は自分!" },
+    "m-p1-father": { "targetNodeId": "q3-p1", "matchText": "My father had recommended it to me", "kind": "underline", "memo": "問1 [8]" },
+    "m-p2-buzz": { "targetNodeId": "q3-p2", "matchText": "faint buzzing sound", "kind": "underline", "memo": "問2-② [9]" },
+    "m-p3-flew": { "targetNodeId": "q3-p3", "matchText": "the bug flew off", "kind": "underline", "memo": "問2-③ [10]" },
+    "m-p3-cup": { "targetNodeId": "q3-p3", "matchText": "a cup and a postcard", "kind": "alert", "memo": "手じゃない! ④×" },
+    "m-p3-out": { "targetNodeId": "q3-p3", "matchText": "let the insect fly out", "kind": "underline", "memo": "問2-⑤ [11]" },
+    "m-p3-warm": { "targetNodeId": "q3-p3", "matchText": "Having a warm heart for all creatures", "kind": "underline", "memo": "問3 [13]" },
+    "m-p4-learn": { "targetNodeId": "q3-p4", "matchText": "learn something important", "kind": "underline", "memo": "問2-① [12]" }
+  },
+  "answerSummary": [
+    {
+      "id": "q3-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "8",
+      "paraphraseSummary": "My father had recommended it (I had signed up) → ② a family member suggested it",
+      "correctAnswers": ["②"]
+    },
+    {
+      "id": "q3-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "9→12",
+      "paraphraseSummary": "④ in her hand はカップとハガキなのでダミー除外！ 登場順＝ ② → ③ → ⑤ → ①",
+      "correctAnswers": ["②", "③", "⑤", "①"]
+    },
+    {
+      "id": "q3-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "13",
+      "paraphraseSummary": "warm heart for all creatures → ④ tender（思いやりのある・優しい）",
+      "correctAnswers": ["④"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "questions",
+      "targetQuestion": "q3",
+      "durationSec": 6,
+      "badge": "第3問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第3問（目標5〜6分・配点9点）は「5択のうち1つのウソ」を事前にロックオンして読む！",
+      "penNote": "目標タイム 5〜6分",
+      "radarPoint": "並び替えの5択はキーワードを頭に入れておけば、本文を読みながら1回で順番が確定します。",
+      "narration": "第3問は短い物語『ザ・バグ・カップ』です。目標タイムは5〜6分。並び替え問題があるときは、設問の5つのキーワードを先に頭に入れてから読むのが最強の時短法です。",
+      "speechText": "だい3もんは、みじかいものがたり、ザ・バグ・カップです。もくひょうタイムは5ふんから6ぷん。ならびかえもんだいがあるときは、せつもんの5つのキーワードをさきにあたまにいれてからよむのが、さいきょうのじたんほうです。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q3-1", "q3-3"],
+      "targetQuestion": "q3-1",
+      "durationSec": 6,
+      "badge": "ステップ1：問1・問3をマーク",
+      "badgeType": "step",
+      "telop": "問1は [joined] と [because]（参加理由）、問3は [all living things] を四角囲み！",
+      "penNote": "参加理由 / 生き物への態度",
+      "radarPoint": "「誰が参加を勧め、誰が申し込んだか」の主語ズレひっかけに注意する準備。",
+      "narration": "まず問1の「joined（参加した）」と「because」、そして問3の「all living things（すべての生き物）」を四角で囲みます。参加理由と、先生からの学びがターゲットです。",
+      "speechText": "まず、とい1のジョインドとビコーズ、そしてとい3のオールリビングシングスをしかくでかこみます。さんかりゆうと、せんせいからのまなびがターゲットです。",
+      "activeMarkIds": ["m-q1-join", "m-q1-bec", "m-q3-all"],
+      "currentMarkId": "m-q1-bec"
+    },
+    {
+      "id": "s3",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q3-2"],
+      "targetQuestion": "q3-2",
+      "durationSec": 8,
+      "badge": "ステップ1：問2の「ダミー警戒」",
+      "badgeType": "step",
+      "telop": "問2は (four) を丸囲み！ 5択のキーワードをマーク、特に④「in her hand（手で）」に要警戒！",
+      "penNote": "④ in her hand に警戒!",
+      "radarPoint": "「教訓・音・飛んだ・手で捕まえた・放した」を記憶。具体的な手段「手で」はウソの常連！",
+      "narration": "問2は5択から4つ選んで並べる問題。つまり1つはウソです！5つの文のキーワード、教訓・音・虫が飛んだ・手で捕まえた・逃がしたを丸囲み。4番の「手で（in her hand）」は要注意です！",
+      "speechText": "とい2は、5たくから4つえらんでならべるもんだい。つまり1つはウソです。5つのぶんのキーワードをまるかこみ。4ばんの、インハーハンド、てでつかまえた、はようちゅういです。",
+      "activeMarkIds": ["m-q2-four", "m-q2-o1", "m-q2-o2", "m-q2-o3", "m-q2-o4", "m-q2-o5"],
+      "currentMarkId": "m-q2-o4"
+    },
+    {
+      "id": "s4",
+      "stepId": "step2",
+      "chapter": "② 本文 第1段落",
+      "stageType": "paper",
+      "tabId": "story",
+      "stageNodeIds": ["q3-p1"],
+      "stageNavNodeIds": ["q3-p1", "q3-p2", "q3-p3", "q3-p4"],
+      "targetQuestion": "q3-1",
+      "durationSec": 7,
+      "badge": "問1：主語のワナを回避！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】I had signed up（申込は自分！）／ My father had recommended（父は勧めただけ！）",
+      "penNote": "申込＝自分 / 勧め＝父",
+      "radarPoint": "「父が申し込んだ(③)」という主語すり替えを即切り！正解は②「家族が勧めた」。",
+      "narration": "第1段落でレーダー反応！「I had signed up（申し込んだのは私）」で、「My father had recommended（父が私に勧めた）」！父が申し込んだという3番のワナをここで見抜けます！",
+      "speechText": "だい1だんらくでレーダーはんのう。アイハッドサインドアッブ、もうしこんだのはわたし、で、マイファーザーハッドレコメンデッド、ちちがわたしにすすめた。ちちがもうしこんだという3ばんのワナを、ここでみぬけます。",
+      "focusNodeId": "q3-p1",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-p1-sign", "m-p1-father"],
+      "currentMarkId": "m-p1-father",
+      "boardHighlightRowId": "q8",
+      "boardRows": {
+        "q8": { "status": { "value": "○", "evidence": "father recommended" }, "detail": "② 家族(父)が勧めた" }
+      }
+    },
+    {
+      "id": "s5",
+      "stepId": "step2",
+      "chapter": "② 本文 第2段落",
+      "stageType": "paper",
+      "tabId": "story",
+      "stageNodeIds": ["q3-p2"],
+      "stageNavNodeIds": ["q3-p1", "q3-p2", "q3-p3", "q3-p4"],
+      "targetQuestion": "q3-2",
+      "durationSec": 6,
+      "badge": "出来事1番目 [9] 発見！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】faint buzzing sound → 問2の1番目 [9] は ②（うるさい音に気づいた）確定！",
+      "penNote": "問2：[9] ＝ ②",
+      "radarPoint": "buzzing sound ＝ annoying noise の言い換え。余白に「問2：②」とメモして進みます。",
+      "narration": "第2段落！瞑想中に「かすかな羽音（faint buzzing sound）」が聞こえてきます。これが問2の選択肢②「煩わしい音に気づいた」ですね！時系列1番目に確定です。",
+      "speechText": "だい2だんらく。めいそうちゅうに、かすかなはおとがきこえてきます。これがとい2のせんたくし2ばん、わずらわしいおとにきづいた、ですね。じけいれつ1ばんめにかくていです。",
+      "focusNodeId": "q3-p2",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-p2-buzz"],
+      "currentMarkId": "m-p2-buzz",
+      "boardHighlightRowId": "q9",
+      "boardRows": {
+        "q8": { "status": "○", "detail": "② 家族(父)が勧めた" },
+        "q9": { "status": { "value": "○", "evidence": "faint buzzing sound" }, "detail": "② うるさい羽音に気づく" }
+      }
+    },
+    {
+      "id": "s6",
+      "stepId": "step3",
+      "chapter": "③ 本文 第3段落",
+      "stageType": "paper",
+      "tabId": "story",
+      "stageNodeIds": ["q3-p3"],
+      "stageNavNodeIds": ["q3-p1", "q3-p2", "q3-p3", "q3-p4"],
+      "targetQuestion": "q3-2",
+      "durationSec": 10,
+      "badge": "ダミー選択肢④を撃破！！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "the bug flew off (③) → a cup and a postcard（手じゃない！④×）→ let fly out (⑤)！",
+      "penNote": "cup & postcard → ④除外!",
+      "radarPoint": "先生が使ったのは「カップとハガキ」。「手(in her hand)」と書いた④がダミーで完全確定！",
+      "narration": "第3段落！目を開けると「虫が飛んでいった（③）」、2番目が確定！そして先生が手にしたのは「a cup and a postcard（カップとハガキ）」！手で捕まえていないので④はウソのダミーとして完全除外！さらに窓から「虫を逃がした（⑤）」が3番目です！",
+      "speechText": "だい3だんらく。めをあけると、むしがとんでいった、で3ばん、2ばんめがかくてい。そしてせんせいがてにしたのは、カップとポストカード。てでつかまえていないので、4ばんはウソのダミーとしてかんぜんじょがい。さらにまどからむしをにがした、5ばんが3ばんめです。",
+      "focusNodeId": "q3-p3",
+      "focusStyle": "alert",
+      "activeMarkIds": ["m-p3-flew", "m-p3-cup", "m-p3-out"],
+      "currentMarkId": "m-p3-cup",
+      "boardHighlightRowId": "dummy",
+      "boardRows": {
+        "q8": { "status": "○", "detail": "② 家族(父)が勧めた" },
+        "q9": { "status": "○", "detail": "② うるさい羽音に気づく" },
+        "q10": { "status": { "value": "○", "evidence": "the bug flew off" }, "detail": "③ 虫が離れて飛んだ" },
+        "q11": { "status": { "value": "○", "evidence": "let the insect fly out" }, "detail": "⑤ 先生が虫を逃がした" },
+        "dummy": { "status": { "value": "×", "evidence": "cup and postcard (≠hand)", "tone": "fail" }, "detail": "④ カップ使用(手ではない)", "_alert": true }
+      }
+    },
+    {
+      "id": "s7",
+      "stepId": "step3",
+      "chapter": "③ 本文 第3〜4段落",
+      "stageType": "paper",
+      "tabId": "story",
+      "stageNodeIds": ["q3-p3", "q3-p4"],
+      "stageNavNodeIds": ["q3-p1", "q3-p2", "q3-p3", "q3-p4"],
+      "targetQuestion": "q3-3",
+      "durationSec": 8,
+      "badge": "教訓と学びをキャッチ！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "warm heart for all creatures → 問3 ④ tender！ 最終文 learn something important → [12]＝①！",
+      "penNote": "warm heart ＝ tender (④)",
+      "radarPoint": "「すべての生き物に温かい心(warm heart)」が ④ tender へ言い換え。第4段落で①も回収！",
+      "narration": "第3段落の最後、先生のセリフ「すべての生き物に温かい心を持つこと（warm heart）」に二重線！これが問3の④「tender（思いやりのある）」に繋がります。そして第4段落「大切なことを学んだ」で問2の4番目が①に確定です！",
+      "speechText": "だい3だんらくのさいご、せんせいのセリフ、すべてのいきものにあたたかいこころをもつこと、ににじゅうせん。これがとい3の4ばん、テンダーにつながります。そしてだい4だんらく、たいせつなことをまなんだ、で、とい2の4ばんめが1ばんにかくていです。",
+      "focusNodeId": "q3-p4",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-p3-flew", "m-p3-cup", "m-p3-out", "m-p3-warm", "m-p4-learn"],
+      "currentMarkId": "m-p3-warm",
+      "boardHighlightRowId": "q13",
+      "boardRows": {
+        "q8": { "status": "○", "detail": "② 家族(父)が勧めた" },
+        "q9": { "status": "○", "detail": "② うるさい羽音に気づく" },
+        "q10": { "status": "○", "detail": "③ 虫が離れて飛んだ" },
+        "q11": { "status": "○", "detail": "⑤ 先生が虫を逃がした" },
+        "q12": { "status": { "value": "○", "evidence": "learn something important" }, "detail": "① 貴重な教訓を学んだ" },
+        "dummy": { "status": "×", "detail": "④ カップ使用(手ではない)", "_alert": true },
+        "q13": { "status": { "value": "○", "evidence": "warm heart for all creatures" }, "detail": "④ tender (warm heart)" }
+      }
+    },
+    {
+      "id": "s8",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q3-1",
+      "durationSec": 7,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "telop": "問1 [8]＝②（家族が勧めた）／ 問2 [9〜12]＝② → ③ → ⑤ → ①（④はダミー除外）",
+      "penNote": "8: ② / 9〜12: ②③⑤①",
+      "radarPoint": "「父が申し込んだ(③)」と「手で捕まえた(④)」の2大トラップを見抜ければ完璧。",
+      "narration": "答え合わせです！問1は「父が申し込んだ」の③を消去して②「家族が勧めた」。問2は「手で捕まえた」の④を外し、登場順に「② → ③ → ⑤ → ①」です！",
+      "speechText": "こたえあわせです。とい1は、ちちがもうしこんだの3ばんをしょうきょして、2ばん、かぞくがすすめた。とい2は、てでつかまえたの4ばんをはずし、とうじょうじゅんに、2、3、5、1、です。",
+      "activeMarkIds": ["m-q1-join", "m-q1-bec", "m-q2-four", "m-q2-o4"],
+      "currentMarkId": "m-q2-o4",
+      "boardRows": {
+        "q8": { "status": "○", "detail": "② 家族(父)が勧めた" },
+        "q9": { "status": "○", "detail": "② うるさい羽音に気づく" },
+        "q10": { "status": "○", "detail": "③ 虫が離れて飛んだ" },
+        "q11": { "status": "○", "detail": "⑤ 先生が虫を逃がした" },
+        "q12": { "status": "○", "detail": "① 貴重な教訓を学んだ" },
+        "dummy": { "status": "×", "detail": "④ カップ使用(手ではない)", "_alert": true },
+        "q13": { "status": "○", "detail": "④ tender (warm heart)" }
+      },
+      "choiceEffects": {
+        "q3-1": { "eliminated": [1, 3, 4], "correct": [2] },
+        "q3-2": { "eliminated": [4], "correct": [2, 3, 5, 1] }
+      },
+      "revealedSummaryIds": ["q3-1", "q3-2"]
+    },
+    {
+      "id": "s9",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q3-3",
+      "durationSec": 7,
+      "badge": "第3問 完走！",
+      "badgeType": "answer",
+      "telop": "問3 [13]＝④ tender（warm heart の言い換え）！ 第3問 9点満点クリア！",
+      "penNote": "13: ④ tender 完答！",
+      "radarPoint": "attractive・cruel(残酷)・strict(厳しい)を消去し、warm heart ＝ tender で完勝！",
+      "narration": "最後の問3は、先生の「温かい心」の言い換えで④「tender（優しい・思いやりのある）」！ストーリーの因果関係を押さえて、第3問も満点突破できました！",
+      "speechText": "さいごのとい3は、せんせいの、あたたかいこころのいいかえで、4ばん、テンダー。ストーリーのいんがかんけいをおさえて、だい3もんもまんてんとっぱできました。",
+      "subNote": "お疲れさまでした！気になるステップは下のバーから見直せます。",
+      "activeMarkIds": ["m-q1-join", "m-q1-bec", "m-q2-four", "m-q2-o4", "m-q3-all"],
+      "currentMarkId": "m-q3-all",
+      "boardRows": {
+        "q8": { "status": "○", "detail": "② 家族(父)が勧めた" },
+        "q9": { "status": "○", "detail": "② うるさい羽音に気づく" },
+        "q10": { "status": "○", "detail": "③ 虫が離れて飛んだ" },
+        "q11": { "status": "○", "detail": "⑤ 先生が虫を逃がした" },
+        "q12": { "status": "○", "detail": "① 貴重な教訓を学んだ" },
+        "dummy": { "status": "×", "detail": "④ カップ使用(手ではない)", "_alert": true },
+        "q13": { "status": "○", "detail": "④ tender (warm heart)" }
+      },
+      "choiceEffects": {
+        "q3-1": { "eliminated": [1, 3, 4], "correct": [2] },
+        "q3-2": { "eliminated": [4], "correct": [2, 3, 5, 1] },
+        "q3-3": { "eliminated": [1, 2, 3], "correct": [4] }
+      },
+      "revealedSummaryIds": ["q3-1", "q3-2", "q3-3"]
+    }
+  ]
+}

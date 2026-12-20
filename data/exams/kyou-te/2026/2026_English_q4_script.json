@@ -1,0 +1,342 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第4問｜コメント先読み添削法",
+  "target": {
+    "examId": "2026-kyotsu-english-q4",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q4",
+    "questionNumber": 4
+  },
+  "strategyTags": ["コメント先読み", "時系列挿入", "全体要約"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：右欄Comments", "shortLabel": "1. 指令" },
+    { "id": "step2", "label": "ステップ2：段落(1)(2)添削", "shortLabel": "2. 問1・2" },
+    { "id": "step3", "label": "ステップ3：段落(3)(4)添削", "shortLabel": "3. 問3・4" },
+    { "id": "step4", "label": "ステップ4：答え合わせ", "shortLabel": "4. まとめ" }
+  ],
+  "introMeta": {
+    "kicker": "速読読解レーダー 攻略ガイド",
+    "headline": "第4問：英語部ニュースレターの添削・推敲（配点 12点・目標 6〜7分）",
+    "subBadge": "下書き原稿 + 顧問コメント4件",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 30秒",
+        "title": "本文より先に右欄を見る",
+        "body": "右側の Comments (1)〜(4) を先にマークし、「どこをどう直すか」の指令だけを把握する。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · スキャン",
+        "title": "テーマ（廃棄物管理）を軸に",
+        "body": "第1段落の「廃棄物管理の意識向上」を軸に、目的・時系列の隙間・ズレた文・結論をピンポイント修正。",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 確定",
+        "title": "狭すぎる要約を切る",
+        "body": "問4は「3つの活動すべて」を包む表現を選ぶ。一部の活動に偏った選択肢はすべて除外！",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "「顧問のコメント＝正解への直結ヒント」を先読みして時短攻略",
+    "footerRight": "全4問（解答番号 14〜17）"
+  },
+  "tabs": [
+    {
+      "id": "draft",
+      "label": "原稿 & Comments",
+      "nodeIds": ["q4-passage"]
+    },
+    {
+      "id": "questions",
+      "label": "設問 (問1〜4)",
+      "nodeIds": ["q4-1", "q4-2", "q4-3", "q4-4"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "✏️ 4つの添削ミッションボード",
+    "subtitle": "顧問のコメントごとの課題と解決策（行クリックで該当箇所へ移動）",
+    "columns": [
+      { "key": "item", "label": "添削箇所" },
+      { "key": "status", "label": "状態" },
+      { "key": "detail", "label": "指令と解決策" }
+    ],
+    "initialRows": [
+      { "id": "c1", "seekNodeId": "q4-draft-1", "cells": { "item": "(1) 問1 [14]", "status": "", "detail": "ポスターの目的を説明" } },
+      { "id": "c2", "seekNodeId": "q4-draft-2", "cells": { "item": "(2) 問2 [15]", "status": "", "detail": "勝者の決まり方を挿入" } },
+      { "id": "c3", "seekNodeId": "q4-draft-3", "cells": { "item": "(3) 問3 [16]", "status": "", "detail": "エコ視点に書き直し" } },
+      { "id": "c4", "seekNodeId": "q4-draft-4", "cells": { "item": "(4) 問4 [17]", "status": "", "detail": "3活動全体を要約" } }
+    ]
+  },
+  "markDefs": {
+    "m-c1-purp": { "targetNodeId": "q4-comment-1", "matchText": "purpose", "kind": "box", "memo": "問1 目的" },
+    "m-c2-win": { "targetNodeId": "q4-comment-2", "matchText": "winners will be decided", "kind": "box", "memo": "問2 勝敗" },
+    "m-c3-fit": { "targetNodeId": "q4-comment-3", "matchText": "doesn’t seem to fit well", "kind": "box", "memo": "問3 修正" },
+    "m-c4-sum": { "targetNodeId": "q4-comment-4", "matchText": "not summarize your main argument", "kind": "box", "memo": "問4 要約" },
+
+    "m-d1-aware": { "targetNodeId": "q4-draft-1", "matchText": "raise awareness of waste management", "kind": "circle", "memo": "全体テーマ!" },
+    "m-d1-keep": { "targetNodeId": "q4-draft-1", "matchText": "keep in mind the importance of waste management", "kind": "underline", "memo": "問1 [14]" },
+
+    "m-d2-b": { "targetNodeId": "q4-draft-2", "matchText": "Listen to the organizer explain the aim and rules of the race.", "kind": "underline", "memo": "ルール説明" },
+    "m-d2-c": { "targetNodeId": "q4-draft-2", "matchText": "＜ Ｃ ＞", "kind": "circle", "memo": "★ここに挿入! 問2" },
+    "m-d2-close": { "targetNodeId": "q4-draft-2", "matchText": "Join the closing ceremony to see if your team has won.", "kind": "underline", "memo": "閉会式で結果" },
+    "m-q2-ins": { "targetNodeId": "q4-2", "matchText": "Pick up more garbage than other teams in an hour.", "kind": "box", "memo": "勝利条件" },
+
+    "m-d3-eco": { "targetNodeId": "q4-draft-3", "matchText": "eco-friendly", "kind": "circle" },
+    "m-d3-clos": { "targetNodeId": "q4-draft-3", "matchText": "using clothing from their closet", "kind": "underline", "memo": "古着再利用! 問3" },
+    "m-d3-old": { "targetNodeId": "q4-draft-3", "matchText": "Making our own clothes is enjoyable", "kind": "alert", "memo": "エコ視点なし×" },
+
+    "m-d4-rec": { "targetNodeId": "q4-draft-4", "matchText": "acquire recycling skills for", "kind": "alert", "memo": "狭すぎる! 問4" },
+    "m-d4-3act": { "targetNodeId": "q4-draft-4", "matchText": "a poster contest, a garbage collecting race, and an eco-friendly fashion show", "kind": "underline", "memo": "3活動すべて!" },
+    "m-d4-act": { "targetNodeId": "q4-draft-4", "matchText": "think globally and act locally!", "kind": "circle", "memo": "問4 [17]" }
+  },
+  "answerSummary": [
+    {
+      "id": "q4-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "14",
+      "paraphraseSummary": "raise awareness / keep in mind importance → ③ to promote eco-friendly actions among students",
+      "correctAnswers": ["③"]
+    },
+    {
+      "id": "q4-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "15",
+      "paraphraseSummary": "ルール説明を聞く(Bの後) → 1時間で多くゴミを拾う → 閉会式で勝敗確認(Cの後) ＝ ③ ＜ Ｃ ＞",
+      "correctAnswers": ["③"]
+    },
+    {
+      "id": "q4-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "16",
+      "paraphraseSummary": "eco-friendly ＋ using clothing from their closet → ① appreciate various ways of reusing old clothes",
+      "correctAnswers": ["①"]
+    },
+    {
+      "id": "q4-4",
+      "numberLabel": "問 4",
+      "answerBoxLabel": "17",
+      "paraphraseSummary": "3つの活動すべて＋act locally! を総括 → ③ get ourselves more involved in",
+      "correctAnswers": ["③"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "draft",
+      "targetQuestion": "q4",
+      "durationSec": 6,
+      "badge": "第4問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第4問（目標6〜7分・配点12点）は本文より先に「右欄のComments」から見るのが最強の時短作法！",
+      "penNote": "目標タイム 6〜7分",
+      "radarPoint": "推敲問題では「どこを・なぜ直すか」という顧問の指示がすでに右側に書かれています。",
+      "narration": "第4問は英語部のオンラインニュースレターを添削する問題です。目標タイムは6〜7分。まずは本文より先に右欄のコメントに印をつけて、修正ミッションを把握しましょう。",
+      "speechText": "だい4もんは、えいごぶのニュースレターをてんさくするもんだいです。もくひょうタイムは6ぷんから7ふん。まずはほんぶんよりさきに、みぎらんのコメントにしるしをつけて、しゅうせいミッションをはあくしましょう。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① 右欄Comments",
+      "stageType": "paper",
+      "tabId": "draft",
+      "stageNodeIds": ["q4-comment-1", "q4-comment-2", "q4-comment-3", "q4-comment-4"],
+      "targetQuestion": "q4",
+      "durationSec": 7,
+      "badge": "ステップ1：4つの指令をマーク",
+      "badgeType": "step",
+      "telop": "(1) purpose（目的）/ (2) winners decided（勝敗）/ (3) fit well（文脈）/ (4) summarize（要約）！",
+      "penNote": "目的 / 勝敗 / 文脈 / 要約",
+      "radarPoint": "4つのキーワードを四角囲みしておけば、本文の該当箇所だけ精密に読めば解けます。",
+      "narration": "右欄のコメントをマーク！(1)はポスターの「purpose（目的）」、(2)は「勝者の決まり方」を挿入、(3)は「文脈に合わない」ので書き直し、(4)は「全体の主張を要約していない」ので書き直しです！",
+      "speechText": "みぎらんのコメントをマーク。1はポスターのもくてき、2はしょうしゃのきまりかたをそうにゅう、3はぶんみゃくにあわないのでかきなおし、4はぜんたいのしゅちょうをようやくしていないのでかきなおしです。",
+      "activeMarkIds": ["m-c1-purp", "m-c2-win", "m-c3-fit", "m-c4-sum"],
+      "currentMarkId": "m-c1-purp"
+    },
+    {
+      "id": "s3",
+      "stepId": "step2",
+      "chapter": "② 第1〜2段落 (問1)",
+      "stageType": "paper",
+      "tabId": "draft",
+      "stageNodeIds": ["q4-comment-1", "q4-draft-1"],
+      "stageNavNodeIds": ["q4-draft-1", "q4-draft-2", "q4-draft-3", "q4-draft-4"],
+      "targetQuestion": "q4-1",
+      "durationSec": 8,
+      "badge": "全体テーマとポスターの目的！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "raise awareness of waste management（全体テーマ）＆ keep in mind → 問1 [14]＝③！",
+      "penNote": "問1＝意識向上・エコ促進",
+      "radarPoint": "第1段落の「廃棄物管理の意識向上」と第2段落末尾が、③ promote eco-friendly actions に直結！",
+      "narration": "第1段落で全体のテーマ「廃棄物管理の意識を高めること（raise awareness）」を丸囲み！第2段落の最後も「ゴミ管理の大切さを心に留めるため」とあるので、ポスターの目的は③「生徒にエコな行動を促す」に決まります！",
+      "speechText": "だい1だんらくでぜんたいのテーマ、ごみがんりのいしきをたかめること、をまるかこみ。だい2だんらくのさいごも、たいせつさをこころにとめるためとあるので、ポスターのもくてきは、3ばん、せいとたちのエコなこうどうをうながす、にきまります。",
+      "focusNodeId": "q4-draft-1",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-c1-purp", "m-d1-aware", "m-d1-keep"],
+      "currentMarkId": "m-d1-keep",
+      "boardHighlightRowId": "c1",
+      "boardRows": {
+        "c1": { "status": { "value": "○", "evidence": "raise awareness / keep in mind" }, "detail": "③ エコ行動を促すため" }
+      }
+    },
+    {
+      "id": "s4",
+      "stepId": "step2",
+      "chapter": "② 第3段落 (問2)",
+      "stageType": "paper",
+      "tabId": "draft",
+      "stageNodeIds": ["q4-comment-2", "q4-draft-2"],
+      "stageNavNodeIds": ["q4-draft-1", "q4-draft-2", "q4-draft-3", "q4-draft-4"],
+      "targetQuestion": "q4-2",
+      "durationSec": 8,
+      "badge": "タイムラインで挿入位置を確定！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "＜B＞ルール説明を聞く → ＜Ｃ＞（1時間で多くゴミ拾い！）→ 閉会式で勝敗確認！ 問2＝③",
+      "penNote": "説明(B後) → 競技(C) → 閉会式",
+      "radarPoint": "動詞の時系列だけ確認！ルール説明の後、閉会式で結果を見る直前の ＜Ｃ＞ しか入りません。",
+      "narration": "問2のゴミ拾いレースは時系列の動詞だけを見ます！Bの後で「主催者のルール説明を聞く」、Cの後で「閉会式に参加して勝ったか確認する」。挿入文「1時間で他チームより多くのゴミを拾う」は、間のCしかあり得ません！",
+      "speechText": "とい2のごみひろいレースは、じけいれつのどうしだけをみます。Bのあとでルールせつめいをきく、Cのあとでへいかいしきでかったかかくにんする。1じかんでおおくのごみをひろう、というほんばんは、あいだのCしかありえません。",
+      "focusNodeId": "q4-draft-2",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-c2-win", "m-d2-b", "m-d2-c", "m-d2-close"],
+      "currentMarkId": "m-d2-c",
+      "boardHighlightRowId": "c2",
+      "boardRows": {
+        "c1": { "status": "○", "detail": "③ エコ行動を促すため" },
+        "c2": { "status": { "value": "○", "evidence": "説明後 ＜Ｃ＞ 閉会式前" }, "detail": "③ ＜Ｃ＞（説明後・閉会式前）" }
+      }
+    },
+    {
+      "id": "s5",
+      "stepId": "step3",
+      "chapter": "③ 第4段落 (問3)",
+      "stageType": "paper",
+      "tabId": "draft",
+      "stageNodeIds": ["q4-comment-3", "q4-draft-3"],
+      "stageNavNodeIds": ["q4-draft-1", "q4-draft-2", "q4-draft-3", "q4-draft-4"],
+      "targetQuestion": "q4-3",
+      "durationSec": 8,
+      "badge": "エコの視点に書き直し！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "eco-friendly ＋ using clothing from their closet → 「楽しい」を①「古着再利用」へ変更！",
+      "penNote": "クローゼットの服＝古着再利用",
+      "radarPoint": "元の文「作るのは楽しい」はエコ視点ゼロ。using clothing from closet ＝ reusing old clothes！",
+      "narration": "第4段落はエコファッションショー。「クローゼットの服を使ってオリジナル品を作る」の後ろが「楽しい」だけではエコウィークの趣旨に合いません。ここは①「古い服を再利用する多様な方法の良さに気づく」に書き換えます！",
+      "speechText": "だい4だんらくはエコファッションショー。クローゼットのふくをつかってつくる、のうしろが、たのしいだけではエコのしゅしにあいません。ここは1ばん、ふるぎをさいりようするたようなほうほうのよさにきづく、にかきかえます。",
+      "focusNodeId": "q4-draft-3",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-c3-fit", "m-d3-eco", "m-d3-clos", "m-d3-old"],
+      "currentMarkId": "m-d3-clos",
+      "boardHighlightRowId": "c3",
+      "boardRows": {
+        "c1": { "status": "○", "detail": "③ エコ行動を促すため" },
+        "c2": { "status": "○", "detail": "③ ＜Ｃ＞（説明後・閉会式前）" },
+        "c3": { "status": { "value": "○", "evidence": "clothing from closet → reusing" }, "detail": "① 古着再利用の大切さ" }
+      }
+    },
+    {
+      "id": "s6",
+      "stepId": "step3",
+      "chapter": "③ 第5段落 (問4)",
+      "stageType": "paper",
+      "tabId": "draft",
+      "stageNodeIds": ["q4-comment-4", "q4-draft-4"],
+      "stageNavNodeIds": ["q4-draft-1", "q4-draft-2", "q4-draft-3", "q4-draft-4"],
+      "targetQuestion": "q4-4",
+      "durationSec": 8,
+      "badge": "3つの活動すべてをまとめる！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "acquire recycling skills（狭すぎ×）→ 3活動すべて＋act locally! ＝ ③ get more involved in！",
+      "penNote": "3活動すべてを包む表現＝③",
+      "radarPoint": "①芸術家、②他校協力、④ゴミ収集はすべて一部だけの要約。3活動全体を包むのは③のみ！",
+      "narration": "最後の段落！下線部「リサイクル技術を身につける」は狭すぎて、ポスターやゴミ拾いを要約できていません。直後に3つの活動すべてと「地域で行動しよう」とあるため、③「ゴミ管理により深く関わる」に直します！",
+      "speechText": "さいごのだんらく。かせんぶ、リサイクルぎじゅつをみにつける、はせますぎて、ポスターやごみひろいをようやくできていません。ちょくごに3つのかつどうすべてと、ちいきでこうどうしよう、とあるため、3ばん、よりふかくかかわる、になおします。",
+      "focusNodeId": "q4-draft-4",
+      "focusStyle": "alert",
+      "activeMarkIds": ["m-c4-sum", "m-d4-rec", "m-d4-3act", "m-d4-act"],
+      "currentMarkId": "m-d4-rec",
+      "boardHighlightRowId": "c4",
+      "boardRows": {
+        "c1": { "status": "○", "detail": "③ エコ行動を促すため" },
+        "c2": { "status": "○", "detail": "③ ＜Ｃ＞（説明後・閉会式前）" },
+        "c3": { "status": "○", "detail": "① 古着再利用の大切さ" },
+        "c4": { "status": { "value": "○", "evidence": "3活動＋act locally → ③" }, "detail": "③ ゴミ管理により深く関わる" }
+      }
+    },
+    {
+      "id": "s7",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q4-1",
+      "durationSec": 7,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "telop": "問1 [14]＝③（エコ行動促進）／ 問2 [15]＝③ ＜Ｃ＞（ルール説明後・閉会式前）",
+      "penNote": "14: ③ / 15: ③",
+      "radarPoint": "サイト宣伝・アーティスト発掘・部員募集は目的ズレ。挿入文は競技本番の位置 ＜Ｃ＞。",
+      "narration": "設問の答え合わせ！問1はポスターの目的で③「生徒にエコ行動を促す」。問2はルール説明を聞いた後で閉会式の前となる③のCが正解です！",
+      "speechText": "せつもんのこたえあわせ。とい1は、ポスターのもくてきで3ばん、エコこうどうをうながす。とい2は、ルールせつめいのあとでへいかいしきのまえとなる、3ばんのCがせいかいです。",
+      "activeMarkIds": ["m-q2-ins"],
+      "currentMarkId": "m-q2-ins",
+      "boardRows": {
+        "c1": { "status": "○", "detail": "③ エコ行動を促すため" },
+        "c2": { "status": "○", "detail": "③ ＜Ｃ＞（説明後・閉会式前）" },
+        "c3": { "status": "○", "detail": "① 古着再利用の大切さ" },
+        "c4": { "status": "○", "detail": "③ ゴミ管理により深く関わる" }
+      },
+      "choiceEffects": {
+        "q4-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q4-2": { "eliminated": [1, 2, 4], "correct": [3] }
+      },
+      "revealedSummaryIds": ["q4-1", "q4-2"]
+    },
+    {
+      "id": "s8",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q4-3",
+      "durationSec": 8,
+      "badge": "第4問 完走！",
+      "badgeType": "answer",
+      "telop": "問3 [16]＝①（古着再利用の価値）／ 問4 [17]＝③（より深く関わる）！ 前半4問クリア！",
+      "penNote": "16: ① / 17: ③ 完答！",
+      "radarPoint": "右欄Commentsと第1・最終段落のテーマを押さえることで、前半4問を20〜23分で突破できます。",
+      "narration": "問3は古着再利用の①、問4は一部の活動に偏った選択肢をすべて切って③「より深く関わる」！これで前半戦の第1問から第4問まで完全制覇です！",
+      "speechText": "とい3は、ふるぎさいりようの1ばん。とい4は、いちぶのかつどうにかたよったせんたくしをすべてきって、3ばん。これでぜんはんせんの、だい1もんからだい4もんまでかんぜんせいはです。",
+      "subNote": "お疲れさまでした！気になるステップは下のバーから見直せます。",
+      "activeMarkIds": ["m-q2-ins"],
+      "boardRows": {
+        "c1": { "status": "○", "detail": "③ エコ行動を促すため" },
+        "c2": { "status": "○", "detail": "③ ＜Ｃ＞（説明後・閉会式前）" },
+        "c3": { "status": "○", "detail": "① 古着再利用の大切さ" },
+        "c4": { "status": "○", "detail": "③ ゴミ管理により深く関わる" }
+      },
+      "choiceEffects": {
+        "q4-1": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q4-2": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q4-3": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q4-4": { "eliminated": [1, 2, 4], "correct": [3] }
+      },
+      "revealedSummaryIds": ["q4-1", "q4-2", "q4-3", "q4-4"]
+    }
+  ]
+}

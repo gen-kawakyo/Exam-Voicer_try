@@ -1,0 +1,368 @@
+{
+  "contentType": "video-script",
+  "schemaVersion": "2.0",
+  "version": "2.0",
+  "fps": 30,
+  "title": "2026 共通テスト英語 第2問｜意見・数値・口コミ切り分け",
+  "target": {
+    "examId": "2026-kyotsu-english-q2",
+    "year": 2026,
+    "prefecture": "Kyotsu",
+    "subject": "English",
+    "questionId": "q2",
+    "questionNumber": 2
+  },
+  "strategyTags": ["意見vs事実", "数値増減", "口コミ整理"],
+  "steps": [
+    { "id": "intro", "label": "導入：攻略方針", "shortLabel": "0. 方針" },
+    { "id": "step1", "label": "ステップ1：設問マーク", "shortLabel": "1. 設問" },
+    { "id": "step2", "label": "ステップ2：大学報告", "shortLabel": "2. 大学報告" },
+    { "id": "step3", "label": "ステップ3：学生コメント", "shortLabel": "3. 口コミ" },
+    { "id": "step4", "label": "ステップ4：答え合わせ", "shortLabel": "4. まとめ" }
+  ],
+  "introMeta": {
+    "kicker": "速読読解レーダー 攻略ガイド",
+    "headline": "第2問：大学寮の満足度調査と学生コメント（配点 12点・目標 5〜6分）",
+    "subBadge": "調査レポート + 居住者コメント2名",
+    "strategyCards": [
+      {
+        "stepLabel": "STEP 01 · 20秒",
+        "title": "「意見」と「事実」を見分ける",
+        "body": "問1の下線 opinion を丸囲み。数字などの事実ではなく、believe や think などの主観表現を探す。",
+        "tone": "blue"
+      },
+      {
+        "stepLabel": "STEP 02 · スキャン",
+        "title": "％の増減と不満を拾う",
+        "body": "報告文の％と up / drop に印をつけ、口コミは「満足」か「懸念（concern）」かを切り分ける。",
+        "tone": "amber"
+      },
+      {
+        "stepLabel": "STEP 03 · 確定",
+        "title": "逆の意味のウソを消去",
+        "body": "avoid・disliked・doubted など、本文と真逆の単語を使った選択肢を即座に切り落とす。",
+        "tone": "emerald"
+      }
+    ],
+    "footerLeft": "「意見 vs 事実」と「満足 vs 懸念」の切り分けで迷わず即決",
+    "footerRight": "全4問（解答番号 4〜7）"
+  },
+  "tabs": [
+    {
+      "id": "questions",
+      "label": "設問 (問1〜4)",
+      "nodeIds": ["q2-1", "q2-2", "q2-3", "q2-4"]
+    },
+    {
+      "id": "admin",
+      "label": "大学報告 & Naoki",
+      "nodeIds": ["q2-admin", "q2-naoki"]
+    },
+    {
+      "id": "helga",
+      "label": "Helgaのコメント",
+      "nodeIds": ["q2-helga"]
+    }
+  ],
+  "board": {
+    "type": "matrix",
+    "title": "📊 調査数値＆コメント攻略ボード",
+    "subtitle": "動画に連動して判定（行クリックで該当箇所へ移動）",
+    "columns": [
+      { "key": "item", "label": "設問 / 項目" },
+      { "key": "status", "label": "判定" },
+      { "key": "detail", "label": "根拠・ポイント" }
+    ],
+    "initialRows": [
+      { "id": "q4", "seekNodeId": "q2-admin", "cells": { "item": "問1 [4] 意見", "status": "", "detail": "we believe を探す" } },
+      { "id": "q5", "seekNodeId": "q2-admin", "cells": { "item": "問2 [5] 事実", "status": "", "detail": "％と増減をチェック" } },
+      { "id": "q6", "seekNodeId": "q2-naoki", "cells": { "item": "問3 [6] Naoki", "status": "", "detail": "満足か不満か" } },
+      { "id": "q7", "seekNodeId": "q2-helga", "cells": { "item": "問4 [7] Helga", "status": "", "detail": "concern(懸念)を拾う" } }
+    ]
+  },
+  "markDefs": {
+    "m-q1-op": { "targetNodeId": "q2-1", "matchText": "opinion", "kind": "circle", "memo": "主観を探す!" },
+    "m-q2-tr": { "targetNodeId": "q2-2", "matchText": "true", "kind": "circle" },
+    "m-q3-na": { "targetNodeId": "q2-3", "matchText": "Naoki’s comment", "kind": "box" },
+    "m-q4-he": { "targetNodeId": "q2-4", "matchText": "Helga’s comment", "kind": "box" },
+
+    "m-ad-bel": { "targetNodeId": "q2-admin", "matchText": "we believe", "kind": "triangle", "memo": "意見サイン!" },
+    "m-ad-suf": { "targetNodeId": "q2-admin", "matchText": "it is sufficient for the results to be trusted", "kind": "underline", "memo": "問1 [4]" },
+    "m-ad-safe": { "targetNodeId": "q2-admin", "matchText": "82%", "kind": "circle", "memo": "安全↑" },
+    "m-ad-del": { "targetNodeId": "q2-admin", "matchText": "73%", "kind": "circle", "memo": "美味しい" },
+    "m-ad-hlth": { "targetNodeId": "q2-admin", "matchText": "45% of respondents said that the food was healthy", "kind": "underline", "memo": "問2 [5]" },
+    "m-ad-drop": { "targetNodeId": "q2-admin", "matchText": "a drop", "kind": "circle", "memo": "減少↓" },
+
+    "m-na-good": { "targetNodeId": "q2-naoki", "matchText": "It was a good choice", "kind": "underline", "memo": "問3 満足!" },
+    "m-na-fri": { "targetNodeId": "q2-naoki", "matchText": "lasting friends", "kind": "circle" },
+    "m-na-alt": { "targetNodeId": "q2-naoki", "matchText": "excellent alternative", "kind": "underline" },
+
+    "m-he-much": { "targetNodeId": "q2-helga", "matchText": "eat as much as I liked", "kind": "underline", "memo": "食事は満足" },
+    "m-he-con": { "targetNodeId": "q2-helga", "matchText": "concern", "kind": "box", "memo": "ここから不満!" },
+    "m-he-non": { "targetNodeId": "q2-helga", "matchText": "non-residents could freely come and go", "kind": "alert", "memo": "不満① 安全×" },
+    "m-he-noise": { "targetNodeId": "q2-helga", "matchText": "lively parties and loud voices might put your exam results in danger", "kind": "underline", "memo": "不満② 問4 [7]" },
+    "m-he-chair": { "targetNodeId": "q2-helga", "matchText": "hurt your back", "kind": "alert", "memo": "不満③ 快適×" }
+  },
+  "answerSummary": [
+    {
+      "id": "q2-1",
+      "numberLabel": "問 1",
+      "answerBoxLabel": "4",
+      "paraphraseSummary": "we believe it is sufficient for the results to be trusted → ① findings are reliable because enough residents responded",
+      "correctAnswers": ["①"]
+    },
+    {
+      "id": "q2-2",
+      "numberLabel": "問 2",
+      "answerBoxLabel": "5",
+      "paraphraseSummary": "45% ... food was healthy ＋ a drop → ③ percentage saying the food was healthy declined",
+      "correctAnswers": ["③"]
+    },
+    {
+      "id": "q2-3",
+      "numberLabel": "問 3",
+      "answerBoxLabel": "6",
+      "paraphraseSummary": "It was a good choice → ④ satisfied with his decision to stay in campus accommodation",
+      "correctAnswers": ["④"]
+    },
+    {
+      "id": "q2-4",
+      "numberLabel": "問 4",
+      "answerBoxLabel": "7",
+      "paraphraseSummary": "lively parties and loud voices might put your exam results in danger → ② Noise might interfere with your studies",
+      "correctAnswers": ["②"]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "stepId": "intro",
+      "chapter": "導入",
+      "stageType": "intro",
+      "tabId": "questions",
+      "targetQuestion": "q2",
+      "durationSec": 6,
+      "badge": "第2問 攻略スタート",
+      "badgeType": "step",
+      "telop": "第2問（目標5〜6分・配点12点）は「意見と事実の区別」＆「口コミの結論・懸念切り分け」がカギ！",
+      "penNote": "目標タイム 5〜6分",
+      "radarPoint": "問1の opinion（意見）は毎年狙われる超定番。数値ではなく主観の表現を探します。",
+      "narration": "第2問はイギリスの大学寮に関する満足度調査と学生のコメントです。目標タイムは5〜6分。「意見と事実」や「良い点と懸念点」を切り分けながら素早く処理しましょう。",
+      "speechText": "だい2もんは、イギリスのだいがくりょうにかんするまんぞくどちょうさと、がくせいのコメントです。もくひょうタイムは5ふんから6ぷん。いけんとじじつ、よいとことふまんをきりわけながら、すばやくしょりしましょう。",
+      "activeMarkIds": []
+    },
+    {
+      "id": "s2",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q2-1", "q2-2"],
+      "targetQuestion": "q2-1",
+      "durationSec": 7,
+      "badge": "ステップ1：問1・問2をマーク",
+      "badgeType": "step",
+      "telop": "問1は下線 (opinion) を二重丸！問2は (true) に印をつけ、数字の増減に反応する準備！",
+      "penNote": "opinion＝主観 / true＝数値",
+      "radarPoint": "「報告された事実（2026年発表・2年ごと）」ではなく「大学側がどう思っているか」が問1の狙い。",
+      "narration": "まず問1と問2に印をつけます。問1はテストでも下線が引かれている「opinion（意見）」を丸で囲みます。問2は「true」に印をつけ、調査結果のパーセントと増減を拾う準備をしましょう。",
+      "speechText": "まず、とい1ととい2にしるしをつけます。とい1は、したせんがひかれているオピニオンをまるかこみ。とい2はトゥルーにしるしをつけ、パーセントとぞうげんをひろうじゅんびをしましょう。",
+      "activeMarkIds": ["m-q1-op", "m-q2-tr"],
+      "currentMarkId": "m-q1-op"
+    },
+    {
+      "id": "s3",
+      "stepId": "step1",
+      "chapter": "① 設問マーク",
+      "stageType": "paper",
+      "tabId": "questions",
+      "stageNodeIds": ["q2-3", "q2-4"],
+      "targetQuestion": "q2-3",
+      "durationSec": 6,
+      "badge": "ステップ1：問3・問4を確認",
+      "badgeType": "step",
+      "telop": "問3は [Naoki's comment]、問4は [Helga's comment] の内容照合と確定！",
+      "penNote": "Naoki / Helga 別々に照合",
+      "radarPoint": "コメントが2人分あるので、それぞれ「結論（満足か）」と「不満点」を意識して読みます。",
+      "narration": "続いて問3はナオキのコメント、問4はヘルガのコメントについての問題です。それぞれの人柄や結論を押さえながら本文へ移りましょう。",
+      "speechText": "つづいて、とい3はナオキのコメント、とい4はヘルガのコメントについてのもんだいです。それぞれのけつろんをおさえながら、ほんぶんへうつりましょう。",
+      "activeMarkIds": ["m-q1-op", "m-q2-tr", "m-q3-na", "m-q4-he"],
+      "currentMarkId": "m-q4-he"
+    },
+    {
+      "id": "s4",
+      "stepId": "step2",
+      "chapter": "② 大学報告",
+      "stageType": "paper",
+      "tabId": "admin",
+      "stageNodeIds": ["q2-admin"],
+      "stageNavNodeIds": ["q2-admin", "q2-naoki", "q2-helga"],
+      "targetQuestion": "q2-1",
+      "durationSec": 8,
+      "badge": "意見サイン「we believe」発見！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】▲we believe▲ it is sufficient for the results to be trusted → 問1 [4] 根拠確定！",
+      "penNote": "問1 ＝ we believe",
+      "radarPoint": "believe（信じる）が「opinion（意見）」の決定打！85%の回答率で信頼できると主張。",
+      "narration": "大学側の報告、第1段落の最後でレーダー反応！「we believe（私たちは信じる）」を三角で囲み、「結果を信頼するのに十分だ」に下線を引きます。ここが問1の根拠として確定です！",
+      "speechText": "だいがくがわのほうこく、だい1だんらくのさいごでレーダーはんのう。ウィービリーヴをさんかくでかこみ、けっかをしんらいするのにじゅうぶんだ、にしたせんをひきます。ここがとい1のこんきょでかくていです。",
+      "focusNodeId": "q2-admin",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-ad-bel", "m-ad-suf"],
+      "currentMarkId": "m-ad-suf",
+      "boardHighlightRowId": "q4",
+      "boardRows": {
+        "q4": { "status": { "value": "○", "evidence": "we believe it is sufficient..." }, "detail": "we believe → ① 信頼できる" }
+      }
+    },
+    {
+      "id": "s5",
+      "stepId": "step2",
+      "chapter": "② 大学報告",
+      "stageType": "paper",
+      "tabId": "admin",
+      "stageNodeIds": ["q2-admin"],
+      "stageNavNodeIds": ["q2-admin", "q2-naoki", "q2-helga"],
+      "targetQuestion": "q2-2",
+      "durationSec": 8,
+      "badge": "数値の増減をチェック！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "安全 82%(↑) / 美味しい 73% / 健康的 45% (a drop↓) → 問2 [5] の決め手は低下！",
+      "penNote": "healthy 45% (drop↓)",
+      "radarPoint": "「健康的だ」の45%が a drop（低下）している点に丸囲み。問2③の declined と直結！",
+      "narration": "第2段落のパーセントを追います。安全は82パーセントで5ポイント上昇、美味しいは73パーセント。そして「食事が健康的だ」がわずか45パーセントで「a drop（低下）」！これが問2の答えに直結します。",
+      "speechText": "だい2だんらくのパーセントをおいます。あんぜんは82パーセントでじょうしょう、おいしいは73パーセント。そして、しょくじがけんこうてきだ、が45パーセントで、アドロップ、ていか。これがとい2のこたえにちょっけつします。",
+      "focusNodeId": "q2-admin",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-ad-bel", "m-ad-suf", "m-ad-safe", "m-ad-del", "m-ad-hlth", "m-ad-drop"],
+      "currentMarkId": "m-ad-drop",
+      "boardHighlightRowId": "q5",
+      "boardRows": {
+        "q4": { "status": "○", "detail": "we believe → ① 信頼できる" },
+        "q5": { "status": { "value": "○", "evidence": "45% ... healthy / a drop" }, "detail": "健康的な食事 45%↓（③）" }
+      }
+    },
+    {
+      "id": "s6",
+      "stepId": "step3",
+      "chapter": "③ Naokiの感想",
+      "stageType": "paper",
+      "tabId": "admin",
+      "stageNodeIds": ["q2-naoki"],
+      "stageNavNodeIds": ["q2-admin", "q2-naoki", "q2-helga"],
+      "targetQuestion": "q2-3",
+      "durationSec": 8,
+      "badge": "Naoki：結論は「良い選択」！",
+      "badgeType": "radar",
+      "radarSweep": true,
+      "telop": "【反応！】It was a good choice（良い選択）！ 生涯の友＆出前も excellent alternative！",
+      "penNote": "Naoki ＝ 寮の選択に満足",
+      "radarPoint": "食事が弱点でもデリバリーで満足。「avoid / disliked / doubted」の逆選択肢を見抜けます。",
+      "narration": "ナオキのコメントです。「It was a good choice（良い選択だった）」に下線！同年代の生涯の友達ができ、食事の弱点も地元レストランの出前が「素晴らしい代替手段（excellent alternative）」になったと大満足しています。",
+      "speechText": "ナオキのコメントです。イットワズアグッドチョイス、よいせんたくだった、にしたせん。どうねんだいのしょうがいのともだちができ、しょくじのじゃくてんも、でまえがすばらしいだいたいしゅだんになったと、だいまんぞくしています。",
+      "focusNodeId": "q2-naoki",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-na-good", "m-na-fri", "m-na-alt"],
+      "currentMarkId": "m-na-good",
+      "boardHighlightRowId": "q6",
+      "boardRows": {
+        "q4": { "status": "○", "detail": "we believe → ① 信頼できる" },
+        "q5": { "status": "○", "detail": "健康的な食事 45%↓（③）" },
+        "q6": { "status": { "value": "○", "evidence": "It was a good choice" }, "detail": "良い選択で満足（④）" }
+      }
+    },
+    {
+      "id": "s7",
+      "stepId": "step3",
+      "chapter": "③ Helgaの感想",
+      "stageType": "paper",
+      "tabId": "helga",
+      "stageNodeIds": ["q2-helga"],
+      "stageNavNodeIds": ["q2-admin", "q2-naoki", "q2-helga"],
+      "targetQuestion": "q2-4",
+      "durationSec": 9,
+      "badge": "Helga：3つの不満を切り分け！",
+      "badgeType": "alert",
+      "radarSweep": true,
+      "telop": "食事は満足 → [concern] 3つの不満：①部外者出入り ②騒音で試験危ない ③椅子で腰痛！",
+      "penNote": "concern＝不満3連発",
+      "radarPoint": "「好きなだけ食べられた(満足)」と「セキュリティ×・騒音→試験危ない・椅子痛い(不満)」を整理！",
+      "narration": "ヘルガは食事を「好きなだけ食べられた」と絶賛。しかし「concern（懸念）」の後に3つの不満が続きます！1つ目、部外者が自由に出入り。2つ目、パーティーと大声で試験結果が危ない。3つ目、共有スペースの椅子で背中が痛む、です。",
+      "speechText": "ヘルガはしょくじを、すきなだけたべられた、とぜっさん。しかし、コンサーン、けねんのあとに3つのふまんがつづきます。1つめ、ぶがいしゃがじゆうにではいり。2つめ、パーティーとおおごえでしけんけっかがあぶない。3つめ、いすでせなかがいたむ、です。",
+      "focusNodeId": "q2-helga",
+      "focusStyle": "normal",
+      "activeMarkIds": ["m-he-much", "m-he-con", "m-he-non", "m-he-noise", "m-he-chair"],
+      "currentMarkId": "m-he-noise",
+      "boardHighlightRowId": "q7",
+      "boardRows": {
+        "q4": { "status": "○", "detail": "we believe → ① 信頼できる" },
+        "q5": { "status": "○", "detail": "健康的な食事 45%↓（③）" },
+        "q6": { "status": "○", "detail": "良い選択で満足（④）" },
+        "q7": { "status": { "value": "○", "evidence": "loud voices → exam in danger" }, "detail": "騒音→試験に悪影響（②）" }
+      }
+    },
+    {
+      "id": "s8",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q2-1",
+      "durationSec": 7,
+      "badge": "答え合わせ：問1・問2",
+      "badgeType": "answer",
+      "telop": "問1 [4]＝①（十分な回答で信頼可）／ 問2 [5]＝③（健康的割合が低下 declined）",
+      "penNote": "4: ① / 5: ③",
+      "radarPoint": "問2の①美味しい・②満足・④安全上昇はすべて本文と真逆の数字なので消去。",
+      "narration": "設問の答え合わせです！問1は「we believe」の言い換えで①「十分な人が回答したので信頼できる」。問2は「45パーセントへ低下」の言い換えで③「健康的だという割合が低下した」が正解です！",
+      "speechText": "せつもんのこたえあわせです。とい1は、ウィービリーヴのいいかえで1ばん。とい2は、45パーセントへていかのいいかえで、3ばんがせいかいです。",
+      "activeMarkIds": ["m-q1-op", "m-q2-tr"],
+      "currentMarkId": "m-q1-op",
+      "boardRows": {
+        "q4": { "status": "○", "detail": "we believe → ① 信頼できる" },
+        "q5": { "status": "○", "detail": "健康的な食事 45%↓（③）" },
+        "q6": { "status": "○", "detail": "良い選択で満足（④）" },
+        "q7": { "status": "○", "detail": "騒音→試験に悪影響（②）" }
+      },
+      "choiceEffects": {
+        "q2-1": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q2-2": { "eliminated": [1, 2, 4], "correct": [3] }
+      },
+      "revealedSummaryIds": ["q2-1", "q2-2"]
+    },
+    {
+      "id": "s9",
+      "stepId": "step4",
+      "chapter": "④ 答え合わせ",
+      "stageType": "summary",
+      "tabId": "questions",
+      "targetQuestion": "q2-3",
+      "durationSec": 8,
+      "badge": "第2問 完走！",
+      "badgeType": "answer",
+      "telop": "問3 [6]＝④（滞在決定に満足）／ 問4 [7]＝②（騒音が勉強を妨害）！ 第2問12点満点！",
+      "penNote": "6: ④ / 7: ② 完答！",
+      "radarPoint": "逆の意味のウソ単語（avoid・disliked・doubted・comfortable・small・strong）をすべて見抜いて完勝！",
+      "narration": "問3は逆の単語を並べた①②③を消去して④「寮に住む決断に満足した」。問4も快適・少なすぎ・安全強みを消去して②「騒音が勉強を邪魔するかも」が正解！第2問も完璧です！",
+      "speechText": "とい3は、ぎゃくのたんごをならべた1・2・3をしょうきょして、4ばん。とい4も、2ばん、そうおんがべんきょうをじゃまするかも、がせいかい。だい2もんもかんぺきです。",
+      "subNote": "お疲れさまでした！気になるステップは下のバーから見直せます。",
+      "activeMarkIds": ["m-q1-op", "m-q2-tr", "m-q3-na", "m-q4-he"],
+      "currentMarkId": "m-q4-he",
+      "boardRows": {
+        "q4": { "status": "○", "detail": "we believe → ① 信頼できる" },
+        "q5": { "status": "○", "detail": "健康的な食事 45%↓（③）" },
+        "q6": { "status": "○", "detail": "良い選択で満足（④）" },
+        "q7": { "status": "○", "detail": "騒音→試験に悪影響（②）" }
+      },
+      "choiceEffects": {
+        "q2-1": { "eliminated": [2, 3, 4], "correct": [1] },
+        "q2-2": { "eliminated": [1, 2, 4], "correct": [3] },
+        "q2-3": { "eliminated": [1, 2, 3], "correct": [4] },
+        "q2-4": { "eliminated": [1, 3, 4], "correct": [2] }
+      },
+      "revealedSummaryIds": ["q2-1", "q2-2", "q2-3", "q2-4"]
+    }
+  ]
+}
